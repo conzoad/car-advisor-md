@@ -1,0 +1,100 @@
+{
+  "source": "https://www.kaggle.com/datasets/clkmuhammed/autoscout24-car-listings-dataset",
+  "snapshot": "2025-11-08",
+  "rows_raw": 118382,
+  "rows_clean": 106947,
+  "rows_dropped": 11435,
+  "rules": [
+    {
+      "code": "not_passenger_car",
+      "title": "Коммерческий транспорт (не легковой автомобиль)",
+      "action": "drop",
+      "count": 1466
+    },
+    {
+      "code": "missing_values",
+      "title": "Нет цены, марки, модели, страны или года",
+      "action": "drop",
+      "count": 871
+    },
+    {
+      "code": "unknown_offer",
+      "title": "Неизвестный тип предложения",
+      "action": "drop",
+      "count": 3
+    },
+    {
+      "code": "duplicate",
+      "title": "Повтор объявления",
+      "action": "drop",
+      "count": 2483
+    },
+    {
+      "code": "price_out_of_range",
+      "title": "Цена вне диапазона 1 000–1 000 000 €",
+      "action": "drop",
+      "count": 313
+    },
+    {
+      "code": "mileage_invalid",
+      "title": "Пробег не указан или больше 1 000 000 км",
+      "action": "drop",
+      "count": 377
+    },
+    {
+      "code": "year_out_of_range",
+      "title": "Год вне диапазона 1980–2026",
+      "action": "drop",
+      "count": 44
+    },
+    {
+      "code": "engine_missing",
+      "title": "Нет объёма двигателя (акциз не рассчитать)",
+      "action": "drop",
+      "count": 5752
+    },
+    {
+      "code": "electric_engine",
+      "title": "Объём двигателя у электромобиля (обнулён)",
+      "action": "repair",
+      "count": 181
+    },
+    {
+      "code": "power_invalid",
+      "title": "Мощность вне 40–1 600 л.с. (заменена на пропуск)",
+      "action": "repair",
+      "count": 19
+    },
+    {
+      "code": "price_group_outlier",
+      "title": "Цена отличается от медианы марки/модели/года более чем в 4 раза",
+      "action": "drop",
+      "count": 126
+    }
+  ],
+  "countries": {
+    "DE": 42542,
+    "IT": 22566,
+    "NL": 14994,
+    "BE": 8687,
+    "ES": 6799,
+    "AT": 6370,
+    "FR": 4239,
+    "LU": 750
+  },
+  "channels": {
+    "used": 87979,
+    "resale": 16367,
+    "new": 2601
+  },
+  "fuel_types": {
+    "Petrol": 47208,
+    "Diesel": 33655,
+    "Plug-in Hybrid": 11856,
+    "Electric": 6380,
+    "Hybrid": 4001,
+    "Mild Hybrid": 3348,
+    "Other": 257,
+    "Metan/Propan": 242
+  }
+}

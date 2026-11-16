@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 
 from car_advisor.data.quality import run_quality_checks
-from car_advisor.ml.features import FeatureBuilder
+from car_advisor.ml.features import FeatureBuilder, format_feature_value
 
 
 def make_raw() -> pd.DataFrame:
@@ -50,3 +50,11 @@ def test_feature_builder_age_and_intensity():
     # без listing_year возраст считается от года среза данных (2021)
     assert FeatureBuilder().transform(X.drop(columns="listing_year")).loc[0, "age"] == 10
 
+
+def test_feature_value_formatting():
+    assert format_feature_value("age", 9) == "9\u00a0лет"
+    assert format_feature_value("age", 3) == "3\u00a0года"
+    assert format_feature_value("age", 21) == "21\u00a0год"
+    assert format_feature_value("engine_cc", 0) == "электро"
+    assert format_feature_value("engine_cc", 1998) == "2.0 л"
+    assert format_feature_value("distance_km", 230_000) == "230 000 км"

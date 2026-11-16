@@ -1,14 +1,16 @@
-"""Препроцессинг: из полей объявления строим признаки, от которых зависит цена (по выводам EDA)."""
+"""Признаки модели: из полей объявления строим признаки, от которых зависит цена."""
 
 from __future__ import annotations
+
 
 import numpy as np
 import pandas as pd
 from sklearn.base import BaseEstimator, TransformerMixin
 
+from car_advisor import fmt
 from car_advisor.config import SNAPSHOT_YEAR
 
-# Поля объявления об автомобиле (+ необязательный listing_year — год объявления)
+# Поля, которые пользователь вводит об автомобиле (+ необязательный listing_year — год объявления)
 INPUT_COLUMNS = ["make", "model", "year", "style", "distance_km", "engine_cc", "fuel_type", "transmission"]
 
 CAT_FEATURES = ["make", "model", "style", "fuel_type", "transmission"]
@@ -28,10 +30,25 @@ FEATURE_LABELS = {
 }
 
 
+def format_feature_value(feature: str, value) -> str:
+    """Человекочитаемое значение признака для объяснений."""
+    if value is None or (isinstance(value, float) and np.isnan(value)):
+        return "—"
+    if feature == "age":
+        return fmt.years(value)
+    if feature in ("distance_km", "km_per_year"):
+        return fmt.km(value)
+    if feature == "engine_cc":
+        return "электро" if value == 0 else f"{value / 1000:.1f} л"
+    if feature == "power_hp":
+        return f"{value:.0f} л.с."
+    return str(value)
+
+
 class FeatureBuilder(BaseEstimator, TransformerMixin):
     """Поля объявления → признаки модели (без обучаемых параметров).
 
-    * возраст = год объявления − год выпуска: модель будет учить зависимость цены от возраста,
+    * возраст = год объявления − год выпуска: модель учит зависимость цены от возраста,
       а не от календарного года, поэтому ей можно пользоваться и после 2021 года;
     * модель = «марка + модель» (одинаковые названия моделей у разных марок не смешиваются);
     * пробег в год — интенсивность эксплуатации.

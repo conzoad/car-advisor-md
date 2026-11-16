@@ -5,6 +5,10 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 
-# Генерируемые артефакты (воспроизводятся командой `make data`)
+# Генерируемые артефакты (воспроизводятся командой `make all`)
 data/cars.db*
+mlflow.db
+mlruns/
+mlartifacts/
+reports/generated/
 *.egg-info/

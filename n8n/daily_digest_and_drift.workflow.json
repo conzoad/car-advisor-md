@@ -1,0 +1,380 @@
+{
+  "name": "Car Advisor — ежедневный дайджест и мониторинг",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Ежедневная автоматизация\n\n* **Дайджест**: API `/deals/top` → HTML-таблица лучших предложений → письмо и Google Sheets.\n* **MLOps**: API `/monitoring/drift` → если статус `retrain`, письмо-алерт о переобучении модели.\n\nАдрес API: `http://127.0.0.1:8000` (в Docker: `http://api:8000`). Узлы отправки выключены до настройки учётных данных.",
+        "height": 240,
+        "width": 560
+      },
+      "id": "9bc5630b-1101-58df-bd54-5bb7771df82d",
+      "name": "Описание",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -380
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "id": "49e4109c-a1f3-57b4-97ae-93e70ffc2e8f",
+      "name": "Каждый день в 09:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        -60
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "9be033cc-bd7d-5e69-8514-337570c60ac0",
+      "name": "Запуск вручную (демо)",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "url": "http://127.0.0.1:8000/deals/top",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "limit",
+              "value": "10"
+            },
+            {
+              "name": "min_score",
+              "value": "1.5"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "cfcb1c64-b2c8-5aad-852f-37beb76edf26",
+      "name": "API: лучшие предложения",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        -100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = $input.first().json;\nconst deals = data.deals || [];\nconst eur = (v) => `${Math.round(v).toLocaleString('ru-RU')} €`;\nconst rows = deals.map(d => `<tr><td>${d.id}</td><td>${d.make} ${d.model}</td><td>${d.year}</td>` +\n  `<td>${Math.round(d.distance_km).toLocaleString('ru-RU')} км</td><td>${eur(d.price_eur)}</td>` +\n  `<td>${eur(d.fair_price_eur)}</td><td>${Math.round(d.deal_pct * 100)}%</td></tr>`).join('');\nconst html = `<h2>Выгодные предложения дня</h2><p>Объявлений ниже рынка в базе: ${data.total_below_market}</p>` +\n  `<table border=\"1\" cellpadding=\"4\"><tr><th>№</th><th>Автомобиль</th><th>Год</th><th>Пробег</th>` +\n  `<th>Цена</th><th>Оценка ML</th><th>Выгода</th></tr>${rows}</table>`;\nreturn [{ json: { count: deals.length, html, deals } }];"
+      },
+      "id": "63a029eb-334b-572e-992e-98d5afce0f0c",
+      "name": "Формирование дайджеста",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        -100
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "353747b4-df1a-5d22-9a86-215ed7af4792",
+              "leftValue": "={{ $json.count }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "2215faef-13b5-5125-ade7-c204e7171580",
+      "name": "Есть предложения?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        680,
+        -100
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "car-advisor@example.com",
+        "toEmail": "manager@example.com",
+        "subject": "=Car Advisor MD: {{ $json.count }} выгодных предложений",
+        "emailFormat": "html",
+        "html": "={{ $json.html }}",
+        "options": {}
+      },
+      "id": "7dee72ad-9b3d-5fd2-8447-71427dd366ed",
+      "name": "Письмо: дайджест",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        920,
+        -200
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.first().json.deals.map(d => ({ json: { 'Дата': $now.toFormat('yyyy-MM-dd'), '№': d.id, 'Автомобиль': `${d.make} ${d.model}`, 'Год': d.year, 'Пробег, км': d.distance_km, 'Цена, €': d.price_eur, 'Оценка ML, €': d.fair_price_eur, 'Выгода, %': Math.round(d.deal_pct * 100) } }));"
+      },
+      "id": "498d690e-3e13-57f9-852e-e2db6be284f3",
+      "name": "Строки предложений",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        920,
+        -20
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": "https://docs.google.com/spreadsheets/d/ВАШ_ID_ТАБЛИЦЫ/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Предложения"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "8916cd6f-e4e6-5eb9-b6c7-430258a7012f",
+      "name": "Google Sheets: предложения",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1140,
+        -20
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "url": "http://127.0.0.1:8000/monitoring/drift",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "dataset",
+              "value": "log"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "c7d49a22-afeb-5b19-a318-0fb714c82923",
+      "name": "API: мониторинг дрейфа",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "11fd5d90-298e-5f17-931d-a519fd687361",
+              "leftValue": "={{ $json.status }}",
+              "rightValue": "retrain",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "5a9cab50-09df-5d5a-bb96-34e3cf1889c0",
+      "name": "Нужно переобучение?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        460,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "car-advisor@example.com",
+        "toEmail": "ml-team@example.com",
+        "subject": "Car Advisor MD: обнаружен дрейф — требуется переобучение модели",
+        "emailFormat": "text",
+        "text": "={{ $json.recommendation }}\n\nДрейф признаков: {{ ($json.drifted_features || []).join(', ') }}\nКоманда: python -m car_advisor.pipeline",
+        "options": {}
+      },
+      "id": "fbad7392-9206-5161-b4e7-5edaef9d2d9e",
+      "name": "Письмо: алерт MLOps",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        680,
+        160
+      ],
+      "disabled": true
+    }
+  ],
+  "connections": {
+    "Каждый день в 09:00": {
+      "main": [
+        [
+          {
+            "node": "API: лучшие предложения",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "API: мониторинг дрейфа",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Запуск вручную (демо)": {
+      "main": [
+        [
+          {
+            "node": "API: лучшие предложения",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "API: мониторинг дрейфа",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "API: лучшие предложения": {
+      "main": [
+        [
+          {
+            "node": "Формирование дайджеста",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Формирование дайджеста": {
+      "main": [
+        [
+          {
+            "node": "Есть предложения?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Есть предложения?": {
+      "main": [
+        [
+          {
+            "node": "Письмо: дайджест",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Строки предложений",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Строки предложений": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets: предложения",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "API: мониторинг дрейфа": {
+      "main": [
+        [
+          {
+            "node": "Нужно переобучение?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Нужно переобучение?": {
+      "main": [
+        [
+          {
+            "node": "Письмо: алерт MLOps",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "id": "CarAdvisorDaily01",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

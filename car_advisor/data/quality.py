@@ -1,6 +1,6 @@
 """Проверка качества данных и очистка объявлений.
 
-Правила сформулированы по результатам разведочного анализа (см. notebooks/01_data_eda_preparation.ipynb):
+Правила сформулированы по результатам разведочного анализа (см. notebooks/01_eda_data_quality.ipynb):
   * ~9% объявлений — точные дубликаты (повторные публикации);
   * год выпуска 1900 и пробег 0/1 км — «заглушки», которые продавцы ставят вместо реальных значений;
   * пробег 1 111 111 / 22 222 222 / 100 000 000 км — заведомо невозможные значения;
@@ -181,10 +181,28 @@ def run_quality_checks(raw: pd.DataFrame) -> QualityResult:
 
 
 def split_holdout(clean: pd.DataFrame, share: float = HOLDOUT_SHARE) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Откладывает часть объявлений как «новые» (не участвуют в обучении) — для будущей проверки
-    модели на данных, которых она не видела."""
+    """Откладывает часть объявлений как «новые» (не участвуют в обучении) — для демонстрации
+    предсказаний на новых данных и мониторинга."""
     holdout = clean.sample(frac=share, random_state=config.RANDOM_STATE)
     return clean.drop(holdout.index), holdout
+
+
+def make_drift_scenario(holdout: pd.DataFrame) -> pd.DataFrame:
+    """СИНТЕТИЧЕСКИЙ сценарий «рынок 2026» для демонстрации мониторинга дрейфа:
+    объявления на 5 лет новее, цены +25%, треть дизелей заменена гибридами/электро,
+    доля автоматов выше. Реальных данных 2026 года в открытом доступе нет."""
+    rng = np.random.default_rng(config.RANDOM_STATE)
+    df = holdout.copy()
+    df["year"] = df["year"] + 5
+    df["listing_year"] = config.SNAPSHOT_YEAR + 5
+    df["price_eur"] = (df["price_eur"] * 1.25).round(-1)
+    df["distance_km"] = (df["distance_km"] * rng.uniform(0.95, 1.2, len(df))).round(-2)
+    diesel = df.index[(df["fuel_type"] == "Diesel") & (rng.random(len(df)) < 0.33)]
+    df.loc[diesel, "fuel_type"] = rng.choice(["Hybrid", "Plug-in Hybrid", "Electric"], len(diesel), p=[0.6, 0.2, 0.2])
+    df.loc[df["fuel_type"] == "Electric", "engine_cc"] = 0.0
+    manual = df.index[(df["transmission"] == "Manual") & (rng.random(len(df)) < 0.3)]
+    df.loc[manual, "transmission"] = "Automatic"
+    return df
 
 
 def report_to_markdown(report: dict[str, Any]) -> str:
@@ -223,6 +241,8 @@ def main() -> None:
 
     config.NEW_LISTINGS_CSV.parent.mkdir(parents=True, exist_ok=True)
     holdout.drop(columns=["loaded_at"], errors="ignore").to_csv(config.NEW_LISTINGS_CSV, index=False)
+    make_drift_scenario(holdout).drop(columns=["loaded_at"], errors="ignore").to_csv(
+        config.DRIFT_SCENARIO_CSV, index=False)
 
     config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     config.QUALITY_REPORT_JSON.write_text(json.dumps(result.report, ensure_ascii=False, indent=2), encoding="utf-8")

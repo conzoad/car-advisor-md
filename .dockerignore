@@ -1,0 +1,18 @@
+.venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+**/.ipynb_checkpoints/
+# секреты: на любой глубине, не только в корне
+**/.env
+**/.env.*
+!.env.example
+**/.git/
+data/cars.db*
+mlflow.db
+mlruns/
+reports/generated/
+# не часть проекта: этапы, dev-версия и резервные копии, задание преподавателя
+Proiect practic de învățare automată steps/
+*.pdf
+*.tar.gz

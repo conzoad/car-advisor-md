@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "car-advisor"
-version = "0.4.0"
-description = "Подбор автомобилей и оценка рыночной цены на открытых данных рынка Молдовы (этап 1: данные, качество, EDA, препроцессинг, бейзлайн)"
+version = "1.0.0"
+description = "Подбор автомобилей и оценка рыночной цены (ML + XAI + AI-агент + n8n) на открытых данных рынка Молдовы"
 requires-python = ">=3.11"
 readme = "README.md"
 

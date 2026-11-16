@@ -1,0 +1,1648 @@
+id,make,model,year,style,distance_km,engine_cc,fuel_type,transmission,price_eur,listing_year
+2321,BMW,X5,2013,Hatchback,468800.0,3000.0,Diesel,Automatic,13750.0,2026
+35232,Mercedes,C-Class Coupe,2019,Coupe,53000.0,1843.0,Petrol,Automatic,21880.0,2026
+12903,Volkswagen,Altele,2024,SUV,100.0,1995.0,Petrol,Automatic,43620.0,2026
+1293,Opel,Combo,2023,Minivan,21400.0,1400.0,Petrol,Manual,13120.0,2026
+16461,Seat,Inca,2007,Combi,194700.0,1900.0,Hybrid,Manual,2000.0,2026
+19257,GAZ,3110,2003,Sedan,238800.0,2400.0,Petrol,Manual,1880.0,2026
+7892,Toyota,Prius,2023,Hatchback,171000.0,1800.0,Hybrid,Automatic,18120.0,2026
+38641,Audi,Q5,2020,Crossover,114700.0,2000.0,Diesel,Automatic,28750.0,2026
+23584,Volkswagen,Golf Plus,2014,Microvan,216000.0,1900.0,Diesel,Automatic,7250.0,2026
+9487,Toyota,Highlander,2015,Crossover,167200.0,3456.0,Petrol,Automatic,21870.0,2026
+5101,Toyota,Avalon,2021,Sedan,108400.0,2500.0,Hybrid,Automatic,23250.0,2026
+13794,Volkswagen,Passat,2018,Sedan,263700.0,2000.0,Diesel,Manual,14620.0,2026
+37115,Opel,Astra,2004,Cabriolet,260600.0,1600.0,Petrol,Automatic,5560.0,2026
+7986,Toyota,Avensis Verso,2009,Minivan,283400.0,0.0,Electric,Automatic,9500.0,2026
+26519,Mercedes,CLK Class,2009,Coupe,410000.0,2700.0,Diesel,Automatic,15560.0,2026
+25856,Mercedes,E Class,2000,Sedan,379600.0,1998.0,Metan/Propan,Manual,4380.0,2026
+31345,Opel,Zafira,2008,Minivan,1200.0,1800.0,Petrol,Manual,2500.0,2026
+25512,Mercedes,E Class,2015,Sedan,136200.0,1800.0,Petrol,Automatic,15000.0,2026
+22876,Lada,Largus,1990,Sedan,139500.0,1300.0,Petrol,Manual,690.0,2026
+19888,Toyota,Auris,2014,Hatchback,138500.0,1400.0,Diesel,Manual,8120.0,2026
+40178,Lifan,Breez,2013,Sedan,18200.0,1397.0,Petrol,Manual,1500.0,2026
+20068,Citroen,Xsara Picasso,2008,Minivan,327200.0,1890.0,Petrol,Manual,3120.0,2026
+29111,Ford,Fiesta,2010,Hatchback,108500.0,1400.0,Diesel,Manual,3060.0,2026
+36811,Dacia,Logan Mcv,2013,Universal,260200.0,1461.0,Plug-in Hybrid,Automatic,4620.0,2026
+30029,BMW,7 Series,2001,Sedan,366300.0,2500.0,Diesel,Automatic,5370.0,2026
+26730,Volkswagen,Sharan,2001,Minivan,349500.0,2000.0,Petrol,Automatic,2000.0,2026
+26148,Opel,Zafira,2014,Minivan,199500.0,1800.0,Petrol,Manual,5000.0,2026
+7624,Volkswagen,Golf,2015,Universal,226300.0,1600.0,Diesel,Manual,5440.0,2026
+26528,Peugeot,206,2008,Minivan,296600.0,1400.0,Petrol,Manual,1500.0,2026
+17372,Renault,Scenic,2013,Minivan,313800.0,1500.0,Diesel,Manual,4880.0,2026
+4220,Volkswagen,Golf,2008,Universal,336300.0,1900.0,Diesel,Manual,4560.0,2026
+29225,Renault,ZOE,2025,Hatchback,8500.0,0.0,Electric,Automatic,24000.0,2026
+26033,Toyota,Auris,2018,Hatchback,67000.0,1800.0,Hybrid,Automatic,6880.0,2026
+8163,Honda,CR-V,2017,Crossover,156800.0,2200.0,Diesel,Manual,18120.0,2026
+37988,BMW,X3,2022,SUV,216700.0,1997.0,Diesel,Automatic,28750.0,2026
+25734,Opel,Agila,2010,Coupe,19900.0,1200.0,Petrol,Automatic,1000.0,2026
+12006,Volkswagen,Eos,2015,Cabriolet,208300.0,1400.0,Petrol,Manual,9620.0,2026
+5230,Toyota,Prius,2012,Hatchback,213600.0,1500.0,Hybrid,Automatic,6250.0,2026
+33104,KIA,Ceed,2015,Sedan,176200.0,1400.0,Metan/Propan,Manual,6500.0,2026
+17359,Nissan,Micra,2010,Hatchback,223500.0,1200.0,Petrol,Automatic,2750.0,2026
+23222,BMW,7 Series,2009,Sedan,275400.0,3000.0,Diesel,Automatic,13120.0,2026
+29402,Audi,A4,2017,Sedan,191100.0,2000.0,Petrol,Automatic,15620.0,2026
+3176,Skoda,Fabia,2014,Hatchback,180000.0,1400.0,Diesel,Manual,6120.0,2026
+4268,Volkswagen,Golf Plus,2016,Hatchback,165800.0,1400.0,Petrol,Automatic,9620.0,2026
+36610,Toyota,Corolla,2012,Hatchback,220000.0,1400.0,Diesel,Manual,6000.0,2026
+14012,Renault,Kadjar,2021,Crossover,154400.0,1461.0,Hybrid,Automatic,17750.0,2026
+24842,Opel,Meriva,2016,Hatchback,194800.0,1600.0,Metan/Propan,Automatic,4940.0,2026
+27491,Lexus,RX Series,2018,SUV,177100.0,3456.0,Hybrid,Automatic,31250.0,2026
+11904,Volvo,XC90,2011,SUV,280200.0,2500.0,Metan/Propan,Automatic,8750.0,2026
+25940,Renault,Grand Scenic,2017,Universal,19700.0,1500.0,Hybrid,Automatic,8690.0,2026
+26849,Volkswagen,Touran,2008,Microvan,290000.0,1900.0,Diesel,Manual,4880.0,2026
+32433,Opel,Astra,2012,Universal,151300.0,1700.0,Diesel,Automatic,2120.0,2026
+13011,Mercedes,E Class,2000,Sedan,314900.0,3200.0,Petrol,Automatic,4060.0,2026
+24650,Mercedes,Vito,2015,Minivan,267900.0,2200.0,Diesel,Automatic,7440.0,2026
+9581,Dacia,Lodgy,2018,Universal,180200.0,1500.0,Diesel,Automatic,9120.0,2026
+4828,Daewoo,Tacuma,2006,Minivan,263400.0,2000.0,Petrol,Automatic,2380.0,2026
+7270,Volkswagen,Passat,2002,Sedan,282700.0,1800.0,Petrol,Manual,2500.0,2026
+22360,Ford,Altele,1996,Minivan,78600.0,1800.0,Diesel,Manual,1060.0,2026
+34823,Mercedes,GLS Klass,2021,SUV,145800.0,2987.0,Diesel,Automatic,60000.0,2026
+6072,Renault,Talisman,2021,Sedan,150700.0,1500.0,Hybrid,Automatic,17000.0,2026
+25010,Vaz,2111,2007,Universal,1200.0,1500.0,Petrol,Manual,1120.0,2026
+26098,Peugeot,406,2006,Universal,379100.0,1800.0,Petrol,Manual,2000.0,2026
+35904,Renault,Megane,2018,Universal,236800.0,0.0,Electric,Manual,10000.0,2026
+6986,Lincoln,MKZ,2018,Sedan,188300.0,2000.0,Hybrid,Automatic,15000.0,2026
+11077,Ford,Focus,2005,Sedan,49300.0,2000.0,Petrol,Automatic,1880.0,2026
+39099,Toyota,Auris,2020,Universal,157800.0,1400.0,Petrol,Manual,7380.0,2026
+15990,Dacia,Sandero Stepway,2022,Hatchback,106800.0,1500.0,Diesel,Manual,9560.0,2026
+17615,Mercedes,E Class,2019,Sedan,220600.0,3000.0,Hybrid,Automatic,30690.0,2026
+33741,BMW,3 Series,2011,Sedan,186800.0,2000.0,Diesel,Automatic,8990.0,2026
+28784,Dacia,Sandero,2020,Hatchback,15300.0,900.0,Petrol,Manual,6250.0,2026
+23286,Toyota,Camry,2017,Sedan,160600.0,2500.0,Petrol,Automatic,16120.0,2026
+26195,Toyota,Rav 4,2009,SUV,129900.0,2000.0,Diesel,Manual,5250.0,2026
+32042,Renault,Altele,2024,Roadster,100.0,0.0,Electric,Automatic,6870.0,2026
+23537,Nissan,Primera,2011,Sedan,181500.0,1800.0,Metan/Propan,Manual,4750.0,2026
+32361,Mercedes,M Class,2014,Crossover,77600.0,3450.0,Petrol,Automatic,21880.0,2026
+25941,Great Wall,Hover,2016,SUV,306100.0,2000.0,Petrol,Automatic,6250.0,2026
+10936,Chevrolet,Aveo,2018,Hatchback,171900.0,1300.0,Diesel,Automatic,5810.0,2026
+5671,Ford,Fiesta,2023,Sedan,61400.0,1600.0,Petrol,Automatic,10000.0,2026
+34192,Dodge,Ram,2021,Pickup,109200.0,5700.0,Petrol,Automatic,42880.0,2026
+19789,Audi,100,1989,Sedan,389600.0,1800.0,Metan/Propan,Manual,1880.0,2026
+28545,Volkswagen,Touareg,2015,Crossover,346000.0,3000.0,Hybrid,Automatic,21620.0,2026
+23851,Toyota,Aygo,2010,Hatchback,187200.0,999.0,Metan/Propan,Automatic,3750.0,2026
+36350,Mercedes,C Class,2010,Sedan,234200.0,1800.0,Petrol,Manual,8120.0,2026
+5219,Hyundai,Santa FE,2020,SUV,120000.0,2200.0,Diesel,Automatic,18750.0,2026
+40812,Mazda,3,2018,Sedan,172000.0,1800.0,Metan/Propan,Automatic,8120.0,2026
+21727,Land Rover,Freelander,2012,SUV,201800.0,2179.0,Diesel,Automatic,13110.0,2026
+40106,Audi,A8,2009,Sedan,271300.0,4000.0,Hybrid,Automatic,11250.0,2026
+23536,Renault,Grand Scenic,2019,Minivan,192800.0,1500.0,Diesel,Automatic,10000.0,2026
+5733,Seat,Ibiza,2015,Universal,181200.0,1200.0,Diesel,Manual,5250.0,2026
+38125,BMW,i8,2021,Coupe,16100.0,1500.0,Plug-in Hybrid,Automatic,43750.0,2026
+32505,Audi,Allroad,2018,Universal,151200.0,1968.0,Hybrid,Automatic,25000.0,2026
+37399,Opel,Astra,2006,Hatchback,393400.0,1600.0,Petrol,Manual,2250.0,2026
+21236,Seat,Ibiza,2016,Sedan,194300.0,1200.0,Diesel,Manual,5500.0,2026
+21672,BMW,5 Series,2002,Sedan,326100.0,0.0,Electric,Manual,2120.0,2026
+32861,Toyota,Verso,2016,Minivan,36900.0,1598.0,Petrol,Automatic,11880.0,2026
+14429,Nissan,Juke,2016,Crossover,197700.0,1600.0,Petrol,Automatic,11250.0,2026
+24389,Skoda,Octavia,2016,Universal,173800.0,1400.0,Petrol,Automatic,9380.0,2026
+5704,Hyundai,Creta,2022,SUV,43700.0,1600.0,Petrol,Automatic,18060.0,2026
+14424,Toyota,Avensis,2017,Sedan,175900.0,2000.0,Diesel,Manual,14370.0,2026
+32122,Nissan,Serena,2004,Minivan,244900.0,2000.0,Metan/Propan,Automatic,3440.0,2026
+12826,Chevrolet,Captiva,2019,SUV,115400.0,2200.0,Diesel,Automatic,16500.0,2026
+20463,Audi,A6,2011,Sedan,202500.0,3000.0,Diesel,Automatic,8250.0,2026
+4174,Ford,Fusion,2021,Sedan,68100.0,2000.0,Hybrid,Automatic,15000.0,2026
+7219,Mercedes,GLC,2022,Crossover,69200.0,2000.0,Petrol,Automatic,35620.0,2026
+35164,Volkswagen,Touareg,2014,SUV,235800.0,3000.0,Plug-in Hybrid,Automatic,21250.0,2026
+3505,Mercedes,C Class,2001,Sedan,125500.0,2200.0,Diesel,Automatic,3250.0,2026
+6494,Audi,A4,2008,Sedan,295800.0,2500.0,Diesel,Automatic,4620.0,2026
+33035,Nissan,Primera,2009,Sedan,125200.0,1800.0,Petrol,Automatic,2250.0,2026
+24151,Renault,Grand Scenic,2012,Minivan,234800.0,1500.0,Diesel,Manual,5190.0,2026
+14304,Seat,Ibiza,2016,Universal,150300.0,1200.0,Hybrid,Manual,6370.0,2026
+37567,Fiat,Brava,2001,Hatchback,154300.0,1400.0,Petrol,Automatic,1250.0,2026
+37376,Skoda,Superb,2015,Sedan,170900.0,1798.0,Petrol,Automatic,10380.0,2026
+8719,Toyota,Land Cruiser,2010,Crossover,302500.0,3000.0,Diesel,Automatic,18750.0,2026
+3682,Skoda,Fabia,2020,Hatchback,162700.0,1400.0,Petrol,Automatic,8240.0,2026
+18504,Ford,Fusion,2009,Hatchback,246600.0,1400.0,Hybrid,Automatic,3750.0,2026
+11965,Dacia,Duster,2022,SUV,100100.0,1500.0,Hybrid,Manual,13620.0,2026
+38319,Mitsubishi,Lancer,2013,Sedan,216500.0,1500.0,Petrol,Automatic,6000.0,2026
+22614,Mercedes,Series (W124),1996,Sedan,125500.0,2600.0,Petrol,Manual,1880.0,2026
+30480,Volkswagen,Golf,2013,Universal,233800.0,1400.0,Petrol,Automatic,6250.0,2026
+16395,Opel,Astra,2012,Hatchback,239100.0,1400.0,Metan/Propan,Manual,4750.0,2026
+20971,BMW,5 Series,2004,Sedan,344200.0,2500.0,Hybrid,Manual,4620.0,2026
+10668,Mercedes,E Class,2023,Sedan,81200.0,2143.0,Hybrid,Automatic,41120.0,2026
+39525,Mercedes,A Class,2011,Sedan,114600.0,1500.0,Petrol,Automatic,6880.0,2026
+2871,Audi,A6,2001,Sedan,274600.0,2000.0,Petrol,Manual,4000.0,2026
+31475,Hyundai,Tucson,2014,SUV,179600.0,2000.0,Diesel,Automatic,6000.0,2026
+36652,BMW,X3,2024,Crossover,15100.0,2000.0,Petrol,Automatic,24880.0,2026
+24768,Dacia,Logan,2015,Universal,176800.0,1500.0,Diesel,Manual,6190.0,2026
+32748,Toyota,Avensis,2008,Hatchback,349100.0,1800.0,Metan/Propan,Automatic,6000.0,2026
+33209,Citroen,Berlingo,2014,Combi,224400.0,1400.0,Metan/Propan,Manual,4250.0,2026
+12918,Volkswagen,Passat,2021,Sedan,76700.0,1800.0,Petrol,Automatic,24380.0,2026
+5120,Ford,Fusion,2019,Sedan,185500.0,1996.0,Hybrid,Automatic,14380.0,2026
+40059,Land Rover,Range Rover Sport,2012,SUV,1400.0,4400.0,Petrol,Automatic,15620.0,2026
+11235,Ford,Mondeo,1998,Sedan,328600.0,1600.0,Metan/Propan,Manual,1880.0,2026
+24570,Opel,Astra,2002,Universal,91000.0,1600.0,Petrol,Manual,620.0,2026
+35657,Volkswagen,Transporter,2006,Microvan,453400.0,2500.0,Diesel,Manual,5620.0,2026
+26621,Toyota,Avalon,2008,Sedan,9600.0,3000.0,Petrol,Automatic,10250.0,2026
+10888,Lexus,GS Series,2019,Sedan,211800.0,2500.0,Hybrid,Automatic,26500.0,2026
+12823,Renault,Megane,2013,Universal,262300.0,0.0,Electric,Manual,4620.0,2026
+16903,BMW,5 Series,2007,Sedan,323100.0,3000.0,Metan/Propan,Automatic,6750.0,2026
+40841,Volkswagen,Golf,2013,Hatchback,388300.0,1900.0,Diesel,Manual,6250.0,2026
+4132,Toyota,Camry,2024,Sedan,31900.0,2500.0,Hybrid,Automatic,30620.0,2026
+24688,BMW,3 Series,2008,Sedan,252100.0,1800.0,Petrol,Manual,4000.0,2026
+32527,Toyota,Rav 4,2018,Crossover,169400.0,0.0,Electric,Automatic,19120.0,2026
+18541,BMW,i3,2024,Hatchback,14800.0,0.0,Electric,Automatic,38620.0,2026
+18230,Infiniti,FX,2009,SUV,230800.0,4500.0,Petrol,Automatic,12380.0,2026
+8591,BMW,3 Series,2012,Sedan,304500.0,2000.0,Petrol,Automatic,10000.0,2026
+31353,BMW,5 Series,2003,Sedan,344300.0,2000.0,Metan/Propan,Automatic,4810.0,2026
+34369,Hyundai,Santa FE,2016,Crossover,17300.0,2200.0,Diesel,Automatic,16940.0,2026
+16605,Renault,Clio,2006,Sedan,254300.0,1400.0,Petrol,Manual,2250.0,2026
+29136,Honda,CR-V,2016,SUV,172000.0,2200.0,Diesel,Automatic,16000.0,2026
+6959,Skoda,Octavia,2011,Hatchback,340000.0,1598.0,Metan/Propan,Automatic,5000.0,2026
+20461,Land Rover,Freelander,2012,SUV,412800.0,2200.0,Diesel,Automatic,6620.0,2026
+38878,Mercedes,E Class,2018,Sedan,92600.0,3000.0,Petrol,Automatic,31250.0,2026
+5941,Audi,80,1999,Sedan,304800.0,2800.0,Metan/Propan,Manual,2940.0,2026
+21725,Ford,EcoSport,2024,Crossover,11700.0,1000.0,Petrol,Manual,17250.0,2026
+39879,Skoda,Octavia,2018,Universal,262700.0,1600.0,Hybrid,Manual,11250.0,2026
+38152,Moskvich / Izh,408,1995,Sedan,69400.0,1500.0,Petrol,Manual,620.0,2026
+5402,BMW,5 Series,2005,Sedan,334500.0,3000.0,Diesel,Manual,3750.0,2026
+14806,Audi,Q5,2018,Crossover,72700.0,2000.0,Hybrid,Automatic,26250.0,2026
+16601,BMW,5 Series,2006,Sedan,143400.0,2500.0,Plug-in Hybrid,Manual,5250.0,2026
+22270,Hyundai,Tucson,2011,Crossover,194400.0,2000.0,Metan/Propan,Manual,8380.0,2026
+2446,Toyota,Corolla,2004,Hatchback,235800.0,1348.0,Petrol,Manual,3380.0,2026
+15073,BMW,5 Series,2011,Sedan,201500.0,2500.0,Metan/Propan,Automatic,10310.0,2026
+18848,Audi,A6,2002,Sedan,87300.0,1900.0,Hybrid,Manual,2500.0,2026
+12164,Dacia,Logan Van,2016,Minivan,59900.0,1600.0,Petrol,Manual,5000.0,2026
+23936,Opel,Kadett,1997,Sedan,115900.0,1400.0,Metan/Propan,Manual,1250.0,2026
+36693,Mercedes,E Class,2011,Universal,376200.0,2148.0,Hybrid,Automatic,10380.0,2026
+6755,Mercedes,Vito,2015,Microvan,275700.0,2148.0,Diesel,Manual,10000.0,2026
+15819,BMW,5 Series,2023,Sedan,158500.0,1998.0,Plug-in Hybrid,Automatic,34380.0,2026
+30612,Volvo,800 Series,2000,Sedan,320800.0,1998.0,Petrol,Manual,3380.0,2026
+16177,Volkswagen,Transporter,2016,Minivan,197400.0,2000.0,Diesel,Manual,14620.0,2026
+9462,Ford,Focus,2018,Universal,116000.0,998.0,Petrol,Manual,8120.0,2026
+15640,Volkswagen,Golf Plus,2016,Microvan,228100.0,1600.0,Diesel,Manual,9500.0,2026
+39082,Chevrolet,Cruze,2014,Sedan,191800.0,1583.0,Metan/Propan,Automatic,6250.0,2026
+36355,Dacia,Logan,2015,Universal,239900.0,1600.0,Petrol,Manual,4880.0,2026
+39297,Nissan,Qashqai+2,2016,Crossover,158600.0,1500.0,Diesel,Manual,11750.0,2026
+5258,Hyundai,Tucson,2020,SUV,127100.0,2000.0,Diesel,Automatic,24940.0,2026
+23792,BMW,X5,2010,Sedan,341800.0,3000.0,Diesel,Automatic,13750.0,2026
+9126,Volkswagen,Tiguan,2021,Crossover,167000.0,2000.0,Plug-in Hybrid,Automatic,28750.0,2026
+9933,Nissan,Juke,2017,Crossover,129600.0,1600.0,Petrol,Automatic,11620.0,2026
+38162,Mercedes,C Class,2008,Sedan,222800.0,3200.0,Petrol,Automatic,7500.0,2026
+36147,Hyundai,H200,2005,Minivan,320300.0,2500.0,Diesel,Manual,3120.0,2026
+28147,Opel,Astra,1997,Coupe,140400.0,1300.0,Petrol,Automatic,1880.0,2026
+3622,Seat,Altea,2010,Hatchback,172600.0,1595.0,Petrol,Manual,4750.0,2026
+33559,Volkswagen,Jetta,1996,Sedan,285800.0,1600.0,Petrol,Manual,1620.0,2026
+6702,Dacia,Logan Mcv,2023,Universal,80300.0,898.0,Petrol,Manual,10500.0,2026
+34086,BMW,X3,2010,Universal,490400.0,1995.0,Hybrid,Automatic,9620.0,2026
+35714,Nissan,Primera,2010,Hatchback,192400.0,1600.0,Petrol,Automatic,3750.0,2026
+26861,Audi,Q7,2014,SUV,210300.0,3000.0,Hybrid,Automatic,30620.0,2026
+2042,Toyota,Rav 4,2024,Crossover,20100.0,2500.0,Hybrid,Automatic,36880.0,2026
+5772,Volkswagen,Caddy,2019,Minivan,177600.0,2000.0,Metan/Propan,Automatic,14380.0,2026
+17887,BMW,3 Series,2018,Sedan,173900.0,2000.0,Petrol,Automatic,15250.0,2026
+40120,Opel,Astra,2020,Universal,245200.0,1600.0,Diesel,Automatic,10750.0,2026
+33122,Nissan,Micra,2009,Sedan,203000.0,1500.0,Hybrid,Manual,2120.0,2026
+27385,Skoda,Superb,2023,Sedan,127500.0,2000.0,Petrol,Automatic,28120.0,2026
+18997,BMW,5 GT,2016,Coupe,201000.0,2997.0,Hybrid,Automatic,23750.0,2026
+30931,Opel,Corsa,2000,Sedan,1200.0,1200.0,Petrol,Automatic,1380.0,2026
+11495,Mercedes,Vito,2017,Microvan,466300.0,2143.0,Hybrid,Manual,8500.0,2026
+21769,Renault,Kadjar,2022,Crossover,149900.0,1500.0,Diesel,Automatic,15250.0,2026
+35326,Mercedes,CLK Class,2008,Cabriolet,190100.0,2300.0,Petrol,Automatic,2880.0,2026
+12479,Infiniti,QX70,2019,Crossover,10200.0,3700.0,Petrol,Automatic,28620.0,2026
+28087,Mitsubishi,Colt,2011,Hatchback,189500.0,1400.0,Metan/Propan,Manual,3380.0,2026
+9605,Dacia,Dokker,2022,Combi,133300.0,1500.0,Diesel,Automatic,9750.0,2026
+32642,Opel,Vectra,1996,Sedan,285900.0,2000.0,Petrol,Automatic,750.0,2026
+28600,Renault,Megane,2018,Universal,236500.0,1500.0,Diesel,Manual,8620.0,2026
+14693,Mercedes,Vito,2020,Minivan,220000.0,1600.0,Diesel,Automatic,18750.0,2026
+37693,Mazda,626,1997,Hatchback,299000.0,2000.0,Diesel,Manual,940.0,2026
+38432,Daihatsu,Cuore,2013,Hatchback,13400.0,1000.0,Petrol,Automatic,1560.0,2026
+15152,Dacia,Logan Mcv,2017,Universal,153000.0,1500.0,Diesel,Automatic,8250.0,2026
+32038,Hyundai,Genesis,2025,Sedan,12900.0,3778.0,Petrol,Automatic,76250.0,2026
+20744,Chevrolet,Nubira,2010,Sedan,311200.0,1800.0,Metan/Propan,Automatic,3120.0,2026
+38343,Volvo,XC90,2009,SUV,281500.0,2600.0,Metan/Propan,Automatic,9360.0,2026
+34310,Audi,Q5,2021,SUV,145000.0,1968.0,Plug-in Hybrid,Automatic,18500.0,2026
+18518,Opel,Vectra,2002,Sedan,202500.0,1800.0,Petrol,Manual,1000.0,2026
+38855,BMW,7 Series,2007,Sedan,224600.0,3000.0,Diesel,Automatic,3120.0,2026
+32685,Opel,Astra,2016,Universal,261000.0,1400.0,Petrol,Automatic,8120.0,2026
+21651,Audi,A6,2020,Sedan,176900.0,2000.0,Diesel,Automatic,25880.0,2026
+23300,Citroen,C4,2021,Hatchback,11800.0,1400.0,Diesel,Manual,6120.0,2026
+6307,BMW,5 Series,2017,Universal,276600.0,1998.0,Diesel,Automatic,19380.0,2026
+29406,Volkswagen,Passat CC,2014,Sedan,129600.0,2000.0,Diesel,Automatic,7500.0,2026
+10818,Hyundai,Tucson,2022,SUV,117900.0,0.0,Electric,Automatic,21880.0,2026
+25156,Toyota,Land Cruiser,2024,SUV,99700.0,4500.0,Diesel,Automatic,81250.0,2026
+15042,Volkswagen,Touareg,2010,SUV,217600.0,2461.0,Diesel,Automatic,10250.0,2026
+13667,Hyundai,Santa FE,2020,Crossover,176000.0,1995.0,Plug-in Hybrid,Automatic,18120.0,2026
+25333,Audi,80,1998,Sedan,11400.0,2000.0,Metan/Propan,Manual,2620.0,2026
+36385,Mercedes,C Class,2003,Universal,262200.0,1980.0,Metan/Propan,Manual,4750.0,2026
+19972,Toyota,Prius,2018,Sedan,172100.0,1800.0,Hybrid,Automatic,11750.0,2026
+28705,Ford,F-150,2023,Pickup,38100.0,3500.0,Petrol,Automatic,75000.0,2026
+38017,Hyundai,Santa FE,2011,SUV,200600.0,2700.0,Metan/Propan,Automatic,10620.0,2026
+21137,Suzuki,Baleno,2004,Universal,10800.0,1600.0,Metan/Propan,Automatic,1880.0,2026
+10403,Toyota,Avensis,2008,Sedan,326100.0,1800.0,Petrol,Manual,6500.0,2026
+6224,Nissan,Qashqai,2019,Crossover,154000.0,1500.0,Diesel,Manual,15870.0,2026
+32298,Hyundai,ix35,2020,SUV,107200.0,2000.0,Diesel,Automatic,19380.0,2026
+14852,BMW,X5,2016,Crossover,209600.0,3000.0,Diesel,Automatic,35000.0,2026
+35230,KIA,Rio,2008,Universal,319500.0,1500.0,Metan/Propan,Manual,1810.0,2026
+15390,Volkswagen,Lupo,2005,Coupe,310800.0,1200.0,Diesel,Manual,2750.0,2026
+15421,Honda,Accord,2024,Sedan,40500.0,2000.0,Hybrid,Automatic,23620.0,2026
+3655,Volvo,S60,2009,Sedan,143300.0,2000.0,Metan/Propan,Automatic,6060.0,2026
+6870,Ford,Kuga,2019,Crossover,39100.0,1600.0,Petrol,Automatic,16000.0,2026
+12362,Mitsubishi,Pajero,1992,Crossover,244300.0,0.0,Electric,Automatic,8120.0,2026
+17265,Mercedes,E Class,1996,Sedan,368000.0,2500.0,Hybrid,Manual,3380.0,2026
+2758,Renault,Scenic,2016,Minivan,205700.0,1500.0,Diesel,Manual,7750.0,2026
+25708,Ford,Fusion,2025,Sedan,8100.0,2000.0,Plug-in Hybrid,Automatic,25000.0,2026
+31256,Toyota,Rav 4,2010,SUV,270700.0,2000.0,Petrol,Manual,5380.0,2026
+38971,Renault,Megane,2011,Universal,337100.0,1500.0,Diesel,Manual,3250.0,2026
+26677,Skoda,Fabia,2014,Universal,291700.0,1400.0,Diesel,Automatic,5070.0,2026
+40921,Mercedes,M Class,2005,SUV,317000.0,0.0,Electric,Automatic,9250.0,2026
+19996,Mercedes,E Class,2013,Sedan,302300.0,2500.0,Petrol,Automatic,11250.0,2026
+23664,Volkswagen,Golf,2008,Hatchback,240000.0,1800.0,Metan/Propan,Manual,4250.0,2026
+8660,BMW,X5,2018,Crossover,158500.0,3000.0,Diesel,Automatic,55000.0,2026
+14224,Audi,Q5,2016,Crossover,188600.0,2000.0,Petrol,Automatic,18120.0,2026
+14527,Lincoln,MKC,2020,Crossover,154300.0,2000.0,Petrol,Automatic,20000.0,2026
+22053,Jaguar,XE,2020,Sedan,77600.0,2000.0,Hybrid,Automatic,22500.0,2026
+4083,Toyota,Avalon,2019,Sedan,121400.0,2500.0,Hybrid,Automatic,21620.0,2026
+27770,Chevrolet,Aveo,2014,Sedan,175600.0,1400.0,Metan/Propan,Manual,1620.0,2026
+19156,Infiniti,G Series,2011,Coupe,147700.0,3700.0,Petrol,Automatic,10000.0,2026
+37224,Nissan,Note,2011,Sedan,138500.0,1500.0,Hybrid,Manual,4620.0,2026
+16128,Volkswagen,Multivan,2022,Microvan,80700.0,2000.0,Diesel,Automatic,43120.0,2026
+36051,BMW,5 Series,1999,Sedan,21500.0,2000.0,Petrol,Manual,2120.0,2026
+30181,Toyota,Land Cruiser,2015,SUV,13800.0,3000.0,Diesel,Automatic,16250.0,2026
+28265,Volkswagen,Touran,2013,Microvan,246600.0,0.0,Electric,Automatic,9120.0,2026
+31832,Toyota,Land Cruiser Prado,2013,SUV,173400.0,2700.0,Petrol,Automatic,16500.0,2026
+17738,Toyota,Corolla,2009,Hatchback,256900.0,1600.0,Petrol,Manual,5250.0,2026
+24817,Nissan,Murano,2009,Crossover,197200.0,3500.0,Metan/Propan,Automatic,10000.0,2026
+35188,Toyota,Avensis,2020,Universal,151100.0,1600.0,Hybrid,Manual,16250.0,2026
+32965,Opel,Vivaro,2009,Microvan,237900.0,1900.0,Diesel,Manual,7250.0,2026
+20639,Mercedes,E Class,2008,Sedan,326800.0,2200.0,Diesel,Automatic,6620.0,2026
+5170,Audi,Q7,2016,Crossover,155200.0,3000.0,Petrol,Automatic,23740.0,2026
+7814,Renault,Grand Scenic,2015,Universal,171300.0,1500.0,Hybrid,Manual,7440.0,2026
+24941,Volkswagen,Passat,2015,Universal,178600.0,1400.0,Petrol,Automatic,9620.0,2026
+40184,Audi,A4,2008,Sedan,289200.0,1800.0,Metan/Propan,Automatic,6250.0,2026
+37162,Ford,Fusion,2022,Sedan,56700.0,2000.0,Hybrid,Automatic,14380.0,2026
+3346,Ford,Kuga,2023,Crossover,50100.0,1500.0,Petrol,Automatic,16250.0,2026
+24553,Honda,Civic,2017,Sedan,241500.0,1500.0,Hybrid,Automatic,9000.0,2026
+20863,BMW,4 series,2021,Sedan,96900.0,1998.0,Petrol,Automatic,24380.0,2026
+6990,Toyota,C-HR,2021,SUV,102700.0,1800.0,Hybrid,Automatic,23110.0,2026
+22505,Audi,A6,2012,Sedan,259400.0,2000.0,Diesel,Manual,11120.0,2026
+15389,Dacia,Sandero,2015,Hatchback,279800.0,1500.0,Hybrid,Manual,6620.0,2026
+13627,Volvo,400 Series,2002,Sedan,350600.0,1800.0,Petrol,Manual,810.0,2026
+8194,Volkswagen,Caddy,2017,Universal,210800.0,1600.0,Diesel,Manual,13870.0,2026
+38016,Audi,A6,2008,Sedan,290200.0,2500.0,Diesel,Automatic,4620.0,2026
+17971,Mercedes,E Class,2017,Sedan,387200.0,2000.0,Metan/Propan,Automatic,16000.0,2026
+12548,Mercedes,Vito,2020,Microvan,219000.0,2146.0,Diesel,Manual,24120.0,2026
+28307,Renault,Kadjar,2022,SUV,139200.0,1500.0,Diesel,Automatic,18060.0,2026
+23538,BMW,X7,2024,SUV,55700.0,3000.0,Diesel,Automatic,115000.0,2026
+4682,Nissan,Qashqai,2023,Crossover,143400.0,1500.0,Diesel,Automatic,17500.0,2026
+3924,Mini,Cooper,2010,Coupe,174700.0,1600.0,Petrol,Manual,5250.0,2026
+4204,Renault,Megane,2019,Universal,193800.0,1461.0,Diesel,Automatic,10620.0,2026
+12689,Hyundai,Tucson,2021,SUV,122100.0,1600.0,Petrol,Automatic,20940.0,2026
+20731,Renault,Grand Scenic,2012,Microvan,190200.0,1500.0,Diesel,Manual,4380.0,2026
+25464,Mercedes,E Class,2013,Sedan,417000.0,2148.0,Diesel,Automatic,11880.0,2026
+17415,Renault,Megane,2016,Universal,192600.0,1500.0,Hybrid,Automatic,8000.0,2026
+11771,Volvo,XC90,2021,Crossover,50000.0,1969.0,Petrol,Automatic,60000.0,2026
+9400,Porsche,Cayenne,2015,Crossover,212700.0,3000.0,Hybrid,Automatic,37500.0,2026
+37541,Opel,Corsa,2016,Hatchback,232200.0,1300.0,Diesel,Automatic,5250.0,2026
+16513,Land Rover,Freelander,2017,Crossover,143400.0,2200.0,Diesel,Automatic,7250.0,2026
+33838,Toyota,Rav 4,2011,Crossover,315500.0,2200.0,Hybrid,Manual,10880.0,2026
+39459,Dodge,Caliber,2011,Hatchback,95500.0,2400.0,Petrol,Automatic,4000.0,2026
+15641,Dacia,Logan Mcv,2014,Universal,192300.0,1400.0,Petrol,Manual,5000.0,2026
+37743,Renault,Laguna,2014,Universal,205500.0,0.0,Electric,Manual,5880.0,2026
+14968,Nissan,Qashqai+2,2015,Sedan,227400.0,1500.0,Diesel,Manual,12250.0,2026
+23979,Volkswagen,Golf,2012,Hatchback,151500.0,1600.0,Petrol,Automatic,4000.0,2026
+21884,Mercedes,C Class,2018,Sedan,96700.0,1800.0,Petrol,Automatic,16880.0,2026
+9744,Volkswagen,Passat,1993,Sedan,323600.0,1800.0,Petrol,Manual,880.0,2026
+32261,Hyundai,Tucson,2021,SUV,128100.0,1600.0,Petrol,Automatic,20940.0,2026
+30889,Lexus,CT Series,2016,Hatchback,138500.0,1800.0,Hybrid,Automatic,13500.0,2026
+17286,Mercedes,R Class,2012,Universal,150700.0,3495.0,Petrol,Automatic,15000.0,2026
+38212,Audi,Q5,2019,SUV,210900.0,2000.0,Diesel,Automatic,32500.0,2026
+6907,KIA,Carnival,2021,Microvan,40700.0,2199.0,Diesel,Automatic,20620.0,2026
+33500,Hyundai,Accent,2024,Sedan,78800.0,1396.0,Petrol,Automatic,13370.0,2026
+36469,GMC,Yukon,2000,SUV,179100.0,5700.0,Petrol,Automatic,9880.0,2026
+33479,Toyota,Corolla Verso,2012,Crossover,175000.0,1600.0,Petrol,Manual,7880.0,2026
+27049,Hyundai,Matrix,2011,Minivan,286600.0,1500.0,Diesel,Manual,4940.0,2026
+34735,Subaru,Legacy,1998,Universal,156300.0,1800.0,Metan/Propan,Automatic,1880.0,2026
+11525,BMW,7 Series,2007,Sedan,183400.0,4400.0,Petrol,Automatic,7500.0,2026
+29216,Toyota,Land Cruiser,2014,SUV,309600.0,5700.0,Metan/Propan,Automatic,30000.0,2026
+24612,Suzuki,SX4,2018,Hatchback,62700.0,1598.0,Petrol,Automatic,10380.0,2026
+32918,Toyota,Auris,2015,Hatchback,249000.0,1600.0,Petrol,Automatic,7500.0,2026
+26763,BMW,5 Series,2015,Universal,307300.0,2000.0,Hybrid,Automatic,7000.0,2026
+34723,Chrysler,Sebring,2006,Sedan,391800.0,1993.0,Petrol,Automatic,3620.0,2026
+30706,Mercedes,C Class,2007,Universal,325400.0,2200.0,Diesel,Automatic,5750.0,2026
+18450,Volkswagen,Golf,2008,Hatchback,163700.0,1900.0,Diesel,Manual,2880.0,2026
+7104,Volkswagen,Caravelle,2017,Microvan,190900.0,2000.0,Diesel,Automatic,22500.0,2026
+26978,Mercedes,Vito,2015,Universal,221100.0,2200.0,Hybrid,Manual,12500.0,2026
+16328,Hyundai,Santa FE,2012,Crossover,125500.0,2700.0,Petrol,Automatic,9620.0,2026
+19630,Mercedes,Citan,2019,Minivan,289400.0,1500.0,Diesel,Manual,6880.0,2026
+30231,Mazda,3,2009,Hatchback,299300.0,1400.0,Metan/Propan,Manual,4380.0,2026
+30457,Hyundai,Elantra,2012,Sedan,199600.0,1591.0,Petrol,Automatic,6880.0,2026
+40759,Mercedes,S Class,2008,Sedan,12300.0,3724.0,Metan/Propan,Automatic,9620.0,2026
+25259,Opel,Combo,2016,Combi,161700.0,1300.0,Diesel,Manual,4250.0,2026
+20420,Porsche,Cayenne,2015,Crossover,344700.0,3000.0,Hybrid,Automatic,37380.0,2026
+15787,Mitsubishi,Outlander,2019,Crossover,197100.0,2000.0,Plug-in Hybrid,Automatic,15620.0,2026
+20324,Mercedes,E Class,2010,Sedan,262400.0,2198.0,Hybrid,Automatic,6880.0,2026
+9717,Toyota,Carina,1993,Sedan,1165200.0,1600.0,Petrol,Manual,880.0,2026
+14959,Toyota,Avensis,2015,Sedan,281500.0,2000.0,Diesel,Manual,11250.0,2026
+18372,Vaz,2112,2012,Crossover,600800.0,1500.0,Metan/Propan,Automatic,3750.0,2026
+14479,Volkswagen,Passat,2014,Universal,297900.0,1400.0,Metan/Propan,Automatic,9750.0,2026
+36908,Skoda,Superb,2016,Sedan,111800.0,1400.0,Petrol,Manual,9380.0,2026
+32049,KIA,Optima,2024,Sedan,45600.0,1999.0,Hybrid,Automatic,22250.0,2026
+2679,Mitsubishi,Outlander,2018,Crossover,213100.0,2000.0,Plug-in Hybrid,Automatic,16000.0,2026
+18436,Mercedes,E Class,2002,Sedan,167300.0,2900.0,Diesel,Manual,4380.0,2026
+22003,Mercedes,B Class,2022,Hatchback,7900.0,0.0,Electric,Automatic,24000.0,2026
+23974,Hyundai,Accent,2008,Sedan,217400.0,1500.0,Petrol,Manual,1380.0,2026
+16055,Renault,Megane,2009,Sedan,280100.0,1600.0,Petrol,Automatic,4000.0,2026
+6454,Chevrolet,Cruze,2023,Sedan,53800.0,1400.0,Petrol,Automatic,12120.0,2026
+30711,Volkswagen,Sharan,2015,Minivan,164300.0,1900.0,Diesel,Automatic,2750.0,2026
+7388,KIA,Sportage,2019,Crossover,137600.0,1600.0,Petrol,Automatic,14940.0,2026
+12455,Mitsubishi,Galant,2001,Sedan,152000.0,2000.0,Petrol,Manual,1250.0,2026
+16039,Volkswagen,Caddy,2017,Minivan,347900.0,2000.0,Metan/Propan,Manual,12880.0,2026
+31041,Hyundai,i20,2017,Sedan,113400.0,0.0,Electric,Manual,6620.0,2026
+31742,BMW,X5,2021,Crossover,61800.0,2000.0,Plug-in Hybrid,Automatic,41870.0,2026
+25233,Volkswagen,Eos,2012,Coupe,178700.0,2000.0,Petrol,Manual,7380.0,2026
+244,Volkswagen,Passat,2005,Combi,208400.0,1800.0,Metan/Propan,Automatic,4810.0,2026
+25268,Nissan,Qashqai,2018,Crossover,202200.0,1500.0,Diesel,Manual,11500.0,2026
+33967,Skoda,Fabia,2009,Universal,314600.0,1400.0,Diesel,Manual,4120.0,2026
+5793,Hyundai,ix35,2019,SUV,189100.0,2000.0,Diesel,Automatic,17500.0,2026
+33458,KIA,Sportage,2026,Crossover,0.0,1600.0,Petrol,Automatic,23380.0,2026
+40249,Volkswagen,Touran,2013,Microvan,242600.0,1400.0,Petrol,Manual,7120.0,2026
+36382,Skoda,Fabia,2014,Universal,236100.0,1200.0,Petrol,Manual,4810.0,2026
+13429,Mitsubishi,Outlander,2020,SUV,122200.0,2000.0,Plug-in Hybrid,Automatic,14880.0,2026
+37976,Mercedes,E Class,2004,Sedan,591400.0,2000.0,Metan/Propan,Manual,3620.0,2026
+1503,Land Rover,Range Rover Evoque,2019,SUV,110700.0,2200.0,Hybrid,Automatic,26250.0,2026
+26716,Mercedes,C Class,2009,Universal,229700.0,2200.0,Diesel,Manual,4880.0,2026
+16763,Lexus,IS Series,2022,Sedan,77800.0,2000.0,Petrol,Automatic,21880.0,2026
+7510,Lincoln,MKZ,2018,Sedan,187200.0,2000.0,Hybrid,Automatic,16120.0,2026
+33695,BMW,5 Series,2008,Sedan,11700.0,2000.0,Hybrid,Manual,6880.0,2026
+27477,Toyota,Auris,2017,Hatchback,128400.0,1400.0,Diesel,Automatic,8620.0,2026
+2756,BMW,X3,2015,Crossover,272700.0,2000.0,Diesel,Manual,14380.0,2026
+36675,GAZ,31029,2008,Minivan,465000.0,2496.0,Metan/Propan,Manual,2500.0,2026
+20283,BMW,X5,2024,Crossover,63400.0,2998.0,Petrol,Automatic,83620.0,2026
+20273,BMW,X2,2024,Crossover,0.0,1998.0,Petrol,Automatic,47380.0,2026
+7771,Toyota,Corolla Verso,2010,Minivan,223900.0,2231.0,Diesel,Manual,6880.0,2026
+21410,Citroen,C3,2017,Hatchback,103600.0,1400.0,Diesel,Manual,6880.0,2026
+25596,Ford,C-Max,2018,Microvan,216000.0,2000.0,Hybrid,Automatic,12870.0,2026
+35297,Skoda,Rapid,2018,Sedan,100900.0,1400.0,Petrol,Automatic,6620.0,2026
+25260,Opel,Combo,2016,Minivan,190100.0,1300.0,Hybrid,Manual,4500.0,2026
+31141,Mercedes,E Class,2010,Sedan,473600.0,1800.0,Petrol,Manual,9380.0,2026
+28458,Mercedes,A Class,2022,Hatchback,48500.0,1595.0,Petrol,Automatic,24690.0,2026
+2952,Mercedes,GLA,2019,Sedan,130700.0,2200.0,Diesel,Automatic,27120.0,2026
+32487,Subaru,Trezia,2016,Sedan,184600.0,1400.0,Diesel,Automatic,7810.0,2026
+28752,Seat,Cordoba,2011,Sedan,172900.0,1400.0,Diesel,Manual,2750.0,2026
+40819,Mercedes,CLS Class,2013,Coupe,98300.0,3200.0,Diesel,Automatic,23750.0,2026
+23378,Audi,100,1995,Sedan,148900.0,2300.0,Petrol,Manual,2750.0,2026
+7524,Renault,Kangoo,2018,Minivan,153000.0,1500.0,Plug-in Hybrid,Manual,5620.0,2026
+3580,Mazda,MX-30,2025,Crossover,0.0,0.0,Electric,Automatic,28740.0,2026
+18529,Opel,Ascona,1993,Sedan,110100.0,1988.0,Petrol,Automatic,1880.0,2026
+12590,Toyota,Auris,2012,Hatchback,342200.0,1400.0,Diesel,Automatic,7000.0,2026
+31404,Skoda,Fabia,2021,Hatchback,47500.0,1400.0,Plug-in Hybrid,Automatic,3250.0,2026
+20946,Hyundai,Getz,2004,Hatchback,142000.0,1400.0,Petrol,Automatic,1560.0,2026
+7114,BMW,5 Series,2018,Sedan,229000.0,2500.0,Diesel,Automatic,24000.0,2026
+33608,Volkswagen,Passat,1999,Universal,461500.0,1897.0,Hybrid,Automatic,1310.0,2026
+36582,Toyota,Corolla Verso,2010,Minivan,270600.0,1800.0,Petrol,Automatic,6500.0,2026
+20071,Opel,Vectra,1999,Hatchback,411400.0,1600.0,Metan/Propan,Automatic,500.0,2026
+14145,Honda,Civic,2023,Hatchback,28100.0,1996.0,Petrol,Automatic,32380.0,2026
+35553,Mercedes,Series (W124),2000,Sedan,458400.0,2200.0,Metan/Propan,Automatic,5000.0,2026
+4798,Toyota,Auris,2016,Hatchback,234000.0,1300.0,Petrol,Automatic,6620.0,2026
+26707,Dacia,Logan Mcv,2012,Universal,1300.0,1400.0,Metan/Propan,Manual,2750.0,2026
+40506,Renault,Laguna,2018,Hatchback,276400.0,1500.0,Diesel,Manual,7500.0,2026
+10487,Toyota,Avensis,2011,Universal,271500.0,2230.0,Plug-in Hybrid,Manual,8940.0,2026
+17637,Peugeot,407,2010,Sedan,297000.0,1800.0,Metan/Propan,Manual,4360.0,2026
+31809,Renault,Megane,2010,Sedan,262100.0,1500.0,Diesel,Automatic,4060.0,2026
+8905,BMW,X5,2018,Crossover,83600.0,3000.0,Petrol,Automatic,34370.0,2026
+40703,Audi,A6,2004,Sedan,309200.0,2400.0,Metan/Propan,Manual,4750.0,2026
+5312,Dacia,Sandero,2015,Hatchback,173000.0,1400.0,Metan/Propan,Manual,4120.0,2026
+7562,Volkswagen,Touareg,2016,SUV,263800.0,3000.0,Hybrid,Automatic,23120.0,2026
+24489,Mitsubishi,Outlander,2016,Crossover,167000.0,2400.0,Metan/Propan,Automatic,14250.0,2026
+18982,Mitsubishi,ASX,2016,SUV,147900.0,1800.0,Petrol,Automatic,11870.0,2026
+34721,Skoda,Citigo,2018,Hatchback,62400.0,999.0,Petrol,Automatic,6000.0,2026
+24206,Opel,Zafira,2009,Minivan,136700.0,2000.0,Petrol,Manual,5250.0,2026
+11687,Toyota,Camry,2023,Sedan,54000.0,2500.0,Hybrid,Automatic,30620.0,2026
+29055,Opel,Zafira,2011,Minivan,137800.0,1900.0,Diesel,Automatic,2940.0,2026
+11444,Toyota,Auris,2012,Hatchback,317100.0,1400.0,Hybrid,Automatic,5000.0,2026
+31935,Opel,Combo,2001,Minivan,188200.0,1400.0,Petrol,Manual,1190.0,2026
+22459,Dacia,Lodgy,2018,Universal,211400.0,1500.0,Diesel,Automatic,8250.0,2026
+40263,Skoda,Fabia,2014,Hatchback,215400.0,1900.0,Hybrid,Manual,6500.0,2026
+7704,Toyota,Verso-S,2016,Minivan,166600.0,1400.0,Diesel,Automatic,9060.0,2026
+38181,Alfa Romeo,156,2007,Sedan,213400.0,1600.0,Petrol,Manual,3250.0,2026
+9599,Chevrolet,Orlando,2016,Universal,201400.0,2000.0,Diesel,Automatic,12000.0,2026
+40481,Mitsubishi,Carisma,2002,Sedan,23500.0,1600.0,Metan/Propan,Manual,2380.0,2026
+40172,Hyundai,Tucson,2022,Crossover,179300.0,1999.0,Diesel,Automatic,19500.0,2026
+4540,Toyota,Auris,2022,Universal,100300.0,1400.0,Diesel,Automatic,13750.0,2026
+5423,Suzuki,Vitara,2022,SUV,60400.0,1400.0,Petrol,Automatic,18690.0,2026
+21941,Mercedes,Vito,2011,Minivan,379100.0,2200.0,Diesel,Automatic,9380.0,2026
+38924,Volkswagen,Transporter,1999,Universal,1200.0,2400.0,Diesel,Automatic,3380.0,2026
+25303,Volkswagen,Golf,2001,SUV,57800.0,1598.0,Petrol,Manual,2120.0,2026
+7885,Audi,Q5,2018,Crossover,221000.0,2000.0,Hybrid,Automatic,24370.0,2026
+35497,Volkswagen,Golf,2014,Hatchback,182900.0,1390.0,Petrol,Automatic,9880.0,2026
+7272,Volkswagen,Passat,2006,Universal,315400.0,1900.0,Diesel,Manual,5190.0,2026
+8712,Toyota,Urban Cruiser,2014,Hatchback,173600.0,1400.0,Diesel,Manual,10500.0,2026
+269,Toyota,Prius c,2019,Hatchback,166700.0,1496.0,Hybrid,Automatic,9370.0,2026
+37900,Volkswagen,Vento,2000,Sedan,260000.0,1800.0,Petrol,Manual,620.0,2026
+729,Ford,Fiesta,2015,Universal,188600.0,1400.0,Metan/Propan,Automatic,5810.0,2026
+9747,BMW,X5,2009,SUV,281100.0,3000.0,Hybrid,Automatic,6880.0,2026
+23361,Renault,Grand Scenic,2015,Universal,237700.0,1300.0,Diesel,Automatic,6880.0,2026
+2811,Honda,Civic,2005,Universal,348600.0,1400.0,Petrol,Manual,2500.0,2026
+11400,Skoda,Superb,2012,Sedan,195100.0,1751.0,Petrol,Automatic,8500.0,2026
+31451,Mazda,3,2018,Sedan,87300.0,1600.0,Petrol,Manual,6500.0,2026
+30774,BMW,1 Series,2012,Hatchback,111900.0,2000.0,Diesel,Automatic,5250.0,2026
+776,Hyundai,ix35,2016,SUV,181800.0,2000.0,Hybrid,Automatic,16000.0,2026
+6728,Toyota,Carina,1999,Hatchback,412000.0,1600.0,Metan/Propan,Manual,2620.0,2026
+26765,Nissan,Qashqai,2015,Crossover,201200.0,1461.0,Diesel,Automatic,10000.0,2026
+9316,Toyota,Prius,2014,Hatchback,255100.0,1800.0,Hybrid,Automatic,8500.0,2026
+21370,Mercedes,M Class,2005,SUV,510100.0,2700.0,Diesel,Automatic,9380.0,2026
+5802,Mercedes,Vito,2005,Microvan,299500.0,2300.0,Diesel,Manual,2860.0,2026
+17074,Nissan,Micra,2005,Hatchback,20400.0,1400.0,Petrol,Automatic,3190.0,2026
+18571,Mercedes,E Class,2006,Sedan,341600.0,3200.0,Metan/Propan,Automatic,4500.0,2026
+37292,Ford,Fusion,2022,Sedan,124400.0,2000.0,Hybrid,Automatic,12120.0,2026
+40041,Honda,CR-V,2007,Crossover,330900.0,2000.0,Metan/Propan,Manual,6500.0,2026
+15347,BMW,X4,2021,SUV,182100.0,2000.0,Diesel,Automatic,36250.0,2026
+27844,Skoda,Octavia,2019,Universal,209800.0,1600.0,Hybrid,Automatic,12250.0,2026
+22179,Nissan,Qashqai,2020,Crossover,119300.0,1461.0,Diesel,Manual,15310.0,2026
+30640,Toyota,Avensis,2009,Universal,284600.0,2000.0,Petrol,Automatic,6880.0,2026
+27546,Porsche,Cayenne,2025,Crossover,16900.0,3000.0,Petrol,Automatic,94880.0,2026
+30238,Opel,Astra,2008,Sedan,224500.0,1600.0,Petrol,Automatic,1880.0,2026
+16142,Opel,Zafira,2013,Minivan,162500.0,1600.0,Metan/Propan,Automatic,8120.0,2026
+9549,BMW,5 Series,2019,Sedan,126000.0,2000.0,Diesel,Automatic,21250.0,2026
+476,Lexus,RX Series,2010,SUV,212700.0,2989.0,Metan/Propan,Automatic,12250.0,2026
+13869,Mercedes,GLE Coupe,2023,Crossover,34000.0,3000.0,Petrol,Automatic,74880.0,2026
+3686,BMW,6 Series,2019,Sedan,161600.0,4000.0,Diesel,Automatic,38120.0,2026
+1870,Skoda,Fabia,2017,Universal,188500.0,1200.0,Petrol,Automatic,6250.0,2026
+14837,Toyota,Highlander,2016,SUV,204000.0,3500.0,Petrol,Automatic,21870.0,2026
+31233,Toyota,Avalon,2018,Sedan,217000.0,2494.0,Hybrid,Automatic,21250.0,2026
+9368,Porsche,Macan,2022,Crossover,53100.0,3000.0,Petrol,Automatic,56120.0,2026
+27480,Dacia,Duster,2024,Crossover,79000.0,1500.0,Diesel,Manual,16120.0,2026
+16602,Volkswagen,Passat,2000,Universal,99600.0,1900.0,Diesel,Automatic,2120.0,2026
+35827,Ford,Orion,1996,Sedan,106000.0,1400.0,Petrol,Manual,560.0,2026
+36187,Mazda,CX-5,2022,Crossover,76700.0,2200.0,Diesel,Automatic,22500.0,2026
+10889,Toyota,C-HR,2023,Crossover,97200.0,1800.0,Hybrid,Automatic,21880.0,2026
+33067,Lexus,Es Series,2019,Sedan,47400.0,2500.0,Hybrid,Automatic,15250.0,2026
+12514,Skoda,Rapid,2022,Hatchback,47200.0,1422.0,Hybrid,Automatic,12500.0,2026
+32323,Opel,Combo,2001,Minivan,438300.0,1700.0,Hybrid,Manual,1620.0,2026
+9272,Toyota,Auris,2020,Universal,237900.0,1400.0,Hybrid,Manual,11250.0,2026
+4401,Renault,Megane,2017,Universal,254700.0,1500.0,Hybrid,Automatic,7500.0,2026
+12965,BMW,5 Series,2011,Sedan,314700.0,3000.0,Plug-in Hybrid,Automatic,11880.0,2026
+13280,Dacia,Logan,2011,Sedan,271200.0,1390.0,Petrol,Manual,2000.0,2026
+4946,Dacia,Logan Mcv,2023,Universal,58500.0,1500.0,Plug-in Hybrid,Manual,11860.0,2026
+36157,Renault,Scenic,2004,Minivan,454500.0,1900.0,Hybrid,Manual,2880.0,2026
+17876,Mercedes,Vito,2019,Minivan,350600.0,2200.0,Diesel,Manual,17500.0,2026
+25674,Ford,Fusion,2021,Sedan,155200.0,2000.0,Hybrid,Automatic,18120.0,2026
+28575,Volkswagen,Polo,2017,Hatchback,164300.0,1200.0,Diesel,Manual,4620.0,2026
+28507,Opel,Astra,2014,Universal,259900.0,1300.0,Hybrid,Automatic,5620.0,2026
+15132,Suzuki,Vitara,2021,Crossover,36500.0,1600.0,Petrol,Automatic,18310.0,2026
+33471,Volkswagen,Touran,2014,Minivan,179900.0,1400.0,Petrol,Manual,7000.0,2026
+13896,Mercedes,E Class,2019,Sedan,182200.0,2200.0,Hybrid,Automatic,30000.0,2026
+16838,Skoda,Superb,2017,Sedan,165000.0,1800.0,Petrol,Manual,10620.0,2026
+7236,Mercedes,GLE,2021,Crossover,158600.0,2200.0,Diesel,Automatic,42500.0,2026
+40139,Fiat,Marea,2004,Minivan,395400.0,1900.0,Diesel,Manual,1750.0,2026
+27789,Hyundai,i20,2018,Hatchback,56400.0,1400.0,Petrol,Automatic,5380.0,2026
+18422,Opel,Corsa,2009,Hatchback,85300.0,1000.0,Petrol,Automatic,2810.0,2026
+17541,Zaz,968,1985,Coupe,10900.0,1100.0,Petrol,Manual,1000.0,2026
+2016,Lincoln,MKZ,2018,Sedan,124900.0,2000.0,Hybrid,Automatic,15000.0,2026
+3900,Opel,Vectra,1996,Sedan,13900.0,1600.0,Petrol,Automatic,1500.0,2026
+38359,Volkswagen,Passat,2013,Universal,256000.0,1900.0,Diesel,Automatic,4440.0,2026
+13801,Volkswagen,Golf,1996,Cabriolet,110100.0,1800.0,Petrol,Automatic,4000.0,2026
+18059,Toyota,Corolla,2024,Hatchback,24300.0,1998.0,Petrol,Automatic,19310.0,2026
+8475,Lexus,IS Series,2019,Sedan,166800.0,2500.0,Hybrid,Automatic,25000.0,2026
+30875,Audi,A4,2006,Sedan,275000.0,2000.0,Metan/Propan,Automatic,4620.0,2026
+2365,Dacia,Logan,2016,Sedan,210200.0,1400.0,Metan/Propan,Manual,3750.0,2026
+24611,Volkswagen,Golf,2008,Hatchback,348000.0,1900.0,Diesel,Manual,2500.0,2026
+31458,Chevrolet,Trax,2019,SUV,115400.0,1400.0,Petrol,Manual,10250.0,2026
+30564,Honda,CR-V,2015,SUV,69400.0,2200.0,Diesel,Manual,5250.0,2026
+29751,Nissan,Leaf,2017,Hatchback,101900.0,0.0,Electric,Automatic,10500.0,2026
+3687,Mazda,RX-8,2009,Coupe,99100.0,1300.0,Petrol,Automatic,5620.0,2026
+2361,Ford,Kuga,2022,SUV,170700.0,1500.0,Diesel,Manual,17490.0,2026
+17327,Opel,Astra,2011,Universal,283000.0,1600.0,Petrol,Manual,4620.0,2026
+14597,Volkswagen,Jetta,2018,Sedan,193800.0,1400.0,Hybrid,Automatic,10870.0,2026
+19023,Citroen,Berlingo,2006,Microvan,27800.0,1900.0,Diesel,Manual,2250.0,2026
+9585,Toyota,Avensis,2019,Sedan,165800.0,2000.0,Diesel,Automatic,16120.0,2026
+35639,Skoda,Octavia,2011,Universal,266600.0,1600.0,Petrol,Automatic,6000.0,2026
+32802,Mazda,323,2008,Universal,244700.0,1300.0,Petrol,Manual,1880.0,2026
+40477,Mercedes,CLK Class,2003,Sedan,290400.0,1996.0,Petrol,Automatic,4060.0,2026
+20093,Mercedes,Vito,2011,Universal,346600.0,3000.0,Diesel,Automatic,9940.0,2026
+17815,BMW,X4,2019,Crossover,203700.0,2000.0,Hybrid,Automatic,32750.0,2026
+33796,Ford,Fusion,2018,Sedan,123200.0,2000.0,Plug-in Hybrid,Automatic,15620.0,2026
+7061,BMW,5 Series,2010,Sedan,294000.0,2500.0,Hybrid,Automatic,10000.0,2026
+28620,Audi,A6,2005,Universal,257300.0,2500.0,Diesel,Automatic,6250.0,2026
+19306,Skoda,Octavia,2019,Universal,210800.0,1800.0,Petrol,Automatic,13120.0,2026
+20154,Ford,Mondeo,2017,Sedan,249000.0,1596.0,Petrol,Manual,7880.0,2026
+27078,Fiat,Doblo Cargo,2010,Minivan,162100.0,1300.0,Hybrid,Manual,3000.0,2026
+5451,Ford,Focus,2023,Hatchback,22000.0,1000.0,Petrol,Automatic,12000.0,2026
+38309,Peugeot,206,2007,Hatchback,291000.0,1000.0,Petrol,Automatic,1000.0,2026
+25335,BMW,X5,2019,Crossover,170000.0,2000.0,Plug-in Hybrid,Automatic,38120.0,2026
+35421,Mazda,323,2001,Sedan,197700.0,1500.0,Petrol,Manual,2380.0,2026
+10325,Renault,Scenic,2019,Minivan,192500.0,1500.0,Diesel,Automatic,9750.0,2026
+39789,Zaz,968,1993,Sedan,56700.0,887.0,Petrol,Automatic,1620.0,2026
+27130,Mercedes,C Class,2006,Sedan,224700.0,2200.0,Diesel,Manual,5620.0,2026
+25614,Opel,Combo,2001,Combi,297400.0,1400.0,Petrol,Manual,1120.0,2026
+40752,Dacia,Sandero,2015,Hatchback,118900.0,1200.0,Petrol,Automatic,5500.0,2026
+26599,Mercedes,Vito,2016,Microvan,330300.0,2200.0,Diesel,Manual,11000.0,2026
+24266,Lexus,GS Series,2010,Sedan,210700.0,2998.0,Petrol,Automatic,11250.0,2026
+25277,Hyundai,Sonata,2011,Sedan,173900.0,2000.0,Metan/Propan,Automatic,5750.0,2026
+23994,Ford,Fiesta,2009,Hatchback,175700.0,1400.0,Plug-in Hybrid,Manual,1940.0,2026
+105,Audi,A6,2002,Sedan,31200.0,2400.0,Metan/Propan,Manual,3440.0,2026
+2402,Ford,Kuga,2022,SUV,170800.0,1500.0,Diesel,Manual,18690.0,2026
+15101,Skoda,Octavia,2014,Universal,188700.0,1400.0,Petrol,Automatic,7500.0,2026
+22671,Nissan,X-Trail,2008,Crossover,185400.0,2200.0,Diesel,Automatic,2500.0,2026
+21018,Toyota,Auris,2019,Universal,254600.0,1800.0,Hybrid,Automatic,9870.0,2026
+26618,GMC,Envoy,2007,SUV,13900.0,4200.0,Metan/Propan,Automatic,15380.0,2026
+6303,Citroen,DS3,2017,Hatchback,171000.0,1400.0,Hybrid,Automatic,7940.0,2026
+31552,KIA,Niro,2022,Crossover,69500.0,1600.0,Hybrid,Automatic,17440.0,2026
+16310,Toyota,Auris,2018,Sedan,184400.0,1400.0,Diesel,Automatic,11190.0,2026
+8219,BMW,2 Series,2021,Universal,187200.0,1500.0,Hybrid,Automatic,17750.0,2026
+35715,Dacia,Dokker,2019,Universal,79000.0,1200.0,Petrol,Manual,10940.0,2026
+26965,Toyota,Auris,2022,Universal,183900.0,0.0,Electric,Manual,13750.0,2026
+18011,Volkswagen,Bora,2008,Sedan,182300.0,1800.0,Metan/Propan,Manual,2380.0,2026
+32820,Nissan,Qashqai,2013,Crossover,233700.0,1500.0,Diesel,Manual,8380.0,2026
+7450,Vaz,2115,2014,Sedan,193900.0,1600.0,Petrol,Automatic,2310.0,2026
+16537,Skoda,Fabia,2011,Universal,278700.0,1422.0,Diesel,Manual,4120.0,2026
+4308,Toyota,Avalon,2020,Sedan,95700.0,2500.0,Hybrid,Automatic,25000.0,2026
+5729,Volkswagen,Caddy,2012,Minivan,275200.0,1998.0,Hybrid,Manual,4880.0,2026
+19555,Nissan,Qashqai,2022,Crossover,85500.0,1500.0,Diesel,Manual,17500.0,2026
+6354,Mercedes,E Class,2011,Sedan,329200.0,0.0,Electric,Automatic,8500.0,2026
+9267,Subaru,Impreza,2022,Sedan,107200.0,2000.0,Petrol,Automatic,22370.0,2026
+20216,Citroen,DS5,2020,Hatchback,156700.0,2000.0,Hybrid,Automatic,13190.0,2026
+3268,Volkswagen,Passat,2016,Universal,190300.0,1395.0,Petrol,Automatic,9500.0,2026
+25037,Skoda,Yeti,2017,Crossover,191600.0,1400.0,Petrol,Manual,6250.0,2026
+21759,Dacia,Logan,2016,Microvan,171900.0,1500.0,Hybrid,Manual,7120.0,2026
+11607,BMW,5 Series,2010,Sedan,305700.0,2500.0,Hybrid,Automatic,11880.0,2026
+29156,Dacia,Logan Mcv,2020,Universal,186400.0,1500.0,Diesel,Manual,9500.0,2026
+31867,Honda,Civic,2010,Hatchback,323100.0,1396.0,Petrol,Manual,4250.0,2026
+33552,Mercedes,E Class,2023,Sedan,35900.0,3500.0,Diesel,Automatic,43750.0,2026
+2761,Mercedes,Vito,2006,Minivan,283100.0,2200.0,Hybrid,Automatic,4990.0,2026
+8273,Renault,Kadjar,2021,Crossover,166500.0,0.0,Electric,Automatic,15500.0,2026
+31037,Hyundai,ix20,2016,Hatchback,128200.0,1396.0,Diesel,Manual,9000.0,2026
+21246,Mercedes,E Class,1999,Coupe,444900.0,2200.0,Metan/Propan,Automatic,4310.0,2026
+4098,Vaz,2102,1986,Universal,35800.0,1300.0,Petrol,Manual,4120.0,2026
+37180,Toyota,Yaris,2015,Hatchback,130000.0,998.0,Petrol,Manual,6120.0,2026
+21320,Volkswagen,Passat,1999,Universal,161100.0,2000.0,Petrol,Manual,1500.0,2026
+33230,Ford,Mondeo,2011,Universal,250000.0,2000.0,Hybrid,Manual,5620.0,2026
+8746,Audi,Q7,2023,Crossover,33600.0,2000.0,Petrol,Automatic,57500.0,2026
+16344,Audi,A6,2010,Sedan,273700.0,2400.0,Metan/Propan,Manual,8000.0,2026
+40780,Volkswagen,Passat,1998,Universal,267100.0,1800.0,Metan/Propan,Automatic,2060.0,2026
+37481,Toyota,Hilux,2021,Pickup,111300.0,0.0,Electric,Automatic,37750.0,2026
+21223,Renault,Fluence,2017,Sedan,56000.0,0.0,Electric,Automatic,9720.0,2026
+39199,Mazda,626,1996,Sedan,508200.0,1998.0,Petrol,Manual,1250.0,2026
+40197,Mazda,3,2012,Hatchback,177600.0,1598.0,Petrol,Automatic,6250.0,2026
+345,Ford,Fusion,2008,Hatchback,388500.0,1400.0,Hybrid,Automatic,5120.0,2026
+40346,KIA,Pride,2005,Minivan,191900.0,1400.0,Petrol,Manual,1380.0,2026
+17766,Volkswagen,Golf,2008,Universal,313900.0,0.0,Electric,Manual,4250.0,2026
+14572,Toyota,Auris,2021,Universal,152100.0,1800.0,Hybrid,Automatic,14870.0,2026
+11952,BMW,7 Series,2020,Sedan,43000.0,2984.0,Petrol,Automatic,47500.0,2026
+9464,Audi,Q5,2022,Crossover,62800.0,2000.0,Petrol,Automatic,26870.0,2026
+37561,BMW,5 Series,1999,Sedan,273300.0,2000.0,Petrol,Manual,2880.0,2026
+18062,Mercedes,CLK Class,2003,Coupe,233300.0,3200.0,Petrol,Automatic,5380.0,2026
+13284,Citroen,Berlingo,2013,Combi,325500.0,1868.0,Diesel,Manual,2880.0,2026
+29858,Mercedes,V Class,2021,Microvan,149500.0,0.0,Electric,Automatic,48750.0,2026
+11487,Renault,Megane,2017,Minivan,233200.0,1500.0,Diesel,Manual,7120.0,2026
+12541,BMW,3 Series,2025,Sedan,41400.0,1998.0,Petrol,Automatic,44380.0,2026
+12313,Toyota,Corolla,2012,Hatchback,219800.0,1400.0,Diesel,Automatic,6250.0,2026
+12686,Mercedes,S Class,2021,Sedan,78400.0,2987.0,Hybrid,Automatic,62500.0,2026
+8376,Suzuki,Vitara,2020,Crossover,83300.0,1373.0,Petrol,Automatic,18310.0,2026
+11571,Hyundai,ix35,2018,SUV,97700.0,2000.0,Diesel,Automatic,17120.0,2026
+10395,Hyundai,Getz,2010,Coupe,282400.0,1400.0,Petrol,Automatic,3120.0,2026
+36950,Nissan,Leaf,2018,Universal,64900.0,0.0,Electric,Automatic,11880.0,2026
+11510,Volvo,XC90,2012,Crossover,266200.0,2400.0,Hybrid,Automatic,16620.0,2026
+14498,Volkswagen,Passat,2012,Sedan,267800.0,2000.0,Diesel,Automatic,10370.0,2026
+270,Renault,Grand Scenic,2017,Universal,202600.0,1500.0,Plug-in Hybrid,Automatic,9370.0,2026
+2444,Mercedes,C Class,2005,Universal,312600.0,2200.0,Diesel,Manual,2060.0,2026
+24681,Renault,Megane,2012,Sedan,275000.0,1461.0,Hybrid,Manual,4120.0,2026
+15886,Toyota,Avensis,2007,Sedan,136400.0,0.0,Electric,Manual,2500.0,2026
+15118,Toyota,Prius,2020,Hatchback,166800.0,1800.0,Hybrid,Automatic,10880.0,2026
+32684,Opel,Kadett,1995,Sedan,2900.0,2000.0,Petrol,Automatic,940.0,2026
+15301,BMW,5 Series,2022,Sedan,42300.0,2000.0,Petrol,Automatic,34560.0,2026
+25007,Skoda,Superb,2014,Universal,226000.0,1900.0,Petrol,Automatic,7500.0,2026
+7519,Mercedes,GLC,2024,SUV,31300.0,2000.0,Petrol,Automatic,38620.0,2026
+8892,BMW,5 Series,2002,Sedan,332200.0,2000.0,Petrol,Automatic,4500.0,2026
+26701,Opel,Zafira,2009,Minivan,250800.0,2000.0,Diesel,Automatic,6250.0,2026
+18566,BMW,5 Series,2007,Sedan,3200.0,3000.0,Diesel,Automatic,3880.0,2026
+16766,Volkswagen,Passat,2013,Universal,299100.0,2000.0,Diesel,Manual,8620.0,2026
+16504,Audi,A4,2001,Sedan,117800.0,1600.0,Petrol,Manual,2620.0,2026
+38360,Mercedes,E Class,2020,Sedan,265500.0,2200.0,Diesel,Automatic,23740.0,2026
+28822,UAZ,Altele,1999,SUV,30100.0,2400.0,Petrol,Automatic,17500.0,2026
+8001,Hyundai,Tucson,2022,Crossover,144700.0,2000.0,Petrol,Automatic,21120.0,2026
+9858,Volkswagen,Golf,2012,Hatchback,204500.0,1400.0,Petrol,Manual,6610.0,2026
+20618,Toyota,Corolla,2011,Sedan,291300.0,1600.0,Metan/Propan,Automatic,5500.0,2026
+642,Toyota,Prius,2013,Hatchback,293600.0,1500.0,Hybrid,Automatic,7500.0,2026
+4445,Porsche,Cayenne,2013,SUV,164900.0,4800.0,Petrol,Automatic,17000.0,2026
+26656,Land Rover,Range Rover,2010,SUV,2200.0,4400.0,Metan/Propan,Automatic,12000.0,2026
+3161,Jeep,Grand Cherokee,2010,SUV,313900.0,3700.0,Metan/Propan,Automatic,8750.0,2026
+35140,Toyota,Corolla,2007,Hatchback,164200.0,1400.0,Petrol,Automatic,4310.0,2026
+33725,Honda,Accord,2008,Sedan,286100.0,2000.0,Metan/Propan,Manual,4880.0,2026
+36032,Skoda,Superb,2012,Sedan,163000.0,1800.0,Petrol,Manual,7250.0,2026
+23297,Volkswagen,Passat,1998,Sedan,290400.0,1800.0,Petrol,Manual,1380.0,2026
+12962,Renault,Grand Scenic,2018,Minivan,191900.0,1500.0,Diesel,Manual,9750.0,2026
+34004,BMW,7 Series,2024,Sedan,500.0,1600.0,Hybrid,Automatic,55750.0,2026
+34050,Volkswagen,Passat,2017,Universal,200000.0,1400.0,Metan/Propan,Automatic,10620.0,2026
+23539,Lancia,Kappa,2006,Sedan,344500.0,2400.0,Diesel,Manual,3120.0,2026
+13570,Volkswagen,Transporter,2003,Microvan,388500.0,2500.0,Diesel,Automatic,4000.0,2026
+11351,Honda,CR-V,2018,SUV,136100.0,2199.0,Hybrid,Manual,20820.0,2026
+9587,Ford,C-Max,2021,Hatchback,71300.0,2000.0,Hybrid,Automatic,14250.0,2026
+3999,Honda,Civic,1994,Hatchback,413400.0,1300.0,Petrol,Manual,1000.0,2026
+28389,Audi,A8,2013,Sedan,236900.0,2800.0,Petrol,Automatic,16060.0,2026
+15404,BMW,X3,2010,Crossover,230200.0,2000.0,Diesel,Automatic,6880.0,2026
+8734,Volkswagen,Golf,2014,Hatchback,167600.0,2000.0,Diesel,Automatic,15000.0,2026
+10947,Lexus,RX Series,2019,SUV,86600.0,3500.0,Hybrid,Automatic,31250.0,2026
+13858,Toyota,Avensis,2014,Universal,214500.0,1987.0,Petrol,Automatic,11500.0,2026
+28203,Volvo,XC70,2013,Universal,288700.0,2400.0,Diesel,Automatic,12500.0,2026
+5770,Dacia,Logan Mcv,2012,Universal,268500.0,1400.0,Petrol,Manual,2620.0,2026
+27270,KIA,Sorento,2016,Crossover,154400.0,2000.0,Hybrid,Automatic,10380.0,2026
+30884,Skoda,Rapid,2023,Cabriolet,24700.0,2000.0,Metan/Propan,Automatic,10680.0,2026
+18735,Seat,Arosa,2007,Coupe,244000.0,999.0,Petrol,Automatic,1750.0,2026
+432,Nissan,Qashqai+2,2016,Microvan,238100.0,1500.0,Hybrid,Manual,9750.0,2026
+2474,Ford,Focus,2020,Universal,169400.0,1500.0,Plug-in Hybrid,Automatic,9620.0,2026
+15028,Chevrolet,Nubira,2012,Universal,151300.0,1800.0,Metan/Propan,Automatic,4000.0,2026
+40212,Nissan,Qashqai,2020,Crossover,174700.0,1500.0,Diesel,Automatic,15500.0,2026
+23070,Mercedes,E Class,2020,Sedan,83800.0,2143.0,Diesel,Automatic,33750.0,2026
+34562,Mercedes,E Class,2010,Sedan,174100.0,0.0,Electric,Automatic,4310.0,2026
+15930,Opel,Corsa,2017,Hatchback,173700.0,1300.0,Hybrid,Manual,6500.0,2026
+15432,Nissan,X-Trail,2021,SUV,117400.0,1600.0,Plug-in Hybrid,Automatic,20380.0,2026
+1546,Dacia,Logan,2014,Minivan,13600.0,1600.0,Metan/Propan,Manual,1500.0,2026
+5316,Toyota,Yaris,2019,Hatchback,125600.0,1500.0,Hybrid,Automatic,10310.0,2026
+25956,Volkswagen,Polo,2008,Hatchback,203100.0,0.0,Electric,Manual,3750.0,2026
+3954,Nissan,Primera,1998,Sedan,402400.0,1600.0,Petrol,Automatic,1810.0,2026
+30896,BMW,3 Series,2008,Universal,323000.0,1999.0,Diesel,Automatic,6620.0,2026
+3665,Mercedes,E Class,2005,Sedan,344700.0,2200.0,Diesel,Automatic,2500.0,2026
+2556,Toyota,Auris,2019,Universal,172100.0,1798.0,Hybrid,Automatic,12000.0,2026
+25385,Volkswagen,Caddy,2013,Minivan,221000.0,1900.0,Diesel,Manual,5370.0,2026
+23821,Toyota,Yaris,2012,Sedan,168200.0,1497.0,Petrol,Automatic,6620.0,2026
+13780,Lexus,Es Series,2021,Sedan,103200.0,2500.0,Hybrid,Automatic,26880.0,2026
+1159,Skoda,Superb,2021,Sedan,110200.0,2000.0,Diesel,Automatic,29380.0,2026
+21741,BMW,1 Series,2021,Hatchback,140600.0,1600.0,Diesel,Manual,13500.0,2026
+6598,Volkswagen,Caravelle,2012,Minivan,304600.0,2500.0,Diesel,Automatic,10250.0,2026
+28914,Volkswagen,Touareg,2012,SUV,268200.0,2500.0,Diesel,Automatic,13120.0,2026
+13744,Chevrolet,Camaro,2024,Coupe,2900.0,2000.0,Petrol,Automatic,30380.0,2026
+38851,BMW,3 Series,2009,Sedan,240200.0,2000.0,Hybrid,Automatic,2380.0,2026
+31947,BMW,3 Series,2005,Sedan,282400.0,2000.0,Diesel,Manual,4000.0,2026
+32742,Renault,Megane,2017,Minivan,230400.0,1461.0,Hybrid,Automatic,9500.0,2026
+31115,Volkswagen,Passat,2014,Universal,263900.0,2000.0,Diesel,Automatic,8750.0,2026
+27638,Hyundai,Santa FE,2015,SUV,205300.0,2200.0,Plug-in Hybrid,Automatic,17120.0,2026
+22752,Volkswagen,Transporter,2000,Minivan,315600.0,2500.0,Petrol,Automatic,2500.0,2026
+8884,Renault,Scenic,2022,Sedan,144000.0,1500.0,Diesel,Automatic,14370.0,2026
+35122,BMW,5 Series,2006,SUV,312800.0,525.0,Diesel,Automatic,6880.0,2026
+34376,Mazda,CX-7,2013,Crossover,227900.0,2300.0,Petrol,Automatic,8310.0,2026
+35829,Brilliance,BS6,2012,Sedan,366200.0,2400.0,Metan/Propan,Automatic,2120.0,2026
+19954,Opel,Zafira,2012,Microvan,236200.0,1800.0,Petrol,Manual,6250.0,2026
+26211,Volkswagen,Passat,2013,Universal,21600.0,1400.0,Petrol,Automatic,6500.0,2026
+22814,Toyota,Corolla,2012,Sedan,185100.0,1400.0,Plug-in Hybrid,Manual,8440.0,2026
+19136,Ford,Focus,2022,Universal,164700.0,1500.0,Hybrid,Automatic,11620.0,2026
+10082,BMW,X5,2020,Crossover,134900.0,2000.0,Hybrid,Automatic,46870.0,2026
+13597,Skoda,Octavia,2026,Hatchback,0.0,1400.0,Petrol,Automatic,26260.0,2026
+19045,Suzuki,S-Cross,2022,Crossover,61500.0,1000.0,Petrol,Automatic,17500.0,2026
+8337,Nissan,Qashqai,2020,Crossover,107600.0,1200.0,Petrol,Automatic,15940.0,2026
+6615,Dacia,Logan,2015,Sedan,210000.0,1500.0,Diesel,Manual,3750.0,2026
+9083,Hyundai,Santa FE,2019,Crossover,154300.0,2000.0,Petrol,Automatic,19370.0,2026
+25756,Mercedes,E Class,2012,Sedan,299300.0,3000.0,Diesel,Automatic,9380.0,2026
+36827,Volkswagen,Passat,2017,Sedan,141900.0,1800.0,Petrol,Manual,10500.0,2026
+9033,Skoda,Octavia,2016,Universal,236600.0,1400.0,Petrol,Manual,8750.0,2026
+17710,Skoda,Superb,2014,Sedan,291500.0,2000.0,Diesel,Automatic,12000.0,2026
+9349,Volkswagen,Scirocco,2016,Coupe,188300.0,1400.0,Petrol,Manual,10620.0,2026
+22328,Mercedes,CLK Class,2005,Cabriolet,158400.0,2000.0,Petrol,Manual,2190.0,2026
+19130,Skoda,Fabia,2011,Hatchback,113500.0,1400.0,Diesel,Manual,3750.0,2026
+23666,Mitsubishi,Space Star,2004,Hatchback,248900.0,1834.0,Petrol,Automatic,2380.0,2026
+4310,BMW,3 Series,2004,Sedan,1008800.0,2000.0,Petrol,Automatic,4120.0,2026
+13654,Dacia,Sandero Stepway,2020,Hatchback,115500.0,898.0,Petrol,Automatic,7000.0,2026
+24060,Daihatsu,Terios,2014,Crossover,211900.0,1500.0,Metan/Propan,Automatic,5620.0,2026
+17682,Toyota,Corolla,2010,Hatchback,219900.0,2000.0,Diesel,Manual,3380.0,2026
+8995,Ford,Mustang,2022,Coupe,48000.0,2300.0,Petrol,Automatic,30620.0,2026
+5928,Volkswagen,Golf,2023,Hatchback,22000.0,2000.0,Diesel,Automatic,25000.0,2026
+34937,Nissan,Qashqai,2012,SUV,28400.0,0.0,Electric,Automatic,6750.0,2026
+24164,Lexus,CT Series,2020,Hatchback,150100.0,1800.0,Hybrid,Automatic,16880.0,2026
+40123,Lexus,RX Series,2021,SUV,156400.0,2494.0,Hybrid,Automatic,48750.0,2026
+8947,Toyota,Yaris,2014,Hatchback,254600.0,1400.0,Hybrid,Automatic,6870.0,2026
+21174,Nissan,Serena,1997,Minivan,377100.0,1600.0,Petrol,Automatic,2250.0,2026
+1524,Mercedes,E Class,2008,Sedan,425400.0,0.0,Electric,Automatic,6880.0,2026
+35702,Toyota,Urban Cruiser,2014,Crossover,181700.0,1329.0,Petrol,Manual,8880.0,2026
+33446,Toyota,Verso,2021,Universal,125400.0,0.0,Electric,Automatic,15620.0,2026
+15698,Volkswagen,Golf,2006,Hatchback,287000.0,1400.0,Petrol,Manual,3440.0,2026
+36414,Nissan,Primera,2008,Universal,263600.0,1800.0,Petrol,Manual,4880.0,2026
+8043,BMW,X3,2012,Crossover,347500.0,1995.0,Diesel,Automatic,12500.0,2026
+13400,Ford,Galaxy,2003,Minivan,254400.0,2300.0,Metan/Propan,Manual,5750.0,2026
+10775,Mercedes,E Class,2013,Sedan,241200.0,3000.0,Diesel,Automatic,7380.0,2026
+29009,BMW,5 Series,2023,Sedan,20100.0,2999.0,Petrol,Automatic,53750.0,2026
+2903,Audi,A6,2017,Sedan,118600.0,2000.0,Petrol,Manual,17000.0,2026
+6563,Mitsubishi,L Series,2014,Pickup,317400.0,2500.0,Diesel,Manual,9380.0,2026
+31844,Audi,A6,2007,Universal,229400.0,0.0,Electric,Automatic,2000.0,2026
+12780,Renault,Megane,2019,Hatchback,160400.0,1500.0,Diesel,Manual,7880.0,2026
+23085,Toyota,Corolla,2010,Hatchback,251400.0,1400.0,Diesel,Manual,6250.0,2026
+34385,Opel,Astra,2016,Universal,232200.0,1400.0,Metan/Propan,Manual,6880.0,2026
+27065,Ford,C-Max,2017,Microvan,202600.0,2000.0,Hybrid,Automatic,11250.0,2026
+11128,Toyota,Auris,2012,Hatchback,243700.0,1400.0,Hybrid,Manual,6880.0,2026
+4195,Mini,Countryman,2017,Sedan,160600.0,1600.0,Petrol,Automatic,12250.0,2026
+38741,Citroen,C4,2012,Hatchback,103700.0,1400.0,Petrol,Automatic,2750.0,2026
+5811,BMW,1 Series,2012,Universal,206200.0,1600.0,Petrol,Automatic,7490.0,2026
+28236,Toyota,Rav 4,2010,Universal,166600.0,1998.0,Metan/Propan,Automatic,8500.0,2026
+37059,Hyundai,Tucson,2024,SUV,24400.0,2000.0,Hybrid,Automatic,20000.0,2026
+4737,Ford,Tourneo Connect,2009,Minivan,237600.0,1800.0,Metan/Propan,Manual,5000.0,2026
+32326,Opel,Astra,2016,Hatchback,182100.0,1400.0,Petrol,Automatic,6500.0,2026
+9650,Hyundai,Santa FE,2018,Crossover,141000.0,2200.0,Diesel,Automatic,22500.0,2026
+4120,Ford,Focus,2020,Sedan,188300.0,1500.0,Hybrid,Manual,10940.0,2026
+10730,Mercedes,A Class,2020,Hatchback,129500.0,1500.0,Diesel,Automatic,15620.0,2026
+496,Volkswagen,Caddy,2014,Minivan,284300.0,1595.0,Petrol,Manual,11880.0,2026
+24099,Skoda,Superb,2024,Sedan,86600.0,2000.0,Hybrid,Automatic,36250.0,2026
+2056,Toyota,Auris,2020,Hatchback,160400.0,1800.0,Hybrid,Automatic,15880.0,2026
+23410,Volvo,XC90,2020,SUV,104100.0,2000.0,Diesel,Automatic,25620.0,2026
+1825,Ford,Transit Connect,2015,Minivan,220700.0,1798.0,Plug-in Hybrid,Manual,6250.0,2026
+22278,Renault,Megane,2014,Sedan,236200.0,1500.0,Hybrid,Manual,5380.0,2026
+39578,Brilliance,BS6,2014,Sedan,147300.0,2000.0,Petrol,Automatic,2750.0,2026
+14906,Volkswagen,Jetta,2018,Sedan,176400.0,1400.0,Hybrid,Automatic,11500.0,2026
+23897,Volkswagen,Golf,2017,Hatchback,187200.0,2000.0,Petrol,Automatic,15620.0,2026
+20947,Volkswagen,Passat,1997,Crossover,260400.0,2000.0,Petrol,Manual,1620.0,2026
+4106,Nissan,Qashqai,2023,Crossover,147300.0,1600.0,Hybrid,Automatic,21000.0,2026
+19173,Skoda,Octavia,2020,Universal,135900.0,2000.0,Diesel,Automatic,22380.0,2026
+25084,Nissan,Almera,2002,Sedan,169000.0,1400.0,Petrol,Manual,1870.0,2026
+15280,Renault,Grand Scenic,2019,Minivan,171100.0,1500.0,Diesel,Automatic,10120.0,2026
+4545,Skoda,Superb,2021,Sedan,177700.0,2000.0,Diesel,Automatic,25500.0,2026
+18329,Hyundai,Santa FE,2022,SUV,126500.0,2199.0,Diesel,Automatic,27370.0,2026
+36752,Toyota,Auris,2017,Hatchback,87800.0,1800.0,Hybrid,Automatic,7250.0,2026
+5861,Audi,A6,2019,Sedan,207000.0,2000.0,Diesel,Automatic,24310.0,2026
+19090,KIA,Sorento,2016,SUV,191400.0,2199.0,Diesel,Automatic,15000.0,2026
+39924,Mazda,CX-7,2015,Crossover,89900.0,2300.0,Petrol,Automatic,12440.0,2026
+14066,Toyota,Avensis,2018,Universal,215100.0,2200.0,Hybrid,Automatic,11250.0,2026
+14026,Mercedes,E Class,2019,Sedan,216800.0,2200.0,Hybrid,Automatic,26870.0,2026
+27073,BMW,X6,2016,Coupe,172800.0,4000.0,Diesel,Automatic,41250.0,2026
+11013,Opel,Corsa,2011,Hatchback,200100.0,1300.0,Diesel,Automatic,3250.0,2026
+4206,Ford,Escape,2023,Crossover,58300.0,1500.0,Petrol,Automatic,17500.0,2026
+2107,Mitsubishi,Outlander,2008,Crossover,224600.0,2000.0,Metan/Propan,Manual,6620.0,2026
+15981,Volkswagen,Passat,2001,Sedan,114700.0,2000.0,Petrol,Manual,3120.0,2026
+17941,BMW,3 Series,1998,Sedan,66100.0,1600.0,Petrol,Manual,2190.0,2026
+12819,Opel,Combo,2010,Universal,213800.0,1400.0,Petrol,Automatic,4380.0,2026
+5817,Volkswagen,Golf,1994,Hatchback,405900.0,1576.0,Petrol,Manual,1060.0,2026
+34743,Volkswagen,Golf,2006,Hatchback,225600.0,2000.0,Metan/Propan,Automatic,4750.0,2026
+28217,Opel,Corsa,2017,Hatchback,180700.0,1300.0,Hybrid,Manual,6000.0,2026
+30018,Daewoo,Tacuma,2007,Minivan,163500.0,1600.0,Petrol,Manual,2810.0,2026
+22419,Dacia,Lodgy,2017,Universal,163400.0,1461.0,Diesel,Manual,8690.0,2026
+26080,Hyundai,ix35,2018,Crossover,88100.0,1998.0,Petrol,Automatic,14250.0,2026
+33669,Volkswagen,Caddy,2011,Pickup,238100.0,1900.0,Diesel,Manual,3190.0,2026
+12912,Lincoln,Town Car,1991,Sedan,69800.0,5000.0,Petrol,Automatic,4500.0,2026
+19077,Toyota,Prius,2022,Hatchback,73800.0,1800.0,Hybrid,Automatic,15000.0,2026
+13668,Volvo,C30,2015,Hatchback,143700.0,1560.0,Plug-in Hybrid,Manual,5000.0,2026
+27343,Vaz,2105,1989,Sedan,95500.0,1450.0,Petrol,Automatic,1500.0,2026
+26454,KIA,Carnival,2020,Minivan,134400.0,2199.0,Diesel,Automatic,22120.0,2026
+20602,Mercedes,E Class,2016,Sedan,137600.0,1800.0,Petrol,Automatic,19060.0,2026
+27588,Fiat,Qubo,2013,Microvan,189900.0,1400.0,Petrol,Automatic,5440.0,2026
+6157,Opel,Astra,2016,Hatchback,232500.0,1300.0,Plug-in Hybrid,Manual,7380.0,2026
+34085,Mitsubishi,Outlander,2019,SUV,159800.0,1998.0,Plug-in Hybrid,Automatic,16120.0,2026
+32807,Nissan,Almera,2006,Cabriolet,17500.0,1600.0,Petrol,Manual,3120.0,2026
+38984,Mercedes,B Class,2015,Hatchback,153100.0,1991.0,Hybrid,Automatic,6500.0,2026
+9484,Toyota,Auris,2018,Universal,148600.0,1800.0,Hybrid,Automatic,12250.0,2026
+13199,Volkswagen,Passat,2023,Sedan,75300.0,1400.0,Petrol,Automatic,15620.0,2026
+7879,BMW,7 Series,2015,Sedan,267700.0,0.0,Electric,Automatic,25000.0,2026
+26474,Hyundai,Tucson,2022,Crossover,153000.0,1995.0,Diesel,Automatic,21620.0,2026
+13915,Honda,CR-V,2015,Crossover,198600.0,2354.0,Petrol,Automatic,14370.0,2026
+276,Subaru,Trezia,2016,Hatchback,123400.0,1400.0,Diesel,Automatic,9120.0,2026
+5813,BMW,7 Series,2005,Sedan,122300.0,3000.0,Diesel,Automatic,5620.0,2026
+25841,Renault,Laguna,2016,Hatchback,361800.0,1500.0,Diesel,Manual,8750.0,2026
+11238,Nissan,Leaf,2016,Hatchback,119600.0,0.0,Electric,Automatic,9880.0,2026
+32659,Peugeot,107,2011,Hatchback,148800.0,998.0,Petrol,Automatic,2250.0,2026
+14748,Audi,A3,2020,Sedan,98500.0,2000.0,Petrol,Automatic,18000.0,2026
+8412,BMW,5 Series,2017,Sedan,330400.0,2000.0,Diesel,Automatic,21250.0,2026
+2573,Mazda,3,2010,Hatchback,242000.0,1400.0,Petrol,Automatic,4310.0,2026
+8129,Citroen,C4 Picasso,2016,Microvan,215700.0,1560.0,Diesel,Automatic,8750.0,2026
+26313,Toyota,Auris,2020,Universal,179100.0,1400.0,Diesel,Manual,11380.0,2026
+19182,Nissan,Pathfinder,2010,SUV,226500.0,2500.0,Diesel,Manual,11880.0,2026
+27654,Skoda,Octavia,2010,Minivan,1500.0,1400.0,Diesel,Manual,2440.0,2026
+37884,Audi,Altele,2025,Sedan,23900.0,2950.0,Petrol,Automatic,53750.0,2026
+33480,Volkswagen,Touareg,2010,SUV,230300.0,0.0,Electric,Automatic,9750.0,2026
+7595,Citroen,C3,2021,Hatchback,173800.0,1600.0,Diesel,Automatic,7750.0,2026
+19665,Hyundai,Genesis,2025,SUV,2000.0,2959.0,Diesel,Automatic,85370.0,2026
+22843,Peugeot,Expert,2015,Minivan,212700.0,2000.0,Diesel,Manual,8750.0,2026
+39130,Toyota,Corolla,2008,Sedan,182700.0,1400.0,Petrol,Automatic,5000.0,2026
+13978,Lexus,RX Series,2020,Crossover,74300.0,3456.0,Hybrid,Automatic,35620.0,2026
+33076,Honda,Civic,2011,Hatchback,149200.0,1600.0,Petrol,Automatic,4620.0,2026
+4086,Mercedes,C Class,2002,Sedan,336500.0,2200.0,Petrol,Automatic,2120.0,2026
+33574,Mercedes,M Class,2005,SUV,306500.0,2700.0,Diesel,Automatic,9250.0,2026
+39870,Mazda,5,2011,Minivan,156100.0,2300.0,Petrol,Automatic,3620.0,2026
+13795,Nissan,Almera,2009,Hatchback,217900.0,1500.0,Diesel,Manual,3750.0,2026
+16303,Ford,Fusion,2015,Hatchback,190100.0,1400.0,Diesel,Automatic,6000.0,2026
+10810,Opel,Meriva,2015,Hatchback,180800.0,1400.0,Metan/Propan,Manual,5000.0,2026
+28450,Chevrolet,Aveo,2020,Sedan,14000.0,1200.0,Petrol,Manual,9000.0,2026
+31463,Opel,Zafira,2011,Minivan,178600.0,1800.0,Metan/Propan,Manual,7000.0,2026
+14588,Dacia,Duster,2018,Crossover,123700.0,1200.0,Petrol,Manual,11250.0,2026
+11509,Mitsubishi,Outlander,2019,Crossover,219500.0,2000.0,Plug-in Hybrid,Automatic,16750.0,2026
+9356,Dacia,Logan Mcv,2014,Universal,502100.0,1400.0,Metan/Propan,Manual,4250.0,2026
+16997,Mercedes,Citan,2019,Minivan,188500.0,1500.0,Diesel,Manual,11750.0,2026
+28807,Ford,Fusion,2010,Universal,122700.0,1400.0,Diesel,Automatic,2940.0,2026
+20953,Ford,Kuga,2022,Universal,140900.0,1500.0,Petrol,Automatic,17750.0,2026
+8645,Audi,A4,2023,Sedan,26100.0,2000.0,Petrol,Automatic,30000.0,2026
+36309,Mercedes,GL Class,2014,SUV,195100.0,3000.0,Hybrid,Automatic,16880.0,2026
+32950,Mazda,2,2014,Hatchback,241000.0,1500.0,Petrol,Manual,5120.0,2026
+13506,Mercedes,E Class,2010,Sedan,356400.0,2700.0,Diesel,Automatic,4620.0,2026
+31708,Skoda,Superb,2021,Sedan,154000.0,1400.0,Petrol,Manual,14880.0,2026
+38651,Lexus,RX Series,2015,SUV,120900.0,3500.0,Petrol,Automatic,16250.0,2026
+33442,Volkswagen,Caddy,2010,Combi,470900.0,1890.0,Diesel,Manual,4500.0,2026
+33459,Hyundai,Getz,2009,Hatchback,217600.0,1000.0,Petrol,Automatic,3110.0,2026
+2261,Nissan,Qashqai,2013,Crossover,219600.0,1500.0,Diesel,Manual,8620.0,2026
+29062,Opel,Corsa,2001,Coupe,28600.0,1200.0,Petrol,Automatic,1190.0,2026
+13912,Honda,CR-V,2018,Crossover,190300.0,2200.0,Diesel,Automatic,21500.0,2026
+17468,Renault,Clio,2012,Minivan,131100.0,1200.0,Petrol,Manual,3870.0,2026
+13541,Skoda,Kodiaq,2023,SUV,29200.0,2000.0,Petrol,Automatic,35000.0,2026
+8978,Land Rover,Range Rover Sport,2011,Crossover,321900.0,2700.0,Plug-in Hybrid,Automatic,15000.0,2026
+11725,Dacia,Logan Mcv,2018,Universal,154400.0,900.0,Petrol,Manual,6250.0,2026
+26549,Toyota,Avensis,2013,Universal,293900.0,2200.0,Diesel,Manual,9750.0,2026
+26460,Hyundai,Santa FE,2021,SUV,153200.0,1995.0,Diesel,Automatic,21620.0,2026
+10795,Dacia,Sandero Stepway,2022,Hatchback,97400.0,900.0,Petrol,Automatic,8500.0,2026
+22254,Renault,Clio,1997,Hatchback,14000.0,1400.0,Petrol,Manual,440.0,2026
+38461,BMW,5 Series,1998,Sedan,371200.0,2000.0,Petrol,Manual,2750.0,2026
+520,Ford,Focus,2017,Universal,190300.0,1000.0,Petrol,Automatic,6250.0,2026
+31922,Volkswagen,Passat CC,2018,Sedan,171000.0,2000.0,Petrol,Automatic,13100.0,2026
+33414,Seat,Toledo,2012,Hatchback,190900.0,1900.0,Diesel,Automatic,8120.0,2026
+4116,Audi,A7,2020,Sedan,202800.0,2000.0,Diesel,Automatic,21120.0,2026
+20305,Mercedes,E Class,2001,Sedan,338400.0,2000.0,Petrol,Manual,3250.0,2026
+12285,Renault,Megane,2015,Universal,227500.0,1500.0,Hybrid,Manual,6380.0,2026
+25196,Volkswagen,Passat,2011,Universal,259200.0,2000.0,Petrol,Automatic,5880.0,2026
+13846,Mercedes,E Class,2017,Sedan,154700.0,1796.0,Petrol,Automatic,20000.0,2026
+24116,Infiniti,QX70,2019,Crossover,86600.0,3700.0,Petrol,Automatic,28620.0,2026
+2331,Chevrolet,Epica,2012,Sedan,222800.0,2000.0,Hybrid,Automatic,6240.0,2026
+40084,Audi,Altele,2023,Sedan,31500.0,2500.0,Petrol,Automatic,41250.0,2026
+21582,BMW,5 Series,2010,Sedan,224100.0,3000.0,Diesel,Automatic,3750.0,2026
+33977,Volkswagen,Passat,2019,Universal,197500.0,1600.0,Diesel,Automatic,13750.0,2026
+29993,Toyota,C-HR,2023,Crossover,139300.0,1800.0,Hybrid,Automatic,23740.0,2026
+11996,Chevrolet,Aveo,2016,Sedan,148200.0,1398.0,Petrol,Manual,5620.0,2026
+15024,Audi,80,1997,Sedan,200000.0,2000.0,Petrol,Manual,2370.0,2026
+35686,Volvo,XC90,2008,SUV,210800.0,2900.0,Metan/Propan,Automatic,7750.0,2026
+3814,BMW,X5,2024,SUV,0.0,3000.0,Petrol,Automatic,55000.0,2026
+13844,BMW,5 Series,2018,Sedan,121600.0,3000.0,Hybrid,Automatic,26870.0,2026
+29454,Dacia,Duster,2021,SUV,181500.0,1500.0,Diesel,Automatic,11250.0,2026
+7284,Nissan,Primera,2009,Sedan,252800.0,1999.0,Metan/Propan,Automatic,4120.0,2026
+34827,Toyota,Previa,2007,Minivan,549700.0,2000.0,Hybrid,Automatic,4380.0,2026
+10535,Ford,Fusion,2018,Sedan,187000.0,2000.0,Hybrid,Automatic,14870.0,2026
+8160,Ford,Escape,2022,Crossover,124600.0,1500.0,Petrol,Automatic,16870.0,2026
+10351,Opel,Zafira,2007,Minivan,288600.0,2000.0,Diesel,Automatic,4370.0,2026
+15702,Seat,Ibiza,2017,Universal,202800.0,1200.0,Diesel,Manual,7060.0,2026
+34970,Skoda,Fabia,2009,Universal,303600.0,1400.0,Diesel,Manual,4560.0,2026
+15106,Opel,Antara,2014,SUV,173400.0,2000.0,Diesel,Automatic,8120.0,2026
+9741,Volvo,800 Series,2000,Sedan,292800.0,2000.0,Metan/Propan,Automatic,1500.0,2026
+32131,Toyota,Rav 4,2021,SUV,100000.0,2497.0,Hybrid,Automatic,25000.0,2026
+11456,Honda,Prelude,1992,Coupe,311400.0,2000.0,Petrol,Manual,3250.0,2026
+4790,Toyota,Corolla,2012,Universal,232200.0,1399.0,Hybrid,Automatic,7440.0,2026
+1812,Hyundai,Getz,2009,Hatchback,21400.0,1500.0,Diesel,Manual,3740.0,2026
+11005,Honda,Clarity,2023,Sedan,25000.0,1500.0,Plug-in Hybrid,Automatic,21250.0,2026
+37855,UAZ,469,2005,Cabriolet,6700.0,2000.0,Petrol,Manual,3120.0,2026
+8433,Lexus,CT Series,2017,Hatchback,221900.0,1800.0,Hybrid,Automatic,14000.0,2026
+19847,Skoda,Rapid,2020,Hatchback,209100.0,0.0,Electric,Automatic,8500.0,2026
+19058,Mercedes,E Class,2019,Sedan,262100.0,3000.0,Hybrid,Automatic,24000.0,2026
+18620,Renault,Megane,2017,Universal,180800.0,1500.0,Diesel,Automatic,7870.0,2026
+26198,Dacia,Duster,2017,Crossover,208600.0,1500.0,Diesel,Automatic,7500.0,2026
+3447,Volvo,V60,2020,Universal,225500.0,2400.0,Plug-in Hybrid,Automatic,17380.0,2026
+38321,Volkswagen,Jetta,1996,Sedan,415000.0,1600.0,Metan/Propan,Manual,1500.0,2026
+21601,Mitsubishi,Pajero Sport,2011,SUV,178600.0,0.0,Electric,Manual,10880.0,2026
+11968,Toyota,Auris,2018,Universal,249700.0,1800.0,Hybrid,Automatic,12250.0,2026
+38266,Rover,400 Series,2001,Hatchback,975800.0,1600.0,Petrol,Manual,1880.0,2026
+23526,Honda,CR-V,2016,Crossover,148600.0,2000.0,Petrol,Automatic,12380.0,2026
+33485,Renault,Megane,2022,Universal,121700.0,1500.0,Diesel,Manual,13750.0,2026
+14343,Toyota,Yaris,2012,Sedan,120200.0,1500.0,Petrol,Automatic,7250.0,2026
+16283,Chevrolet,Aveo,2011,Sedan,262800.0,1400.0,Metan/Propan,Automatic,3940.0,2026
+26699,Nissan,Leaf,2023,Hatchback,11500.0,0.0,Electric,Automatic,26250.0,2026
+20867,Dacia,Sandero,2015,Hatchback,204500.0,1200.0,Petrol,Automatic,4440.0,2026
+6719,Skoda,Yeti,2019,Crossover,167100.0,1800.0,Petrol,Automatic,14000.0,2026
+35462,BMW,X5,2015,SUV,119900.0,3000.0,Diesel,Automatic,38750.0,2026
+23199,BMW,3 Series,2002,Sedan,213000.0,1800.0,Petrol,Manual,2310.0,2026
+34994,Opel,Vivaro,2013,Microvan,362800.0,1998.0,Diesel,Automatic,8190.0,2026
+4602,Dacia,Duster,2021,Crossover,150900.0,0.0,Electric,Manual,12120.0,2026
+15220,Nissan,Qashqai,2022,SUV,146200.0,1600.0,Diesel,Automatic,20620.0,2026
+32604,Lexus,GS Series,2020,Sedan,129200.0,3500.0,Hybrid,Automatic,32110.0,2026
+10683,Mercedes,C Class,2015,Sedan,253000.0,2200.0,Diesel,Automatic,13620.0,2026
+17136,Mazda,Tribute,2008,Crossover,269200.0,1998.0,Petrol,Automatic,6250.0,2026
+17633,Mercedes,C Class,2006,Sedan,336400.0,2000.0,Metan/Propan,Manual,5620.0,2026
+9181,Toyota,Avensis,2016,Universal,222400.0,2200.0,Diesel,Manual,12750.0,2026
+35247,Toyota,Auris,2020,Universal,158400.0,1500.0,Diesel,Manual,10370.0,2026
+24019,Renault,Kangoo,2019,Minivan,160000.0,1500.0,Diesel,Manual,7750.0,2026
+2006,Isuzu,Altele,1994,SUV,131700.0,2559.0,Petrol,Manual,1190.0,2026
+22682,Volkswagen,Passat,2011,Hatchback,348100.0,2000.0,Hybrid,Automatic,3720.0,2026
+20414,Volkswagen,Touareg,2012,SUV,177800.0,2500.0,Hybrid,Automatic,15620.0,2026
+2978,BMW,5 Series,2022,Sedan,117700.0,2000.0,Diesel,Automatic,34880.0,2026
+28532,Hyundai,Tucson,2010,Crossover,257800.0,2000.0,Diesel,Automatic,7200.0,2026
+39998,Honda,Civic,2013,Sedan,256000.0,1300.0,Hybrid,Automatic,6880.0,2026
+8051,Mercedes,E Class,2021,Sedan,13300.0,2000.0,Petrol,Automatic,31870.0,2026
+35836,Renault,Scenic,2010,Sedan,205300.0,0.0,Electric,Manual,3500.0,2026
+22693,Rover,45,2005,Hatchback,170200.0,1400.0,Metan/Propan,Manual,1880.0,2026
+20770,Ford,Courier,2005,Minivan,198600.0,2000.0,Hybrid,Manual,2060.0,2026
+32948,Mazda,323,1999,Sedan,399400.0,1500.0,Petrol,Automatic,1250.0,2026
+32486,Chevrolet,Captiva,2013,SUV,247900.0,2000.0,Diesel,Automatic,9380.0,2026
+8882,Toyota,Prius,2018,Hatchback,155200.0,1800.0,Hybrid,Automatic,12250.0,2026
+38431,Toyota,Rav 4,2004,SUV,186600.0,2000.0,Petrol,Automatic,2620.0,2026
+14958,Mercedes,M Class,2018,Crossover,173100.0,2200.0,Diesel,Automatic,34880.0,2026
+34011,Volkswagen,Passat,1995,Universal,320800.0,1800.0,Petrol,Automatic,1000.0,2026
+1317,Toyota,Camry,2010,Sedan,152100.0,2400.0,Metan/Propan,Automatic,6880.0,2026
+1990,Lexus,NX Series,2020,Crossover,146700.0,2500.0,Hybrid,Automatic,27190.0,2026
+26676,Skoda,Fabia,2014,Universal,258600.0,1400.0,Diesel,Manual,5000.0,2026
+21186,Seat,Alhambra,2004,Minivan,273100.0,2000.0,Metan/Propan,Automatic,4500.0,2026
+3429,BMW,5 Series,2022,Sedan,193900.0,2000.0,Hybrid,Automatic,35250.0,2026
+31880,Opel,Astra,2010,Minivan,313600.0,1901.0,Diesel,Manual,2120.0,2026
+39312,KIA,Clarus,2005,Hatchback,162300.0,2000.0,Petrol,Manual,3120.0,2026
+13462,Honda,Accord,2000,Sedan,250800.0,2000.0,Petrol,Automatic,3120.0,2026
+34107,Toyota,GT86,2017,Coupe,48600.0,2000.0,Petrol,Automatic,21250.0,2026
+18118,Honda,Civic,2005,Sedan,225200.0,1500.0,Petrol,Manual,5000.0,2026
+36895,Opel,Kadett,1996,Coupe,198000.0,1400.0,Petrol,Manual,690.0,2026
+4953,Hyundai,Santa FE,2020,Crossover,217500.0,2200.0,Diesel,Automatic,24880.0,2026
+7268,Dacia,Logan,2010,Sedan,299200.0,1400.0,Petrol,Manual,3440.0,2026
+6916,Audi,A6,2023,Sedan,13600.0,2995.0,Petrol,Automatic,42500.0,2026
+16990,Toyota,Matrix,2008,Minivan,204800.0,1800.0,Metan/Propan,Automatic,4880.0,2026
+11360,Volkswagen,Golf Plus,2010,Hatchback,281600.0,1900.0,Hybrid,Automatic,5620.0,2026
+39587,Nissan,Almera,1998,Sedan,189200.0,1600.0,Petrol,Manual,880.0,2026
+27793,Toyota,Rav 4,2016,Crossover,137900.0,2200.0,Hybrid,Automatic,9750.0,2026
+11796,Nissan,Qashqai,2015,Universal,1300.0,1461.0,Diesel,Automatic,9000.0,2026
+17479,Skoda,Fabia,2017,Universal,188300.0,1200.0,Hybrid,Manual,6190.0,2026
+20270,BMW,5 Series,2022,Sedan,80600.0,1995.0,Hybrid,Automatic,39880.0,2026
+38300,Nissan,Primera,1997,Sedan,364600.0,1600.0,Petrol,Manual,1120.0,2026
+12811,Mercedes,E Class,2006,Sedan,387400.0,2200.0,Diesel,Automatic,5810.0,2026
+9686,Toyota,Corolla,2021,Sedan,141400.0,1400.0,Diesel,Automatic,12060.0,2026
+6541,Volkswagen,Transporter,2014,Microvan,203200.0,2000.0,Hybrid,Automatic,12500.0,2026
+19167,BMW,3 Series,2003,Sedan,361300.0,1998.0,Diesel,Manual,4380.0,2026
+18106,Mazda,626,2004,Hatchback,261700.0,1800.0,Metan/Propan,Manual,1250.0,2026
+37637,KIA,Ceed,2013,Hatchback,193600.0,1600.0,Petrol,Automatic,5000.0,2026
+17355,BMW,3 Series,2021,Sedan,138100.0,2000.0,Plug-in Hybrid,Automatic,29880.0,2026
+38847,Land Rover,Freelander,2014,SUV,151700.0,2200.0,Diesel,Automatic,6880.0,2026
+1258,Skoda,Superb,2014,Sedan,315700.0,2000.0,Hybrid,Automatic,12500.0,2026
+37489,Audi,A4,2008,Sedan,153500.0,1800.0,Petrol,Manual,3880.0,2026
+34253,Toyota,Rav 4,2008,Crossover,170600.0,2000.0,Petrol,Manual,4500.0,2026
+32012,Mercedes,S Class,2013,Coupe,289800.0,3000.0,Metan/Propan,Automatic,17500.0,2026
+24533,Toyota,Land Cruiser Prado,2019,SUV,159200.0,2700.0,Petrol,Automatic,27500.0,2026
+9770,BMW,X3,2018,Crossover,108500.0,1995.0,Diesel,Automatic,23120.0,2026
+29764,Toyota,Corolla,2010,Sedan,290600.0,1390.0,Diesel,Automatic,6000.0,2026
+22937,Volkswagen,Passat,2017,Universal,326800.0,1598.0,Diesel,Automatic,8120.0,2026
+36873,Toyota,Prius,2023,Hatchback,45700.0,1800.0,Hybrid,Automatic,12880.0,2026
+33112,Opel,Tigra,2000,Coupe,351600.0,1400.0,Petrol,Manual,2500.0,2026
+13392,Suzuki,Jimny,2007,SUV,177400.0,1364.0,Metan/Propan,Manual,4380.0,2026
+30528,BMW,X5,2012,SUV,172700.0,3000.0,Hybrid,Automatic,12500.0,2026
+17134,Mazda,2,2012,Hatchback,2400.0,1400.0,Hybrid,Automatic,2500.0,2026
+16391,Ford,Focus,2020,Universal,140700.0,999.0,Petrol,Automatic,7750.0,2026
+36394,Mercedes,C Class,2008,Universal,596300.0,2196.0,Hybrid,Automatic,5440.0,2026
+37483,Opel,Astra,2017,Universal,224400.0,1300.0,Diesel,Manual,8750.0,2026
+18929,Audi,Q7,2022,SUV,49100.0,2000.0,Petrol,Automatic,48750.0,2026
+26003,Audi,80,1998,Sedan,392600.0,2000.0,Metan/Propan,Automatic,2250.0,2026
+26178,Seat,Arosa,2006,Hatchback,146100.0,1000.0,Petrol,Manual,1620.0,2026
+17254,Renault,Kangoo,2006,Minivan,176600.0,1900.0,Diesel,Automatic,2120.0,2026
+10081,Lexus,RX Series,2010,Crossover,304500.0,3300.0,Metan/Propan,Automatic,13750.0,2026
+7057,Dacia,Logan,2014,Sedan,293300.0,1400.0,Metan/Propan,Manual,2750.0,2026
+39541,Renault,Clio,2011,Sedan,172000.0,1400.0,Petrol,Manual,3690.0,2026
+40738,Toyota,Avensis,2012,Sedan,305600.0,0.0,Electric,Manual,9310.0,2026
+13126,Toyota,Yaris,2012,Coupe,209800.0,1000.0,Metan/Propan,Manual,3880.0,2026
+25679,Renault,Megane,2022,Universal,104400.0,1461.0,Diesel,Automatic,16250.0,2026
+13047,BMW,X5,2018,Crossover,231200.0,2993.0,Diesel,Automatic,37500.0,2026
+16897,Mazda,MPV,2007,Minivan,502300.0,2000.0,Diesel,Manual,3120.0,2026
+29698,Mercedes,M Class,2013,SUV,264700.0,3200.0,Diesel,Automatic,9620.0,2026
+15655,Volkswagen,Vento,1998,Sedan,22000.0,1781.0,Petrol,Manual,1380.0,2026
+31613,Volkswagen,Golf,2018,Hatchback,85300.0,2000.0,Petrol,Automatic,14750.0,2026
+39405,Vaz,2114,2012,Hatchback,99800.0,1600.0,Petrol,Manual,2000.0,2026
+17329,Toyota,Land Cruiser,2018,Crossover,120000.0,2700.0,Metan/Propan,Automatic,32250.0,2026
+39105,Peugeot,1007,2011,Hatchback,155500.0,1400.0,Petrol,Automatic,2620.0,2026
+17380,Audi,A8,2003,Sedan,359100.0,2500.0,Diesel,Automatic,4620.0,2026
+18419,Suzuki,Wagon R+,2006,Universal,243200.0,1298.0,Petrol,Automatic,1750.0,2026
+34643,Volvo,XC90,2021,SUV,131700.0,1969.0,Hybrid,Automatic,28620.0,2026
+26962,Mazda,CX-30,2026,Crossover,0.0,2000.0,Petrol,Automatic,33000.0,2026
+1237,Lexus,RX Series,2009,SUV,213500.0,2995.0,Metan/Propan,Automatic,11000.0,2026
+24945,Audi,Q5,2023,SUV,66000.0,1984.0,Petrol,Automatic,39750.0,2026
+22983,KIA,Sportage,2025,SUV,31100.0,1600.0,Petrol,Automatic,21810.0,2026
+29226,Volkswagen,Vento,1998,Sedan,30800.0,1800.0,Petrol,Automatic,1560.0,2026
+31607,Renault,Scenic,2009,Minivan,207100.0,1500.0,Diesel,Manual,3880.0,2026
+38520,Audi,A6,2000,Sedan,537900.0,2500.0,Diesel,Manual,2810.0,2026
+28824,Rover,25,2009,Hatchback,1200.0,1111.0,Petrol,Manual,2120.0,2026
+6321,Toyota,Auris,2015,Hatchback,226400.0,1400.0,Diesel,Automatic,7750.0,2026
+33302,Audi,A3,2019,Hatchback,194100.0,1400.0,Petrol,Automatic,15750.0,2026
+3414,Volkswagen,Transporter,1998,Minivan,274800.0,2400.0,Diesel,Automatic,3000.0,2026
+30752,Suzuki,Alto,2010,Hatchback,684900.0,1000.0,Petrol,Manual,1380.0,2026
+38997,Honda,CR-V,2026,Crossover,8100.0,2000.0,Hybrid,Automatic,25380.0,2026
+30080,Opel,Mokka,2017,Crossover,233000.0,1700.0,Diesel,Automatic,13120.0,2026
+15004,Ford,Galaxy,2008,Minivan,342200.0,1900.0,Plug-in Hybrid,Manual,4560.0,2026
+37437,Ford,Fiesta,2019,Hatchback,36000.0,999.0,Petrol,Automatic,11120.0,2026
+24799,Honda,Accord,1998,Sedan,113400.0,2000.0,Metan/Propan,Manual,1500.0,2026
+20160,BMW,5 Series,2006,Sedan,241400.0,2800.0,Metan/Propan,Automatic,6880.0,2026
+22041,Volkswagen,Passat,2000,Universal,266100.0,2000.0,Metan/Propan,Manual,3060.0,2026
+15862,Land Rover,Range Rover Sport,2013,SUV,216100.0,4400.0,Metan/Propan,Automatic,16880.0,2026
+2316,Skoda,Roomster,2017,Minivan,69200.0,1200.0,Petrol,Manual,7000.0,2026
+10323,Renault,Captur,2026,Crossover,0.0,1600.0,Plug-in Hybrid,Automatic,32320.0,2026
+40379,Rover,45,2008,Sedan,272500.0,1600.0,Metan/Propan,Manual,3190.0,2026
+18909,Renault,Safrane,1999,Hatchback,534000.0,2199.0,Petrol,Manual,810.0,2026
+5942,Honda,CR-V,2012,SUV,169900.0,2400.0,Petrol,Automatic,11870.0,2026
+10689,Ford,S-Max,2011,Minivan,227400.0,1800.0,Diesel,Automatic,5250.0,2026
+14384,Toyota,Auris,2022,Hatchback,185100.0,1400.0,Diesel,Manual,13750.0,2026
+39698,Mazda,626,1998,Sedan,137700.0,1800.0,Petrol,Automatic,1940.0,2026
+40376,BMW,5 Series,2020,Sedan,143100.0,1995.0,Plug-in Hybrid,Automatic,31120.0,2026
+22393,Renault,Megane,2020,Universal,224300.0,1498.0,Hybrid,Manual,8620.0,2026
+31013,Vaz,2102,1990,Universal,15700.0,1198.0,Petrol,Automatic,15000.0,2026
+40294,KIA,Ceed Sw,2026,Universal,0.0,1600.0,Petrol,Automatic,22880.0,2026
+9771,Ford,EcoSport,2000,Universal,2500.0,1600.0,Petrol,Manual,810.0,2026
+20983,BAIC,EU5,2025,Sedan,0.0,0.0,Electric,Automatic,29370.0,2026
+40769,Audi,A4,2006,Sedan,348500.0,2500.0,Diesel,Manual,2500.0,2026
+10245,Mercedes,A Class,2016,Hatchback,134400.0,1700.0,Petrol,Automatic,9380.0,2026
+18365,Rover,600 Series,2001,Sedan,11800.0,1800.0,Metan/Propan,Manual,880.0,2026
+28817,Opel,Insignia,2017,Sedan,193600.0,0.0,Electric,Automatic,10620.0,2026
+26266,Renault,Megane,2009,Sedan,318500.0,1500.0,Diesel,Automatic,2750.0,2026
+7283,Audi,A6,2007,Universal,346400.0,2500.0,Diesel,Manual,5000.0,2026
+38895,Volvo,XC90,2012,SUV,235000.0,2400.0,Diesel,Automatic,16250.0,2026
+24048,KIA,Rio,2006,Sedan,223000.0,1500.0,Petrol,Automatic,1620.0,2026
+40576,Renault,Grand Scenic,2020,Minivan,162000.0,1500.0,Diesel,Automatic,9990.0,2026
+6416,Mercedes,GLK Class,2018,Crossover,162600.0,2200.0,Diesel,Automatic,25000.0,2026
+27639,Skoda,Fabia,2009,Universal,207300.0,1400.0,Petrol,Manual,2250.0,2026
+15668,Mercedes,B Class,2018,Hatchback,122500.0,1590.0,Petrol,Manual,14990.0,2026
+35115,Mercedes,GLK Class,2019,Crossover,62000.0,2200.0,Diesel,Automatic,37500.0,2026
+2113,Opel,Corsa,2013,Hatchback,341300.0,1300.0,Diesel,Manual,4310.0,2026
+2785,Renault,Scenic,2018,Universal,186400.0,1500.0,Diesel,Manual,8740.0,2026
+31477,BMW,X6,2019,SUV,131400.0,3000.0,Metan/Propan,Automatic,16250.0,2026
+25116,Nissan,Note,2020,Hatchback,201600.0,1500.0,Diesel,Manual,8560.0,2026
+6093,Renault,Scenic,2020,Universal,202500.0,1500.0,Diesel,Automatic,10190.0,2026
+17819,Mitsubishi,Montero Sport,2001,Crossover,107800.0,3500.0,Petrol,Automatic,8750.0,2026
+33332,Mitsubishi,Galant,1996,Sedan,321000.0,1800.0,Petrol,Automatic,2500.0,2026
+15428,Audi,A4,2016,Universal,134700.0,2000.0,Plug-in Hybrid,Automatic,7750.0,2026
+23119,BMW,7 Series,2008,Sedan,381600.0,2993.0,Diesel,Automatic,9440.0,2026
+27529,Opel,Corsa,2018,Hatchback,161900.0,1300.0,Hybrid,Automatic,7250.0,2026
+21077,Mitsubishi,Pajero,2006,SUV,215600.0,3148.0,Diesel,Automatic,9250.0,2026
+38420,Opel,Vectra,2003,Universal,174200.0,1600.0,Petrol,Manual,1500.0,2026
+28144,Audi,A4,2010,Universal,267300.0,2999.0,Diesel,Manual,7120.0,2026
+3191,Mercedes,S Class,2003,Sedan,379300.0,2996.0,Diesel,Automatic,14380.0,2026
+33105,Skoda,Fabia,2013,Universal,191000.0,1422.0,Diesel,Manual,6000.0,2026
+27977,Dacia,Logan,2020,Sedan,330100.0,1200.0,Metan/Propan,Manual,3940.0,2026
+28085,Mazda,5,2011,Minivan,184900.0,1800.0,Metan/Propan,Manual,4310.0,2026
+34344,Peugeot,Partner,2011,Minivan,278900.0,1600.0,Petrol,Manual,4190.0,2026
+22748,Volkswagen,Caddy,2013,Minivan,326200.0,1900.0,Hybrid,Manual,6880.0,2026
+36790,Peugeot,208,2013,Hatchback,189200.0,1400.0,Diesel,Manual,3120.0,2026
+21631,Audi,A4,2007,Universal,296000.0,2000.0,Petrol,Manual,2440.0,2026
+34997,Toyota,Corolla,2026,Sedan,6500.0,1798.0,Petrol,Automatic,11380.0,2026
+10545,BMW,X1,2017,SUV,184400.0,2800.0,Petrol,Automatic,15620.0,2026
+34635,Lincoln,MKZ,2022,Sedan,131900.0,2000.0,Hybrid,Automatic,25000.0,2026
+9513,BMW,3 Series,2017,Sedan,172000.0,2000.0,Petrol,Automatic,18750.0,2026
+22832,Audi,A4,2014,Universal,189100.0,2000.0,Petrol,Automatic,13120.0,2026
+5122,Opel,Astra,1998,Hatchback,259100.0,1400.0,Petrol,Manual,2060.0,2026
+29325,Volkswagen,Golf,2014,Universal,200100.0,1400.0,Petrol,Manual,6880.0,2026
+15338,Renault,Megane,2018,Universal,287700.0,1500.0,Diesel,Manual,7750.0,2026
+5640,Dacia,Logan,2013,Sedan,360100.0,1600.0,Metan/Propan,Manual,4000.0,2026
+4805,Dacia,Dokker,2019,Minivan,82900.0,1600.0,Petrol,Manual,6500.0,2026
+35317,Hyundai,Elantra,2006,Hatchback,330800.0,1600.0,Petrol,Automatic,1880.0,2026
+33982,BMW,3 Series,2004,Sedan,302100.0,2000.0,Diesel,Automatic,2940.0,2026
+15363,Toyota,Rav 4,2023,SUV,35400.0,2000.0,Petrol,Automatic,25000.0,2026
+40409,Hyundai,Santa FE,2024,SUV,58700.0,1995.0,Hybrid,Automatic,31870.0,2026
+1674,Volkswagen,Passat,2009,Sedan,382100.0,0.0,Electric,Manual,5370.0,2026
+33591,BMW,3 Series,2001,Sedan,375400.0,1600.0,Petrol,Automatic,2000.0,2026
+39602,Volkswagen,Vento,1998,Sedan,22600.0,1800.0,Metan/Propan,Manual,1880.0,2026
+24509,Citroen,C3,2015,Hatchback,224600.0,1600.0,Plug-in Hybrid,Manual,4000.0,2026
+4398,Ford,C-Max,2015,Microvan,209000.0,1998.0,Diesel,Manual,5000.0,2026
+10693,Renault,Megane,2014,Universal,140300.0,1500.0,Diesel,Automatic,4000.0,2026
+37146,Audi,A6,2001,Sedan,267900.0,2000.0,Petrol,Manual,3120.0,2026
+15898,Renault,Megane,2010,Coupe,307700.0,1500.0,Diesel,Manual,2500.0,2026
+12924,BMW,5 Series,2012,Sedan,473600.0,2000.0,Diesel,Automatic,10000.0,2026
+21261,Skoda,Superb,2019,Sedan,193100.0,2000.0,Diesel,Automatic,15370.0,2026
+30902,Alfa Romeo,156,2005,Sedan,114500.0,2000.0,Metan/Propan,Automatic,2000.0,2026
+36079,Seat,Ibiza,2016,Universal,211800.0,1200.0,Diesel,Automatic,6000.0,2026
+30808,Nissan,Note,2012,Hatchback,13900.0,1400.0,Petrol,Manual,2750.0,2026
+32070,Mercedes,E Class,2007,Sedan,383200.0,2700.0,Diesel,Automatic,10000.0,2026
+37736,Dacia,Duster,2019,Crossover,155000.0,1500.0,Diesel,Automatic,10000.0,2026
+32343,Opel,Astra,2008,Universal,214300.0,1598.0,Metan/Propan,Manual,3750.0,2026
+32425,Volkswagen,Passat,2020,Sedan,71900.0,1799.0,Petrol,Automatic,12440.0,2026
+40504,BMW,3 Series,2000,Sedan,419800.0,1596.0,Petrol,Manual,1620.0,2026
+31493,Citroen,Berlingo,2015,Minivan,175300.0,0.0,Electric,Manual,7490.0,2026
+21500,Audi,A6,2005,Universal,477800.0,0.0,Electric,Automatic,4880.0,2026
+7557,Toyota,Auris,2019,Universal,159100.0,1800.0,Hybrid,Automatic,11500.0,2026
+28834,Opel,Astra,2011,Universal,1300.0,1300.0,Diesel,Automatic,2000.0,2026
+38718,Seat,Ibiza,2012,Hatchback,171100.0,1400.0,Hybrid,Automatic,3120.0,2026
+7408,Skoda,Octavia,2012,Hatchback,219400.0,1600.0,Metan/Propan,Manual,4310.0,2026
+7462,Skoda,Superb,2025,Sedan,9900.0,2000.0,Plug-in Hybrid,Automatic,41940.0,2026
+12917,Mercedes,E Class,2016,Sedan,217200.0,2500.0,Diesel,Automatic,17250.0,2026
+38884,Volvo,S60,2020,Hatchback,56700.0,2020.0,Petrol,Automatic,15500.0,2026
+6329,Mercedes,GLK Class,2018,Crossover,163600.0,2200.0,Diesel,Automatic,25000.0,2026
+11993,Renault,Grand Scenic,2018,Combi,155400.0,1461.0,Hybrid,Automatic,7500.0,2026
+1245,Jaguar,F-PACE,2023,Crossover,75700.0,1997.0,Petrol,Automatic,41250.0,2026
+22631,Vaz,2113,1989,Sedan,21000.0,1300.0,Metan/Propan,Manual,6250.0,2026
+11784,Skoda,Octavia,2018,Sedan,98000.0,1200.0,Petrol,Manual,10880.0,2026
+31764,Dacia,Logan,2012,Sedan,246300.0,1390.0,Metan/Propan,Automatic,4000.0,2026
+15925,Opel,Astra,2017,Universal,192200.0,1300.0,Diesel,Automatic,8250.0,2026
+9570,Renault,Scenic,2018,Universal,178500.0,1500.0,Plug-in Hybrid,Automatic,9620.0,2026
+21054,Audi,A6,2003,Sedan,174600.0,2400.0,Petrol,Manual,5000.0,2026
+4735,BMW,5 Series,2022,Sedan,133400.0,2000.0,Diesel,Automatic,33750.0,2026
+22456,Mercedes,E Class,2016,Sedan,144800.0,1800.0,Petrol,Automatic,19750.0,2026
+29827,Toyota,Auris,2019,Universal,190200.0,1800.0,Petrol,Automatic,12120.0,2026
+34894,Nissan,Almera Tino,2008,Minivan,268800.0,2200.0,Diesel,Manual,3500.0,2026
+29532,Toyota,Avensis,2009,Sedan,301900.0,1995.0,Diesel,Automatic,3620.0,2026
+2122,Skoda,Roomster,2014,Universal,203600.0,1400.0,Hybrid,Manual,5250.0,2026
+6676,Nissan,Juke,2016,Crossover,178100.0,1600.0,Petrol,Automatic,11120.0,2026
+21918,BMW,5 Series,1993,Sedan,54000.0,2500.0,Metan/Propan,Manual,2620.0,2026
+32163,Lexus,Es Series,2020,Sedan,239600.0,2500.0,Hybrid,Automatic,28750.0,2026
+11349,Toyota,Rav 4,2012,Crossover,232300.0,2200.0,Diesel,Manual,11250.0,2026
+17306,KIA,Optima,2019,Sedan,85500.0,2000.0,Metan/Propan,Automatic,13750.0,2026
+31036,Toyota,Avensis,2008,Hatchback,254100.0,1800.0,Petrol,Manual,6380.0,2026
+13832,Mercedes,E Class,2021,Sedan,135700.0,2200.0,Diesel,Automatic,26250.0,2026
+33557,Peugeot,306,1999,Sedan,314900.0,1400.0,Petrol,Manual,1000.0,2026
+18295,Opel,Zafira,2018,Microvan,967400.0,2000.0,Metan/Propan,Automatic,11250.0,2026
+14264,Renault,Megane,2017,Universal,196700.0,1500.0,Hybrid,Automatic,8870.0,2026
+3273,Renault,Megane,2015,Universal,288100.0,1500.0,Plug-in Hybrid,Manual,6250.0,2026
+29926,Renault,Scenic,2012,Minivan,223900.0,1500.0,Diesel,Automatic,2190.0,2026
+11363,Volkswagen,Passat,2021,Sedan,76100.0,1798.0,Petrol,Automatic,18120.0,2026
+23793,Toyota,Corolla,2020,Sedan,152300.0,1400.0,Diesel,Manual,13750.0,2026
+648,Hyundai,Getz,2012,Hatchback,171100.0,1500.0,Diesel,Automatic,4880.0,2026
+9284,Audi,A6,2013,Sedan,222300.0,2000.0,Petrol,Automatic,13750.0,2026
+16556,Audi,A4,2008,Sedan,77500.0,2500.0,Plug-in Hybrid,Automatic,8750.0,2026
+5025,Renault,Grand Scenic,2016,Universal,11700.0,1500.0,Diesel,Automatic,6810.0,2026
+6773,Lexus,NX Series,2019,Crossover,119700.0,2500.0,Hybrid,Automatic,33120.0,2026
+34958,Opel,Astra,2010,Hatchback,376300.0,1700.0,Plug-in Hybrid,Manual,5810.0,2026
+1763,Nissan,Qashqai,2022,Crossover,49300.0,1500.0,Diesel,Automatic,21240.0,2026
+29115,Opel,Corsa,2000,Hatchback,256000.0,1200.0,Metan/Propan,Manual,1250.0,2026
+31394,Hyundai,Accent,2010,Sedan,155700.0,1500.0,Petrol,Automatic,5560.0,2026
+14497,BMW,7 Series,2019,Sedan,199900.0,3000.0,Diesel,Automatic,36250.0,2026
+40048,Skoda,Octavia,2017,Hatchback,166200.0,1400.0,Petrol,Manual,9880.0,2026
+588,Skoda,Octavia,2010,Universal,175300.0,2000.0,Petrol,Automatic,6620.0,2026
+27644,Audi,A4,2000,Sedan,293400.0,1800.0,Petrol,Manual,3500.0,2026
+40063,Mercedes,M Class,2019,Crossover,191100.0,2143.0,Hybrid,Automatic,36120.0,2026
+30617,Audi,A8,2011,Sedan,5300.0,2000.0,Diesel,Automatic,5150.0,2026
+33911,Skoda,Octavia,2015,Universal,257800.0,1400.0,Petrol,Automatic,7880.0,2026
+29457,Skoda,Octavia,2021,Sedan,184800.0,2000.0,Hybrid,Automatic,16990.0,2026
+30929,Renault,Megane,2011,Universal,10700.0,1500.0,Diesel,Manual,2190.0,2026
+17666,Porsche,Panamera,2017,Hatchback,50300.0,3000.0,Diesel,Automatic,47500.0,2026
+22858,Mercedes,E Class,2017,Sedan,186900.0,2143.0,Diesel,Automatic,21880.0,2026
+25609,Renault,Megane,2017,Universal,160600.0,1461.0,Diesel,Automatic,9250.0,2026
+37578,Renault,Clio,2021,Universal,166800.0,1500.0,Diesel,Automatic,9750.0,2026
+10008,Renault,Scenic,2017,Universal,201200.0,1500.0,Diesel,Manual,7750.0,2026
+38806,Ford,Fiesta 3D,2012,Hatchback,187600.0,0.0,Electric,Manual,2620.0,2026
+7422,Mercedes,C Class,2019,Sedan,110300.0,2143.0,Diesel,Automatic,28750.0,2026
+32736,Volkswagen,Tiguan,2017,Hatchback,267200.0,2000.0,Diesel,Manual,16500.0,2026
+34611,Ford,Transit Connect,2017,Minivan,218600.0,1800.0,Diesel,Manual,5380.0,2026
+30792,Toyota,Camry,2018,Sedan,83700.0,2500.0,Hybrid,Automatic,10750.0,2026
+28816,Suzuki,Swift,2012,Hatchback,234700.0,1300.0,Petrol,Manual,1560.0,2026
+38476,Ford,Mondeo,2004,Universal,31600.0,1800.0,Diesel,Automatic,620.0,2026
+19118,Volkswagen,Sharan,2008,Minivan,315800.0,1900.0,Diesel,Automatic,3000.0,2026
+17157,Ford,Focus,2022,Hatchback,30200.0,999.0,Petrol,Automatic,9380.0,2026
+39944,Subaru,Outback,2013,Universal,226300.0,2457.0,Metan/Propan,Automatic,8750.0,2026
+12438,Hyundai,Avante,2022,Sedan,100800.0,1600.0,Metan/Propan,Automatic,15000.0,2026
+13969,Bentley,Continental,2011,Sedan,54100.0,5998.0,Petrol,Automatic,58120.0,2026
+4514,Toyota,Auris,2016,Hatchback,157000.0,1800.0,Metan/Propan,Automatic,9750.0,2026
+12961,BMW,5 Series,2005,Sedan,453500.0,2000.0,Metan/Propan,Automatic,5420.0,2026
+34871,Volkswagen,Passat,2003,Sedan,234100.0,1800.0,Petrol,Manual,1940.0,2026
+29257,Nissan,Qashqai,2014,SUV,213900.0,1500.0,Hybrid,Manual,7120.0,2026
+26904,Audi,80,1998,Universal,266200.0,2600.0,Metan/Propan,Manual,2620.0,2026
+1935,BMW,5 Series,2015,Sedan,247700.0,2500.0,Petrol,Automatic,15880.0,2026
+38699,BMW,X5,2011,SUV,300500.0,3000.0,Hybrid,Automatic,7190.0,2026
+18899,Ford,Mondeo,2021,Universal,177700.0,1500.0,Hybrid,Manual,11620.0,2026
+7367,BMW,X3,2019,Crossover,214100.0,2000.0,Diesel,Automatic,27250.0,2026
+6949,Volkswagen,Polo,2004,Universal,1300.0,1900.0,Diesel,Automatic,1750.0,2026
+19896,Volkswagen,Touran,2013,Minivan,220800.0,1400.0,Petrol,Manual,7750.0,2026
+28106,Skoda,Rapid,2020,Hatchback,189800.0,1422.0,Hybrid,Manual,9310.0,2026
+16026,Opel,Corsa,2007,Sedan,276000.0,1200.0,Petrol,Automatic,2120.0,2026
+5425,Porsche,Cayenne,2019,SUV,132400.0,3000.0,Hybrid,Automatic,41940.0,2026
+19776,Opel,Vectra,2009,Hatchback,330300.0,2172.0,Diesel,Automatic,5120.0,2026
+24552,Skoda,Superb,2007,Sedan,414100.0,1800.0,Metan/Propan,Manual,5380.0,2026
+26455,Hyundai,Genesis,2026,SUV,5100.0,2497.0,Petrol,Automatic,71370.0,2026
+37924,Dacia,Logan,2012,Sedan,546300.0,1400.0,Metan/Propan,Automatic,3380.0,2026
+5026,Mercedes,E Class,2016,Sedan,260200.0,2200.0,Diesel,Automatic,16880.0,2026
+38826,Audi,Q5,2015,Crossover,197900.0,2000.0,Petrol,Automatic,16000.0,2026
+20061,KIA,Sportage,2013,Crossover,225000.0,2000.0,Diesel,Manual,4440.0,2026
+634,Honda,CR-V,2019,Crossover,176300.0,2200.0,Diesel,Manual,21560.0,2026
+11194,Honda,CR-V,2013,Crossover,234100.0,2000.0,Petrol,Automatic,13120.0,2026
+3223,Volvo,V90,2022,Universal,365800.0,2000.0,Metan/Propan,Automatic,18880.0,2026
+24304,Audi,100,2000,Sedan,289000.0,1800.0,Metan/Propan,Manual,1500.0,2026
+29416,KIA,Sportage,2019,SUV,249400.0,2200.0,Petrol,Automatic,12340.0,2026
+27390,Opel,Astra,2000,Universal,354600.0,1400.0,Petrol,Manual,1560.0,2026
+3703,Jaguar,Xf,2016,Sedan,223700.0,2200.0,Hybrid,Automatic,15620.0,2026
+22760,Renault,Grand Scenic,2017,Universal,248500.0,1500.0,Diesel,Automatic,5000.0,2026
+3928,Dacia,Duster,2017,Crossover,115600.0,1500.0,Diesel,Manual,9990.0,2026
+40838,Nissan,Qashqai,2015,Crossover,204700.0,1500.0,Diesel,Automatic,10500.0,2026
+16880,Toyota,Auris,2021,Universal,197600.0,1800.0,Hybrid,Automatic,13560.0,2026
+11310,KIA,Rio,2020,Hatchback,162400.0,1200.0,Diesel,Manual,8120.0,2026
+20419,Renault,Grand Scenic,2017,Minivan,238300.0,1461.0,Diesel,Automatic,9810.0,2026
+28570,Mitsubishi,Grandis,2011,Minivan,130600.0,2000.0,Petrol,Automatic,4380.0,2026
+7587,Mitsubishi,Outlander,2019,SUV,192200.0,2000.0,Plug-in Hybrid,Automatic,17000.0,2026
+40358,Volkswagen,Jetta,2018,Sedan,236100.0,1400.0,Hybrid,Automatic,10620.0,2026
+9674,Renault,ZOE,2020,Hatchback,43000.0,0.0,Electric,Automatic,11870.0,2026
+2915,Hyundai,Tucson,2022,SUV,54900.0,1600.0,Petrol,Automatic,23750.0,2026
+19081,Dacia,Logan Mcv,2012,Universal,281500.0,1461.0,Diesel,Automatic,5000.0,2026
+37431,Mercedes,Viano,2013,Universal,188000.0,0.0,Electric,Automatic,7750.0,2026
+25231,Nissan,Qashqai,2019,Crossover,208300.0,0.0,Electric,Manual,16190.0,2026
+13610,Volkswagen,Caddy,2018,Minivan,286200.0,2000.0,Diesel,Manual,8690.0,2026
+13593,Mercedes,Vito,2020,Minivan,297600.0,0.0,Electric,Manual,18120.0,2026
+32837,BMW,5 Series,1995,Sedan,382100.0,1991.0,Metan/Propan,Manual,1380.0,2026
+22397,Honda,CR-V,2010,SUV,331800.0,2000.0,Metan/Propan,Manual,9380.0,2026
+19047,Audi,Q7,2013,Crossover,249900.0,4200.0,Petrol,Automatic,18750.0,2026
+18012,Volkswagen,Passat,2009,Sedan,169500.0,1900.0,Diesel,Manual,3560.0,2026
+40201,Skoda,Fabia,2011,Universal,344400.0,1200.0,Petrol,Automatic,3120.0,2026
+5396,Renault,Megane,2011,Minivan,2500.0,1458.0,Diesel,Manual,2500.0,2026
+7394,Honda,CR-V,2006,Crossover,210200.0,2000.0,Metan/Propan,Automatic,5380.0,2026
+9610,Volkswagen,Caddy,2014,Microvan,145700.0,1400.0,Petrol,Manual,8120.0,2026
+10459,Toyota,Urban Cruiser,2015,SUV,170000.0,1400.0,Diesel,Manual,9810.0,2026
+21301,Nissan,Serena,1998,Minivan,295300.0,2000.0,Metan/Propan,Manual,2120.0,2026
+12320,Dacia,Logan,2013,Sedan,323700.0,1400.0,Metan/Propan,Manual,3750.0,2026
+17173,Hyundai,Santa FE,2021,SUV,187400.0,2200.0,Diesel,Automatic,26250.0,2026
+28782,Audi,Q5,2014,SUV,186400.0,2000.0,Petrol,Automatic,14500.0,2026
+24139,Peugeot,508,2020,Universal,158000.0,1600.0,Diesel,Automatic,13620.0,2026
+17664,Toyota,Auris,2019,Universal,162800.0,1400.0,Diesel,Automatic,11880.0,2026
+39652,Honda,Accord,1998,Sedan,516500.0,1997.0,Petrol,Manual,2500.0,2026
+27209,Toyota,Land Cruiser Prado,2012,SUV,195500.0,2700.0,Metan/Propan,Automatic,15000.0,2026
+19498,BMW,5 Series,2005,Sedan,240000.0,2500.0,Petrol,Manual,6440.0,2026
+31304,Honda,CR-V,2007,SUV,391700.0,1990.0,Metan/Propan,Automatic,8750.0,2026
+38700,Ford,Mondeo,2000,Sedan,193300.0,1800.0,Diesel,Manual,620.0,2026
+8806,Mercedes,V Class,2008,Minivan,455200.0,2200.0,Diesel,Automatic,8000.0,2026
+11236,Chrysler,Sebring,2013,Sedan,248800.0,2700.0,Petrol,Automatic,5620.0,2026
+38509,Honda,CR-V,2021,Crossover,23500.0,2200.0,Hybrid,Automatic,20000.0,2026
+24037,Seat,Toledo,2005,Sedan,218100.0,1600.0,Petrol,Automatic,1790.0,2026
+15451,Audi,80,1997,Sedan,327700.0,2000.0,Metan/Propan,Automatic,2750.0,2026
+23138,Nissan,Sunny,1999,Hatchback,301300.0,1400.0,Petrol,Manual,500.0,2026
+7733,Ford,Escape,2015,Universal,213500.0,0.0,Electric,Automatic,11500.0,2026
+12039,Volkswagen,Touran,2012,Minivan,156900.0,1400.0,Petrol,Automatic,7500.0,2026
+13932,BMW,X3,2020,Crossover,118300.0,2000.0,Petrol,Automatic,22500.0,2026
+2176,Honda,CR-V,2013,SUV,183300.0,2000.0,Petrol,Automatic,13750.0,2026
+13748,Volkswagen,Golf Plus,2010,Hatchback,305200.0,1400.0,Petrol,Manual,4380.0,2026
+2848,Mitsubishi,Pajero,1998,Universal,206200.0,2500.0,Diesel,Manual,8750.0,2026
+34206,BMW,3 Series,2013,Sedan,269800.0,2000.0,Petrol,Manual,7500.0,2026
+9399,Skoda,Superb,2022,Sedan,110700.0,2000.0,Hybrid,Automatic,28750.0,2026
+6297,Peugeot,206,2015,Hatchback,158600.0,1400.0,Plug-in Hybrid,Automatic,3620.0,2026
+32419,Mitsubishi,Pajero,2006,SUV,192000.0,3200.0,Diesel,Automatic,13190.0,2026
+12055,Mercedes,S Class,2021,Sedan,119200.0,2996.0,Petrol,Automatic,63620.0,2026
+34190,Toyota,Rav 4,2023,Crossover,39200.0,2500.0,Hybrid,Automatic,24500.0,2026
+11656,Toyota,Corolla,2018,Sedan,38000.0,1600.0,Metan/Propan,Automatic,5190.0,2026
+33793,BMW,3 Series,2016,Sedan,185300.0,0.0,Electric,Manual,14380.0,2026
+2688,Hyundai,Santa FE,2021,Crossover,132200.0,2199.0,Diesel,Automatic,26880.0,2026
+34951,Mercedes,Vito,2019,Minivan,239000.0,2200.0,Hybrid,Automatic,18940.0,2026
+5097,Skoda,Fabia,2017,Universal,233800.0,1200.0,Plug-in Hybrid,Automatic,6500.0,2026
+30060,Toyota,Auris,2020,Universal,153200.0,1400.0,Plug-in Hybrid,Manual,10370.0,2026
+22962,Toyota,Land Cruiser Prado,2013,SUV,259800.0,3000.0,Diesel,Manual,10620.0,2026
+2045,Renault,Kadjar,2022,SUV,194100.0,1500.0,Diesel,Automatic,18120.0,2026
+22488,Dacia,Logan Mcv,2012,Universal,488500.0,1600.0,Metan/Propan,Manual,4750.0,2026
+14504,Toyota,Land Cruiser,2019,SUV,10000.0,4200.0,Diesel,Automatic,52620.0,2026
+15446,Volkswagen,Caddy,2013,Minivan,371600.0,1896.0,Plug-in Hybrid,Automatic,5000.0,2026
+7482,Peugeot,206,2005,Hatchback,172600.0,1400.0,Metan/Propan,Automatic,3250.0,2026
+12898,BMW,5 Series,2002,Sedan,29200.0,2500.0,Petrol,Manual,3120.0,2026
+16412,Dacia,Logan Mcv,2013,Universal,200500.0,1600.0,Metan/Propan,Manual,4750.0,2026
+27342,Volkswagen,Golf,2002,Hatchback,269200.0,1600.0,Petrol,Manual,2500.0,2026
+18003,Volkswagen,Tiguan,2014,Crossover,208800.0,1400.0,Petrol,Manual,10750.0,2026
+350,Toyota,Carina,2003,Sedan,262800.0,1800.0,Petrol,Manual,3310.0,2026
+23473,Alfa Romeo,156,2007,Sedan,279100.0,2400.0,Plug-in Hybrid,Manual,4620.0,2026
+15674,Volkswagen,Passat,2015,Universal,335000.0,1400.0,Petrol,Manual,8250.0,2026
+18631,Hyundai,H200,2006,Minivan,265600.0,2500.0,Diesel,Manual,4880.0,2026
+24431,Nissan,Primera,2009,Hatchback,265000.0,1800.0,Metan/Propan,Manual,3880.0,2026
+17903,Nissan,Qashqai+2,2017,Crossover,252400.0,1500.0,Diesel,Manual,11870.0,2026
+34837,Chevrolet,Aveo,2015,Sedan,212400.0,1206.0,Petrol,Manual,3750.0,2026
+26802,Volkswagen,Golf,2018,Hatchback,169100.0,1400.0,Petrol,Automatic,11250.0,2026
+35996,BMW,5 Series,2020,Minivan,159800.0,2000.0,Diesel,Automatic,27500.0,2026
+28628,Mercedes,E Class,2010,Sedan,148400.0,2400.0,Petrol,Automatic,5750.0,2026
+11531,Dacia,Logan,2011,Sedan,167300.0,1400.0,Petrol,Manual,4310.0,2026
+38920,Nissan,Maxima,1995,Sedan,12800.0,3000.0,Metan/Propan,Manual,1880.0,2026
+22821,Mazda,3,2012,Hatchback,16900.0,1400.0,Petrol,Manual,4880.0,2026
+8761,Toyota,Corolla,2010,Hatchback,466900.0,1400.0,Diesel,Automatic,6500.0,2026
+6661,Dacia,Logan,2013,Universal,376100.0,1500.0,Hybrid,Manual,4620.0,2026
+19522,Nissan,Qashqai,2016,Crossover,213100.0,1500.0,Hybrid,Manual,9380.0,2026
+14516,Skoda,Superb,2017,Sedan,299500.0,1600.0,Diesel,Manual,15500.0,2026
+38913,Dacia,Lodgy,2017,Minivan,214300.0,1500.0,Hybrid,Manual,7500.0,2026
+22612,Skoda,Octavia,2024,Sedan,60900.0,1600.0,Petrol,Automatic,18750.0,2026
+33179,Skoda,Rapid,2019,Hatchback,578800.0,1198.0,Metan/Propan,Manual,6620.0,2026
+9259,Renault,Talisman,2022,Universal,199800.0,1500.0,Hybrid,Automatic,16250.0,2026
+15123,Skoda,Fabia,2011,Hatchback,242100.0,1200.0,Petrol,Manual,3500.0,2026
+19991,Nissan,Qashqai,2020,Crossover,46900.0,1200.0,Petrol,Automatic,14000.0,2026
+26994,Volkswagen,Polo,2011,Hatchback,149300.0,0.0,Electric,Automatic,3880.0,2026
+21900,Audi,A6,1999,Sedan,466600.0,1984.0,Metan/Propan,Manual,3380.0,2026
+3714,Renault,ZOE,2019,Hatchback,225200.0,0.0,Electric,Automatic,7380.0,2026
+7309,Volkswagen,up!,2018,Hatchback,114400.0,1000.0,Metan/Propan,Manual,6940.0,2026
+26887,Nissan,Qashqai,2017,Crossover,97500.0,1598.0,Petrol,Automatic,13750.0,2026
+7658,Hyundai,Santa FE,2018,Crossover,208400.0,2200.0,Diesel,Automatic,21120.0,2026
+21515,Toyota,Avensis,2010,Universal,207200.0,2000.0,Petrol,Automatic,7750.0,2026
+10925,Toyota,Yaris,2012,Hatchback,283600.0,1364.0,Plug-in Hybrid,Automatic,5500.0,2026
+2053,Nissan,Qashqai,2019,SUV,157100.0,1500.0,Diesel,Automatic,15240.0,2026
+35143,Toyota,Land Cruiser,2013,SUV,167900.0,4664.0,Petrol,Automatic,27500.0,2026
+25593,Mercedes,E Class,2007,Sedan,378900.0,2200.0,Diesel,Manual,9380.0,2026
+11681,Skoda,Superb,2019,Hatchback,198700.0,1600.0,Diesel,Automatic,15380.0,2026
+18894,Volkswagen,Transporter,2006,Minivan,327600.0,2500.0,Hybrid,Manual,6880.0,2026
+16777,Volkswagen,Golf,2013,Hatchback,260000.0,1400.0,Petrol,Automatic,7380.0,2026
+3816,Toyota,Auris,2020,Universal,229600.0,0.0,Electric,Manual,10000.0,2026
+2213,BMW,5 Series,2005,Sedan,326600.0,2500.0,Plug-in Hybrid,Automatic,3380.0,2026
+30799,GAZ,3110,2004,Sedan,363500.0,2500.0,Petrol,Manual,1940.0,2026
+10906,Skoda,Superb,2019,Sedan,94300.0,2000.0,Petrol,Automatic,16880.0,2026
+10800,BMW,5 Series,1996,Sedan,336000.0,1750.0,Petrol,Manual,2500.0,2026
+9596,Skoda,Rapid,2021,Universal,197000.0,1422.0,Plug-in Hybrid,Automatic,9000.0,2026
+18231,Dacia,Logan Mcv,2021,Universal,218100.0,1200.0,Metan/Propan,Manual,5380.0,2026
+8861,Toyota,Auris,2020,Universal,163000.0,1800.0,Hybrid,Automatic,12250.0,2026
+26177,Mitsubishi,Lancer,2015,Sedan,117300.0,2000.0,Petrol,Automatic,4380.0,2026
+21011,Honda,CR-V,2020,Crossover,163600.0,1600.0,Diesel,Automatic,25000.0,2026
+24922,Dacia,Logan,2013,Sedan,197300.0,1400.0,Petrol,Manual,3380.0,2026
+13227,Dacia,Logan,2010,Sedan,224400.0,1400.0,Petrol,Manual,1620.0,2026
+6559,Skoda,Superb,2014,Hatchback,171900.0,1398.0,Petrol,Manual,8880.0,2026
+26007,Dacia,Sandero,2016,Hatchback,300700.0,1200.0,Metan/Propan,Automatic,4500.0,2026
+11329,Renault,Grand Scenic,2022,Microvan,179600.0,1500.0,Hybrid,Automatic,16880.0,2026
+23732,Dacia,Duster,2018,SUV,120900.0,1598.0,Petrol,Manual,9380.0,2026
+32763,Saab,9-5,2013,Universal,334100.0,2000.0,Metan/Propan,Automatic,5620.0,2026
+28919,Peugeot,Expert,2006,Minivan,96300.0,1900.0,Diesel,Automatic,2560.0,2026
+12140,Volkswagen,Passat,2003,Universal,237300.0,1595.0,Petrol,Manual,1310.0,2026
+39168,Suzuki,Liana,2010,Universal,198100.0,0.0,Electric,Manual,1940.0,2026
+26762,Renault,Espace,2021,Minivan,224400.0,1600.0,Hybrid,Automatic,18120.0,2026
+13861,BMW,8 Series,2025,Coupe,3000.0,2998.0,Petrol,Automatic,108750.0,2026
+581,Renault,Megane,2016,Universal,230500.0,1500.0,Diesel,Automatic,7060.0,2026
+15700,Toyota,Land Cruiser,2019,SUV,172700.0,3000.0,Diesel,Automatic,44370.0,2026
+10017,Toyota,Prius,2014,Hatchback,365800.0,1500.0,Metan/Propan,Automatic,8500.0,2026
+18954,Opel,Vectra,2000,Hatchback,295000.0,1800.0,Petrol,Manual,1380.0,2026
+3336,Ford,Fusion,2018,Sedan,155000.0,2000.0,Hybrid,Automatic,15000.0,2026
+10589,Peugeot,605,2004,Sedan,170400.0,1900.0,Diesel,Manual,500.0,2026
+27531,Volkswagen,Passat,1998,Universal,314000.0,1080.0,Petrol,Manual,1500.0,2026
+120,Mercedes,C Class,2007,Coupe,257800.0,2300.0,Petrol,Manual,4370.0,2026
+17803,Lexus,RX Series,2019,Crossover,188800.0,3500.0,Hybrid,Automatic,38120.0,2026
+26539,BMW,5 Series,1999,Universal,333000.0,1991.0,Petrol,Automatic,3750.0,2026
+20706,Nissan,Leaf,2019,Hatchback,150100.0,0.0,Electric,Automatic,10600.0,2026
+39803,Renault,Laguna,2013,Hatchback,185900.0,1500.0,Diesel,Manual,4620.0,2026
+11672,Dacia,Sandero Stepway,2018,Crossover,162600.0,1000.0,Petrol,Manual,6750.0,2026
+40564,Renault,Espace,1997,Minivan,12900.0,2000.0,Metan/Propan,Automatic,880.0,2026
+12305,BMW,X5,2008,SUV,301200.0,3000.0,Metan/Propan,Automatic,9750.0,2026
+18302,Mercedes,Vito,2018,Minivan,338900.0,2200.0,Diesel,Manual,11250.0,2026
+13880,Opel,Astra,2013,Sedan,189000.0,1400.0,Metan/Propan,Manual,5250.0,2026
+22286,Hyundai,Santa FE,2021,SUV,148700.0,2199.0,Diesel,Automatic,24250.0,2026
+38011,Fiat,Panda,2020,Universal,108500.0,1300.0,Diesel,Manual,7250.0,2026
+33594,Volkswagen,Passat,2012,Universal,257500.0,2000.0,Diesel,Automatic,5250.0,2026
+37408,Opel,Astra,2013,Universal,272800.0,1300.0,Diesel,Manual,6380.0,2026
+28524,KIA,Carnival,2014,Minivan,297700.0,2900.0,Hybrid,Manual,4380.0,2026
+4738,Porsche,Cayenne,2018,SUV,304300.0,3000.0,Hybrid,Automatic,34380.0,2026
+35074,Toyota,Land Cruiser Prado,2024,SUV,73800.0,2800.0,Diesel,Automatic,52500.0,2026
+32924,Toyota,Rav 4,2021,Crossover,49400.0,2000.0,Petrol,Automatic,21190.0,2026
+33709,Mazda,2,2014,Hatchback,198800.0,1388.0,Plug-in Hybrid,Manual,6750.0,2026
+2375,Honda,CR-V,2021,SUV,156500.0,1600.0,Plug-in Hybrid,Automatic,23250.0,2026
+40368,GAZ,31029,1998,Sedan,80900.0,2445.0,Metan/Propan,Manual,810.0,2026
+3403,Chevrolet,Trax,2021,Crossover,71500.0,1400.0,Petrol,Automatic,13060.0,2026
+11127,Audi,100,1997,Sedan,37500.0,2500.0,Diesel,Automatic,4190.0,2026
+27323,Isuzu,Trooper,2009,Universal,103700.0,1500.0,Petrol,Manual,1880.0,2026
+37178,BMW,X5,2011,Crossover,358700.0,3000.0,Diesel,Automatic,12120.0,2026
+22481,Peugeot,301,2018,Sedan,217100.0,1200.0,Petrol,Manual,8500.0,2026
+34422,Vaz,2108,1992,Hatchback,8200.0,1300.0,Petrol,Manual,940.0,2026
+19615,BMW,7 Series,2006,Sedan,364900.0,3000.0,Diesel,Automatic,7500.0,2026
+6352,Opel,Insignia,2015,Universal,210900.0,2000.0,Diesel,Automatic,9750.0,2026
+842,Opel,Combo,2019,Microvan,151800.0,1400.0,Metan/Propan,Manual,8740.0,2026
+17191,Honda,Altele,2026,SUV,0.0,0.0,Electric,Automatic,23620.0,2026
+32254,Toyota,Auris,2016,Hatchback,197100.0,1400.0,Diesel,Manual,8500.0,2026
+37213,Renault,Megane,2013,Universal,12600.0,1900.0,Hybrid,Manual,5250.0,2026
+6179,Lexus,GS Series,2012,Sedan,151300.0,3500.0,Petrol,Automatic,12500.0,2026
+40036,Volkswagen,Transporter,1990,Microvan,184600.0,1900.0,Diesel,Manual,2120.0,2026
+33975,Toyota,Prius v,2018,Universal,105200.0,1800.0,Hybrid,Automatic,11750.0,2026
+30600,Volkswagen,Golf,2011,Universal,132900.0,1900.0,Diesel,Automatic,4000.0,2026
+7818,Dacia,Sandero Stepway,2019,Hatchback,117300.0,1500.0,Hybrid,Manual,8250.0,2026
+15730,Hyundai,Tucson,2021,SUV,183000.0,2000.0,Diesel,Automatic,23560.0,2026
+19968,Skoda,Superb,2020,Hatchback,257600.0,2000.0,Diesel,Automatic,21880.0,2026
+262,Honda,CR-V,2018,SUV,199400.0,0.0,Electric,Manual,19620.0,2026
+16929,Dacia,Logan Mcv,2021,Universal,52200.0,1500.0,Plug-in Hybrid,Manual,8560.0,2026
+38415,Mercedes,A Class,2011,Hatchback,160200.0,1600.0,Petrol,Automatic,3250.0,2026
+21003,Volkswagen,Touareg,2016,SUV,192000.0,3000.0,Hybrid,Automatic,21120.0,2026
+3643,BMW,X5,2013,SUV,351600.0,3000.0,Diesel,Automatic,11690.0,2026
+24624,Jaguar,XE,2021,Sedan,86400.0,2000.0,Diesel,Automatic,30000.0,2026
+23704,Dacia,Logan Mcv,2013,Universal,275000.0,1500.0,Diesel,Manual,4750.0,2026
+39576,Nissan,Almera,2008,Sedan,311700.0,1497.0,Petrol,Automatic,5000.0,2026
+35710,Renault,Laguna,2016,Universal,195400.0,1461.0,Diesel,Automatic,9380.0,2026
+1686,BMW,5 Series,2001,Sedan,279700.0,2000.0,Petrol,Manual,6500.0,2026
+16807,Mercedes,C Class,2008,Sedan,306900.0,2200.0,Hybrid,Manual,6750.0,2026
+31968,BMW,X5,2008,SUV,367900.0,0.0,Electric,Automatic,5250.0,2026
+22108,Renault,Megane,2010,Universal,257700.0,1500.0,Plug-in Hybrid,Automatic,5000.0,2026
+26555,Mercedes,E Class,2008,Sedan,357200.0,2200.0,Diesel,Automatic,4060.0,2026
+9502,Volkswagen,Touareg,2024,SUV,35800.0,3000.0,Diesel,Automatic,67500.0,2026
+38488,Nissan,Pathfinder,2010,SUV,247400.0,2500.0,Diesel,Automatic,12500.0,2026
+13160,Nissan,Qashqai,2014,Crossover,233700.0,1500.0,Diesel,Manual,8880.0,2026
+23266,Renault,Scenic,2011,Hatchback,265100.0,0.0,Electric,Manual,4500.0,2026
+5369,Opel,Astra,2016,Universal,217300.0,0.0,Electric,Manual,9380.0,2026
+10630,Hyundai,Santa FE,2024,SUV,48200.0,0.0,Electric,Automatic,35060.0,2026
+38758,Toyota,Hilux,2018,Pickup,158700.0,2400.0,Diesel,Manual,18750.0,2026
+38782,Audi,A4,2011,Universal,190800.0,2000.0,Diesel,Automatic,2380.0,2026
+38298,Dacia,Logan,2019,Sedan,169000.0,1200.0,Metan/Propan,Manual,4000.0,2026
+12446,BMW,X6,2016,SUV,301000.0,3000.0,Diesel,Automatic,23120.0,2026
+29551,Chevrolet,Altele,2022,Cabriolet,60000.0,1400.0,Petrol,Automatic,12250.0,2026
+5781,BMW,4 series,2019,Sedan,150700.0,2000.0,Petrol,Automatic,23120.0,2026
+40260,Toyota,Corolla,2011,Universal,309800.0,1400.0,Plug-in Hybrid,Manual,6620.0,2026
+7953,Mercedes,C Class,2023,Sedan,60900.0,2200.0,Hybrid,Automatic,40620.0,2026
+33449,Renault,Grand Modus,2017,Minivan,205800.0,1500.0,Diesel,Manual,5870.0,2026
+31080,Mercedes,Vito,2019,Minivan,38500.0,2200.0,Diesel,Manual,9870.0,2026
+40314,Toyota,Auris,2012,Hatchback,172900.0,1600.0,Petrol,Automatic,8500.0,2026
+35130,Mazda,6,2013,Sedan,144900.0,2488.0,Petrol,Manual,8750.0,2026
+23139,Skoda,Fabia,2016,Microvan,181000.0,1200.0,Diesel,Manual,6620.0,2026
+14120,Mercedes,E Class,2011,Sedan,326000.0,2149.0,Diesel,Manual,12870.0,2026
+8288,Skoda,Fabia,2016,Universal,198300.0,1200.0,Diesel,Manual,7000.0,2026
+26488,BMW,3 Series,2010,Sedan,246200.0,2000.0,Diesel,Manual,10060.0,2026
+32412,BMW,5 Series,2005,Crossover,303400.0,2500.0,Petrol,Automatic,5250.0,2026
+8404,BMW,X4,2019,Crossover,84200.0,2000.0,Diesel,Automatic,32500.0,2026
+22773,Land Rover,Range Rover Evoque,2007,SUV,315500.0,2999.0,Diesel,Automatic,13500.0,2026
+30760,Audi,A4,2001,Sedan,488800.0,1600.0,Petrol,Manual,2690.0,2026
+31443,Ford,Mondeo,2018,Sedan,123100.0,2000.0,Plug-in Hybrid,Automatic,9620.0,2026
+30917,Hyundai,Tucson,2021,SUV,96700.0,1995.0,Diesel,Automatic,23750.0,2026
+19238,Nissan,Qashqai,2019,Crossover,274200.0,1500.0,Plug-in Hybrid,Manual,14380.0,2026
+908,Renault,Megane,2016,Universal,183500.0,1500.0,Diesel,Automatic,8120.0,2026
+21906,Hyundai,Tucson,2021,SUV,44900.0,2000.0,Hybrid,Automatic,12500.0,2026
+30725,Fiat,Ritmo,1991,Sedan,255400.0,1116.0,Petrol,Manual,8810.0,2026
+35373,Hyundai,Santa FE,2009,Universal,147000.0,2000.0,Diesel,Automatic,3750.0,2026
+28513,Mercedes,E Class,2013,Sedan,254100.0,2200.0,Diesel,Automatic,14000.0,2026
+33029,Lexus,IS Series,2019,Sedan,178800.0,2500.0,Hybrid,Automatic,23740.0,2026
+5995,Subaru,Impreza,2018,Sedan,87900.0,2000.0,Petrol,Automatic,6500.0,2026
+16837,Mercedes,Vito,2003,Minivan,277800.0,2300.0,Hybrid,Automatic,3440.0,2026
+4140,Volkswagen,Passat,2011,Sedan,250000.0,2000.0,Petrol,Automatic,6690.0,2026
+8410,Lexus,Es Series,2021,Sedan,99400.0,2500.0,Hybrid,Automatic,25620.0,2026
+14383,Ford,Escape,2021,Crossover,26100.0,2000.0,Petrol,Automatic,17500.0,2026
+28373,BMW,7 Series,2010,Sedan,272600.0,3000.0,Diesel,Automatic,13380.0,2026
+31078,Mitsubishi,Outlander,2012,Crossover,363100.0,2000.0,Metan/Propan,Manual,7250.0,2026
+13996,Audi,Q7,2022,Crossover,197700.0,2967.0,Diesel,Automatic,54120.0,2026
+4574,Dacia,Logan,2013,Hatchback,385500.0,1399.0,Metan/Propan,Automatic,2620.0,2026
+39963,Volkswagen,Golf,2015,Hatchback,196200.0,1400.0,Petrol,Manual,8120.0,2026
+27620,Mercedes,Vito,2012,Universal,214700.0,3000.0,Diesel,Manual,10620.0,2026
+22245,Opel,Omega,1998,Universal,337900.0,2000.0,Petrol,Manual,1190.0,2026
+40127,BMW,3 Series,2006,Universal,264500.0,3000.0,Petrol,Manual,6120.0,2026
+16233,Opel,Zafira,2009,Minivan,170300.0,1800.0,Petrol,Manual,5380.0,2026
+37132,Nissan,X-Trail,2011,SUV,270200.0,2000.0,Metan/Propan,Automatic,6880.0,2026
+13687,Opel,Astra,2021,Universal,131100.0,1598.0,Diesel,Manual,9380.0,2026
+28264,Volkswagen,Transporter,2002,Microvan,293400.0,1900.0,Diesel,Manual,4750.0,2026
+4547,Mercedes,E Class,2022,Universal,72900.0,2000.0,Diesel,Automatic,38750.0,2026
+8949,Toyota,Prius,2017,Hatchback,145400.0,1800.0,Petrol,Automatic,12250.0,2026
+6435,Mercedes,S Class,2021,Sedan,408800.0,2987.0,Diesel,Automatic,50000.0,2026
+9132,Opel,Astra,2019,Universal,212400.0,1400.0,Petrol,Automatic,10250.0,2026
+21250,Nissan,Qashqai,2017,Crossover,163200.0,1500.0,Diesel,Manual,10620.0,2026
+23918,Mercedes,E Class,2019,Sedan,326500.0,2200.0,Diesel,Automatic,18000.0,2026
+35659,Volkswagen,Touran,2010,Universal,118400.0,1900.0,Plug-in Hybrid,Manual,3750.0,2026
+12574,Skoda,Fabia,2010,Universal,207800.0,1200.0,Petrol,Automatic,3560.0,2026
+22051,Honda,CR-V,2011,Crossover,390600.0,2200.0,Hybrid,Manual,10620.0,2026
+20288,Mercedes,E Class,2012,Sedan,2700.0,1800.0,Petrol,Automatic,11120.0,2026
+23451,BMW,7 Series,2006,Sedan,301400.0,3500.0,Metan/Propan,Automatic,6500.0,2026
+36848,Volkswagen,Transporter,2003,Minivan,539500.0,1896.0,Diesel,Manual,4000.0,2026
+28351,Opel,Vectra,2005,Universal,384600.0,1796.0,Petrol,Manual,2310.0,2026
+10086,Honda,CR-V,2017,Crossover,183800.0,0.0,Electric,Automatic,21250.0,2026
+2287,Audi,100,1998,Sedan,388500.0,2000.0,Petrol,Manual,2810.0,2026
+8330,Opel,Astra,2016,Universal,244400.0,1300.0,Diesel,Automatic,10000.0,2026
+7378,Volkswagen,Golf,2018,Universal,138600.0,1400.0,Petrol,Automatic,9940.0,2026
+7495,Volkswagen,Passat,2005,Sedan,278200.0,1800.0,Metan/Propan,Manual,2740.0,2026
+4961,Volkswagen,Golf,2009,Hatchback,25800.0,1400.0,Petrol,Manual,5250.0,2026
+12161,Opel,Combo,2008,Minivan,349500.0,1700.0,Diesel,Manual,2620.0,2026
+841,Dacia,Logan Mcv,2015,Universal,271000.0,1500.0,Diesel,Automatic,5440.0,2026
+34761,Skoda,Fabia,2011,Hatchback,111300.0,1500.0,Diesel,Manual,4500.0,2026
+6707,Nissan,Qashqai+2,2013,Crossover,160400.0,2000.0,Petrol,Manual,8120.0,2026
+6944,Toyota,Avensis,2017,Sedan,110100.0,1800.0,Petrol,Automatic,13750.0,2026
+37575,Nissan,Qashqai,2021,SUV,166800.0,1500.0,Diesel,Automatic,15620.0,2026
+40872,Toyota,Corolla,2010,Sedan,313100.0,1500.0,Hybrid,Manual,6810.0,2026
+35909,Dacia,Logan,2014,Minivan,303200.0,1600.0,Metan/Propan,Manual,6250.0,2026
+3001,BMW,3 Series,1990,Coupe,273100.0,2500.0,Petrol,Manual,4380.0,2026
+24446,Renault,Grand Espace,2010,Minivan,281000.0,2200.0,Hybrid,Manual,4380.0,2026
+31679,Renault,Kadjar,2020,Crossover,134200.0,1461.0,Diesel,Automatic,16250.0,2026
+4074,Opel,Corsa,2013,Hatchback,266700.0,1300.0,Diesel,Automatic,3120.0,2026
+31172,Hyundai,Getz,2014,Hatchback,189500.0,1400.0,Petrol,Manual,3750.0,2026
+37406,Ford,Focus,2018,Universal,201700.0,1000.0,Petrol,Automatic,7120.0,2026
+15259,Audi,Allroad,2006,Universal,271600.0,2500.0,Diesel,Manual,7000.0,2026
+34090,Volkswagen,Caddy,2013,Minivan,318300.0,1592.0,Metan/Propan,Automatic,5880.0,2026
+20392,Nissan,Primera,2010,Sedan,195300.0,2000.0,Petrol,Automatic,2880.0,2026
+16626,BMW,i3,2023,Hatchback,55800.0,0.0,Electric,Automatic,26120.0,2026
+15144,Volkswagen,Golf,2015,Universal,177200.0,1400.0,Petrol,Automatic,9370.0,2026
+16194,Mercedes,Series (W123),1987,Sedan,29700.0,2000.0,Hybrid,Manual,2750.0,2026
+30427,Volkswagen,Caddy,2016,Combi,233600.0,1600.0,Diesel,Manual,6120.0,2026
+16299,Volkswagen,Phaeton,2011,Sedan,303800.0,3000.0,Diesel,Automatic,13750.0,2026
+35124,Hyundai,Santa FE,2018,Crossover,134000.0,2000.0,Petrol,Automatic,15620.0,2026
+36678,Dacia,Logan,2011,Sedan,23700.0,1400.0,Metan/Propan,Manual,2620.0,2026
+35723,Skoda,Octavia,2015,Sedan,189100.0,1600.0,Petrol,Manual,6380.0,2026
+5539,Lexus,IS Series,2022,Sedan,56800.0,2000.0,Petrol,Automatic,29880.0,2026
+40250,Mercedes,E Class,2016,Sedan,107700.0,2000.0,Petrol,Automatic,16250.0,2026
+13073,Opel,Astra,2022,Universal,98700.0,1598.0,Hybrid,Manual,10120.0,2026
+12969,Volkswagen,Passat,1997,Sedan,247400.0,1900.0,Hybrid,Manual,2190.0,2026
+33178,Mazda,3,2013,Hatchback,245000.0,1600.0,Metan/Propan,Manual,6000.0,2026
+36115,Toyota,iQ,2014,Hatchback,62500.0,1000.0,Petrol,Automatic,2880.0,2026
+5027,Volkswagen,Golf,2012,Hatchback,280700.0,1400.0,Petrol,Automatic,5380.0,2026
+13931,Audi,Q5,2016,Crossover,219100.0,1984.0,Petrol,Automatic,19870.0,2026
+36440,Suzuki,Swift,2014,Hatchback,192900.0,1500.0,Petrol,Automatic,3750.0,2026
+5670,Renault,Grand Scenic,2017,Minivan,197900.0,1500.0,Diesel,Automatic,9380.0,2026
+31275,Ford,Explorer,2001,Universal,211100.0,4000.0,Petrol,Automatic,6880.0,2026
+2532,BMW,3 Series,2012,Sedan,288200.0,2000.0,Diesel,Automatic,8250.0,2026
+2229,Renault,Kadjar,2022,Crossover,197700.0,1500.0,Diesel,Automatic,15000.0,2026
+10837,Mercedes,Viano,2017,Minivan,217500.0,2200.0,Diesel,Automatic,20000.0,2026
+2540,BMW,5 Series,2008,Sedan,367200.0,3000.0,Diesel,Manual,5000.0,2026
+13534,Skoda,Fabia,2024,Hatchback,12500.0,999.0,Petrol,Manual,12500.0,2026
+29892,Renault,Kangoo,2006,Combi,296400.0,1400.0,Petrol,Automatic,3380.0,2026
+38702,Toyota,Corolla Verso,2009,Minivan,181400.0,2000.0,Diesel,Automatic,3620.0,2026
+27761,Dodge,Caliber,2011,Crossover,144400.0,2400.0,Petrol,Automatic,4000.0,2026
+14756,Renault,Megane,2022,Universal,199100.0,1500.0,Diesel,Manual,15000.0,2026
+27014,Mercedes,C Class,2010,Sedan,193000.0,2000.0,Petrol,Automatic,7250.0,2026
+33786,Mercedes,GLC,2025,Hatchback,8300.0,2000.0,Petrol,Automatic,33750.0,2026
+4084,Toyota,Avensis,2019,Universal,187900.0,2200.0,Diesel,Automatic,14990.0,2026
+1163,Volkswagen,Phaeton,2010,Sedan,221100.0,3000.0,Hybrid,Automatic,11870.0,2026
+25418,Volkswagen,Touran,2016,Minivan,201900.0,1400.0,Metan/Propan,Automatic,9810.0,2026
+12274,Skoda,Octavia,2022,Sedan,206400.0,1600.0,Diesel,Automatic,16000.0,2026
+4944,Skoda,Fabia,2021,Universal,209800.0,0.0,Electric,Automatic,8120.0,2026
+7339,Mercedes,E Class,2011,Sedan,234300.0,1800.0,Petrol,Automatic,8690.0,2026
+30773,Ford,Fusion,2012,Hatchback,136900.0,1400.0,Diesel,Manual,2620.0,2026
+21460,Volkswagen,Tiguan,2019,Crossover,27900.0,2000.0,Diesel,Automatic,11500.0,2026
+15797,KIA,Picanto,2017,Coupe,47000.0,1000.0,Petrol,Manual,5190.0,2026
+29085,Mercedes,Vito,2004,Minivan,273700.0,2200.0,Diesel,Automatic,4120.0,2026
+17026,Volkswagen,Passat,2014,Universal,271100.0,1400.0,Metan/Propan,Automatic,7750.0,2026
+30993,Mitsubishi,Colt,2013,Hatchback,164800.0,1300.0,Petrol,Manual,2620.0,2026
+15292,Nissan,Kicks,2023,Crossover,76100.0,1600.0,Petrol,Automatic,19120.0,2026
+35939,Porsche,Cayenne,2016,SUV,263700.0,3000.0,Hybrid,Automatic,26870.0,2026
+11027,Hyundai,Tucson,2014,Crossover,228000.0,2000.0,Metan/Propan,Automatic,9500.0,2026
+28974,Audi,80,1987,Sedan,191600.0,1600.0,Petrol,Automatic,810.0,2026
+19129,Skoda,Octavia,2014,Sedan,363400.0,1400.0,Metan/Propan,Manual,6500.0,2026
+14281,Land Rover,Freelander,2017,SUV,183200.0,2200.0,Hybrid,Automatic,17250.0,2026
+24685,Mitsubishi,Lancer,2014,Sedan,113000.0,1600.0,Petrol,Manual,5250.0,2026
+16031,Volkswagen,Tiguan,2015,Crossover,142800.0,1390.0,Petrol,Automatic,10880.0,2026
+32017,Hyundai,IONIQ,2021,Hatchback,120600.0,1580.0,Hybrid,Automatic,16620.0,2026
+36772,Volvo,XC90,2021,SUV,55700.0,2000.0,Diesel,Automatic,18120.0,2026
+3863,Skoda,Octavia,2015,Universal,197200.0,1200.0,Petrol,Automatic,8000.0,2026
+14869,Skoda,Octavia,2014,Sedan,163800.0,1800.0,Petrol,Automatic,9750.0,2026
+25326,Renault,Kangoo,2013,Minivan,221900.0,1500.0,Diesel,Automatic,5880.0,2026
+20220,Ford,Fusion,2015,Hatchback,130800.0,1600.0,Petrol,Automatic,6500.0,2026
+13671,Toyota,Corolla,2026,Universal,300.0,1987.0,Hybrid,Automatic,28750.0,2026
+7684,KIA,Rio,2012,Hatchback,279800.0,1500.0,Hybrid,Manual,4380.0,2026
+10582,KIA,Ceed,2019,Hatchback,161200.0,1396.0,Hybrid,Manual,8380.0,2026
+19449,Renault,Grand Scenic,2018,Minivan,184000.0,1500.0,Hybrid,Automatic,9370.0,2026
+6003,Skoda,Octavia,2013,Sedan,240100.0,1800.0,Petrol,Manual,7250.0,2026
+23511,BMW,X1,2015,Crossover,245100.0,2000.0,Diesel,Automatic,10880.0,2026
+9607,Dacia,Logan Mcv,2020,Universal,167900.0,1500.0,Diesel,Manual,8380.0,2026
+33246,Hyundai,Altele,2023,SUV,40700.0,2199.0,Diesel,Automatic,42000.0,2026
+33666,Mercedes,E Class,2003,Universal,299400.0,2000.0,Petrol,Automatic,5000.0,2026
+32378,Audi,A4,2002,Universal,530500.0,1900.0,Diesel,Manual,3750.0,2026
+8794,Volkswagen,Jetta,2020,Sedan,133900.0,1400.0,Petrol,Automatic,12120.0,2026
+39798,Volkswagen,Touareg,2016,SUV,170100.0,3000.0,Diesel,Automatic,31250.0,2026
+14870,Opel,Zafira,2008,Universal,226400.0,1800.0,Metan/Propan,Automatic,5120.0,2026
+35250,Volvo,XC60,2015,Crossover,159100.0,2400.0,Hybrid,Automatic,15620.0,2026
+18630,Volkswagen,Caddy,2014,Minivan,217500.0,1900.0,Diesel,Manual,5750.0,2026
+19148,Skoda,Rapid,2023,Hatchback,65000.0,1000.0,Petrol,Manual,11000.0,2026
+18998,Renault,Laguna,2013,Universal,203400.0,1461.0,Plug-in Hybrid,Manual,6500.0,2026
+15102,Dacia,Sandero,2023,Hatchback,24100.0,1000.0,Petrol,Automatic,7490.0,2026
+10787,Renault,Megane,2017,Universal,246300.0,1500.0,Plug-in Hybrid,Manual,7250.0,2026
+31155,Toyota,Rav 4,2016,Sedan,51500.0,1900.0,Petrol,Manual,6880.0,2026
+15379,Volkswagen,Beetle,2019,Cabriolet,169600.0,2000.0,Hybrid,Automatic,13620.0,2026
+5168,Volkswagen,Passat,2017,Sedan,155100.0,1400.0,Petrol,Manual,10610.0,2026
+20082,Volvo,XC60,2016,Crossover,304100.0,2400.0,Diesel,Automatic,19940.0,2026
+4640,Dacia,Duster,2018,Crossover,186900.0,1500.0,Hybrid,Manual,9060.0,2026
+40950,Nissan,Sunny,1997,Hatchback,379500.0,1400.0,Petrol,Manual,1560.0,2026
+37610,Skoda,Fabia,2022,Hatchback,30400.0,999.0,Petrol,Manual,10620.0,2026
+10833,BMW,5 Series,2011,Sedan,160000.0,4490.0,Petrol,Manual,13620.0,2026
+7984,Honda,Accord,2014,Sedan,172900.0,2000.0,Petrol,Automatic,11750.0,2026
+34705,BMW,X5,2019,Crossover,252600.0,3000.0,Diesel,Automatic,43750.0,2026
+26918,Mercedes,E Class,2021,Sedan,162700.0,2143.0,Diesel,Automatic,24620.0,2026
+5713,Renault,Captur,2023,Crossover,136600.0,1500.0,Diesel,Automatic,16110.0,2026
+28856,Ford,Focus,2015,Hatchback,121300.0,1600.0,Metan/Propan,Manual,4120.0,2026
+17268,Toyota,Prius,2021,Hatchback,118400.0,1798.0,Hybrid,Automatic,15250.0,2026
+31974,Audi,TT,2008,Coupe,284000.0,1800.0,Petrol,Manual,3750.0,2026
+4381,Hyundai,Santa FE,2019,SUV,205100.0,2200.0,Diesel,Automatic,24620.0,2026
+9962,Mitsubishi,Galant,2013,Sedan,230500.0,2400.0,Metan/Propan,Automatic,6880.0,2026
+21867,Hyundai,Altele,2026,Minivan,4000.0,2199.0,Diesel,Automatic,47870.0,2026
+12796,Audi,A6,2017,Sedan,159700.0,2000.0,Petrol,Automatic,15620.0,2026
+9952,Audi,A6,2021,Sedan,115900.0,2000.0,Petrol,Automatic,25000.0,2026
+36296,Lexus,RX Series,2023,Crossover,16300.0,3498.0,Hybrid,Automatic,68620.0,2026
+39228,Mercedes,B Class,2011,Hatchback,150000.0,2000.0,Diesel,Manual,4620.0,2026
+34473,Dacia,Logan,2020,Sedan,180400.0,1200.0,Petrol,Manual,4870.0,2026
+38438,Lexus,NX Series,2022,Crossover,70800.0,1986.0,Petrol,Automatic,29380.0,2026
+16204,Toyota,Corolla Verso,2013,Universal,230600.0,1596.0,Metan/Propan,Manual,8240.0,2026
+36581,Vaz,2108,1997,Coupe,297700.0,1288.0,Petrol,Manual,25000.0,2026
+18382,Nissan,Maxima,2005,Sedan,340200.0,1995.0,Petrol,Manual,2690.0,2026
+34866,BMW,5 Series,2006,Sedan,313600.0,2500.0,Diesel,Automatic,6560.0,2026
+23285,Dacia,Logan Mcv,2022,Universal,1200.0,900.0,Metan/Propan,Manual,3000.0,2026
+21072,Volkswagen,Golf,2002,Hatchback,223200.0,1600.0,Metan/Propan,Manual,3620.0,2026
+39730,Renault,Grand Scenic,2015,Minivan,181300.0,1500.0,Hybrid,Manual,7120.0,2026
+29072,BMW,3 Series,1998,Sedan,237600.0,1600.0,Petrol,Manual,1250.0,2026
+9652,Porsche,Macan,2021,Crossover,100900.0,2000.0,Petrol,Automatic,46250.0,2026
+13455,Dacia,Sandero Stepway,2016,Hatchback,200300.0,1500.0,Hybrid,Manual,7380.0,2026
+1509,Vaz,2114,2011,Universal,182400.0,1600.0,Petrol,Automatic,2500.0,2026
+19611,Toyota,Camry,2020,Sedan,141400.0,2480.0,Hybrid,Automatic,18120.0,2026
+10380,Toyota,Avensis,2020,Universal,178500.0,0.0,Electric,Automatic,16120.0,2026
+10645,KIA,Altele,2022,Sedan,78500.0,2359.0,Hybrid,Automatic,28620.0,2026
+12370,Ford,F-150,2020,Pickup,199200.0,2700.0,Petrol,Automatic,26120.0,2026
+37965,Toyota,Corolla,2010,Hatchback,275600.0,1400.0,Diesel,Automatic,6500.0,2026
+2189,Hyundai,Tucson,2011,Universal,209200.0,2000.0,Petrol,Automatic,7380.0,2026
+3358,Renault,Laguna,2016,Universal,305700.0,1500.0,Diesel,Automatic,6880.0,2026
+32148,Renault,Megane,2016,Universal,265200.0,1500.0,Diesel,Manual,6560.0,2026
+21982,Chevrolet,Lacetti,2012,Hatchback,247400.0,1400.0,Petrol,Manual,3000.0,2026
+10117,Toyota,Auris,2020,Universal,168200.0,1400.0,Diesel,Manual,12370.0,2026
+35660,Volkswagen,Vento,2000,Sedan,129700.0,1800.0,Metan/Propan,Automatic,1000.0,2026
+5270,Ford,Kuga,2022,Crossover,149700.0,1500.0,Diesel,Automatic,17360.0,2026
+39903,Dacia,Duster,2021,Crossover,78800.0,1200.0,Petrol,Automatic,10620.0,2026
+8197,Chevrolet,Epica,2014,Sedan,309200.0,2000.0,Petrol,Manual,6250.0,2026
+29145,Mitsubishi,Pajero Sport,2008,SUV,244500.0,2500.0,Hybrid,Manual,11250.0,2026
+34579,BMW,X5,2013,SUV,243400.0,0.0,Electric,Automatic,16250.0,2026
+3081,Dacia,Duster,2023,Crossover,37900.0,1500.0,Hybrid,Manual,15620.0,2026
+5568,Renault,Grand Scenic,2020,Universal,203200.0,1500.0,Diesel,Automatic,10000.0,2026
+11931,Mercedes,C Class,2007,Sedan,269800.0,1800.0,Petrol,Manual,5000.0,2026
+15462,Porsche,Macan,2023,SUV,30500.0,2000.0,Petrol,Automatic,55000.0,2026
+1553,Nissan,Leaf,2018,Hatchback,115200.0,0.0,Electric,Automatic,9250.0,2026
+20613,Volkswagen,Passat,2003,Sedan,273200.0,1599.0,Petrol,Manual,2500.0,2026
+3384,Volvo,XC40,2023,Crossover,149500.0,2000.0,Diesel,Automatic,33740.0,2026
+603,Mercedes,A Class,2006,Hatchback,321700.0,1400.0,Petrol,Automatic,2620.0,2026
+5788,Mercedes,C Class,2002,Sedan,349300.0,2000.0,Metan/Propan,Manual,2060.0,2026
+10514,Hyundai,Accent,2002,Hatchback,11900.0,1300.0,Petrol,Automatic,810.0,2026
+33738,Volkswagen,Passat,1995,Sedan,345900.0,1920.0,Petrol,Manual,750.0,2026
+12594,Volkswagen,Golf,2011,Hatchback,233700.0,1900.0,Diesel,Automatic,6500.0,2026
+27194,Dacia,Duster,2017,SUV,198700.0,1500.0,Diesel,Automatic,9250.0,2026
+27093,Renault,Clio,2010,Hatchback,1100.0,1488.0,Diesel,Automatic,1810.0,2026
+15170,Seat,Ibiza,2017,Universal,235100.0,1200.0,Diesel,Manual,6500.0,2026
+32022,KIA,Niro,2023,Crossover,40400.0,0.0,Electric,Automatic,31500.0,2026
+32668,Honda,CR-V,2005,SUV,124100.0,2000.0,Petrol,Manual,3000.0,2026
+4481,Skoda,Superb,2023,Sedan,131700.0,2000.0,Hybrid,Automatic,25000.0,2026
+39848,Toyota,Avensis,2015,Universal,179900.0,1998.0,Diesel,Manual,7380.0,2026
+21787,Nissan,Almera,2001,Hatchback,264200.0,1400.0,Petrol,Manual,2310.0,2026
+24531,BMW,X5,2011,Sedan,243200.0,2200.0,Diesel,Automatic,7120.0,2026
+3969,Volkswagen,Golf,1996,Hatchback,212700.0,1270.0,Petrol,Manual,1880.0,2026
+11590,Mercedes,Vito,2016,Universal,186400.0,2200.0,Hybrid,Manual,8500.0,2026
+40815,Mercedes,E Class,2009,Sedan,336300.0,1800.0,Petrol,Manual,9000.0,2026
+20862,Toyota,Avensis,2012,Universal,281000.0,2200.0,Hybrid,Manual,8500.0,2026
+36326,Mercedes,E Class,2017,Sedan,220900.0,0.0,Electric,Automatic,17380.0,2026
+9579,Renault,Megane,2016,Universal,230800.0,1500.0,Diesel,Automatic,7620.0,2026
+38708,Opel,Corsa,2013,Hatchback,250800.0,1300.0,Hybrid,Manual,4380.0,2026
+24296,Peugeot,206,2011,Universal,181200.0,1400.0,Diesel,Manual,2620.0,2026
+22321,Nissan,Qashqai+2,2015,Crossover,162800.0,1500.0,Diesel,Manual,9880.0,2026
+23484,Volkswagen,Passat,2008,Universal,318800.0,0.0,Electric,Automatic,1620.0,2026
+8918,Toyota,Prius,2024,Hatchback,1800.0,1800.0,Plug-in Hybrid,Automatic,24000.0,2026
+5884,Vaz,2106,1997,Sedan,235600.0,1300.0,Petrol,Automatic,750.0,2026
+8926,Hyundai,Veloster,2017,Hatchback,59400.0,1600.0,Petrol,Automatic,9750.0,2026
+18358,Audi,A6,2008,Universal,368900.0,0.0,Electric,Automatic,2310.0,2026
+24635,Volkswagen,Caddy,2017,Minivan,109700.0,1200.0,Petrol,Automatic,8620.0,2026
+6840,Lincoln,MKZ,2022,Sedan,16800.0,2000.0,Petrol,Automatic,21880.0,2026
+23836,Toyota,Avensis,2011,Universal,306900.0,1800.0,Petrol,Manual,8120.0,2026
+2276,Audi,A8,2009,Sedan,262800.0,3000.0,Diesel,Automatic,11250.0,2026
+25041,Mercedes,B Class,2016,Hatchback,193500.0,1700.0,Petrol,Automatic,9990.0,2026
+32371,Toyota,Corolla,2011,Hatchback,237700.0,1400.0,Diesel,Automatic,7250.0,2026
+14606,Land Rover,Freelander,2012,SUV,242700.0,2200.0,Diesel,Manual,10620.0,2026
+6430,BMW,5 Series,2023,Sedan,57800.0,2993.0,Diesel,Automatic,56880.0,2026
+3798,Hyundai,Santa FE,2016,Crossover,227300.0,2200.0,Hybrid,Automatic,16250.0,2026
+26612,Volkswagen,Polo,2000,Hatchback,272100.0,1300.0,Petrol,Automatic,2310.0,2026
+21139,KIA,Rio,2011,Hatchback,291900.0,1500.0,Diesel,Manual,5250.0,2026
+18822,Hyundai,Tucson,2022,Crossover,65800.0,1700.0,Hybrid,Automatic,21250.0,2026
+26083,Skoda,Octavia,2009,Universal,410700.0,1400.0,Metan/Propan,Manual,2690.0,2026
+18403,Vaz,2107,2004,Sedan,1200.0,1700.0,Petrol,Manual,940.0,2026
+25680,Mitsubishi,Space Star,2007,Universal,366100.0,1800.0,Petrol,Manual,2060.0,2026
+17175,Toyota,Verso,2019,Minivan,150700.0,1600.0,Diesel,Automatic,12440.0,2026
+37360,Dodge,Avenger,2013,Sedan,283100.0,2000.0,Metan/Propan,Manual,13500.0,2026
+19889,Opel,Astra,2015,Universal,199300.0,1400.0,Petrol,Manual,6620.0,2026
+18056,BMW,7 Series,2011,Sedan,356700.0,3000.0,Hybrid,Automatic,12620.0,2026
+23044,Volkswagen,Golf,2008,Hatchback,256100.0,1400.0,Metan/Propan,Manual,4380.0,2026
+1696,Toyota,Land Cruiser Prado,2009,SUV,227900.0,3000.0,Diesel,Automatic,18190.0,2026
+7368,Mercedes,E Class,2021,Sedan,49800.0,1950.0,Diesel,Automatic,36880.0,2026
+19618,Skoda,Fabia,2018,Combi,186500.0,1200.0,Diesel,Manual,4380.0,2026
+12869,Honda,Jazz,2012,Hatchback,163600.0,1400.0,Petrol,Automatic,5880.0,2026

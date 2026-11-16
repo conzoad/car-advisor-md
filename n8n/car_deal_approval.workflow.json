@@ -1,0 +1,415 @@
+{
+  "name": "Car Advisor — согласование рекомендации (HITL)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Согласование рекомендации AI-агента (human-in-the-loop)\n\n1. Агент вызывает инструмент `request_manager_approval` → POST на этот webhook.\n2. n8n регистрирует URL продолжения в API (кнопки «Одобрить/Отклонить» в веб-приложении).\n3. Менеджер получает письмо со ссылками (узел выключен до настройки SMTP).\n4. После **одобрения**: строка в Google Sheets + письмо клиенту (выключены до настройки учётных данных).\n5. Итог решения возвращается в API (callback) и виден в приложении.\n\nВыключенные узлы пропускают данные дальше — workflow работает сразу после импорта.",
+        "height": 300,
+        "width": 620
+      },
+      "id": "9bc5630b-1101-58df-bd54-5bb7771df82d",
+      "name": "Описание",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -380
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "car-deal-approval",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "877ae70c-afca-5e7a-850f-6e4fda1ba3b4",
+      "name": "Webhook: заявка от агента",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "2b9b2d76-c101-5229-985f-1d657c0628ef"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Данные заявки от AI-агента (POST из car_advisor.agent.tools.request_manager_approval)\nconst p = $input.first().json.body;\nconst eur = (v) => (v === null || v === undefined) ? '—' : `${Math.round(v).toLocaleString('ru-RU')} €`;\nconst car = p.car ? `${p.car.make} ${p.car.model}, ${p.car.year}, ${Math.round(p.car.distance_km).toLocaleString('ru-RU')} км` : 'подбор из базы объявлений';\nreturn [{ json: {\n  approval_id: p.approval_id,\n  action: p.action,\n  action_label: p.action_label,\n  summary: p.summary,\n  car,\n  asking_price: eur(p.asking_price_eur),\n  fair_price: eur(p.fair_price_eur),\n  target_price: eur(p.target_price_eur),\n  listing_ids: (p.listing_ids || []).join(', '),\n  client_email: p.client_email || '',\n  report_url: p.report_url || '',\n  register_url: p.register_url,\n  callback_url: p.callback_url,\n  received_at: new Date().toISOString(),\n} }];"
+      },
+      "id": "29b086de-4115-5ccb-9b70-8cca919b4dd1",
+      "name": "Подготовка заявки",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.register_url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ resume_url: $execution.resumeUrl }) }}",
+        "options": {}
+      },
+      "id": "d136af46-3b16-5ab6-ab97-790ce7c8d43b",
+      "name": "Регистрация ожидания в API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "car-advisor@example.com",
+        "toEmail": "manager@example.com",
+        "subject": "=Согласование: {{ $('Подготовка заявки').item.json.action_label }} — {{ $('Подготовка заявки').item.json.car }}",
+        "emailFormat": "html",
+        "html": "=<h2>Car Advisor MD: заявка на согласование</h2>\n<p><b>{{ $('Подготовка заявки').item.json.action_label }}</b> — {{ $('Подготовка заявки').item.json.car }}</p>\n<p>{{ $('Подготовка заявки').item.json.summary }}</p>\n<ul>\n  <li>Цена продавца: {{ $('Подготовка заявки').item.json.asking_price }}</li>\n  <li>Справедливая цена (ML): {{ $('Подготовка заявки').item.json.fair_price }}</li>\n  <li>Целевая цена: {{ $('Подготовка заявки').item.json.target_price }}</li>\n  <li>Объявления: {{ $('Подготовка заявки').item.json.listing_ids || '—' }}</li>\n</ul>\n<p>Отчёт агента: <a href=\"{{ $('Подготовка заявки').item.json.report_url }}\">{{ $('Подготовка заявки').item.json.report_url }}</a></p>\n<p>\n  <a href=\"{{ $execution.resumeUrl }}{{ $execution.resumeUrl.includes('?') ? '&' : '?' }}decision=approved&decided_by=manager-email\">✅ Одобрить</a> &nbsp;\n  <a href=\"{{ $execution.resumeUrl }}{{ $execution.resumeUrl.includes('?') ? '&' : '?' }}decision=rejected&decided_by=manager-email\">❌ Отклонить</a>\n</p>",
+        "options": {}
+      },
+      "id": "0a1863d4-92ee-5914-8c6d-6ceb5fd606f0",
+      "name": "Письмо менеджеру",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        660,
+        0
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "resume": "webhook",
+        "limitWaitTime": true,
+        "limitType": "afterTimeInterval",
+        "resumeAmount": 3,
+        "resumeUnit": "days",
+        "options": {}
+      },
+      "id": "e59ddf2f-618c-525d-9827-7a4a8a30d80f",
+      "name": "Ожидание решения менеджера",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        0
+      ],
+      "webhookId": "b6f982db-215d-5895-a473-ee85f0377836"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "08b54cca-1046-534c-9a25-1e5a108b1ee0",
+              "leftValue": "={{ ($json.query || {}).decision }}",
+              "rightValue": "approved",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "3d97137c-9a3e-5443-9d61-b2bfc221d4d7",
+      "name": "Одобрено?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1100,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "31f54aef-7a9a-5363-a0fe-72e210388b01",
+              "name": "Дата",
+              "value": "={{ $now.toFormat('yyyy-MM-dd HH:mm') }}",
+              "type": "string"
+            },
+            {
+              "id": "1273df8b-ac6b-5f35-be7a-944b80330321",
+              "name": "Заявка",
+              "value": "={{ $('Подготовка заявки').item.json.approval_id }}",
+              "type": "string"
+            },
+            {
+              "id": "143c017a-3632-525b-b4c4-f2a4ed88480d",
+              "name": "Действие",
+              "value": "={{ $('Подготовка заявки').item.json.action_label }}",
+              "type": "string"
+            },
+            {
+              "id": "11888d04-9443-5996-a643-981c73ca54b9",
+              "name": "Автомобиль",
+              "value": "={{ $('Подготовка заявки').item.json.car }}",
+              "type": "string"
+            },
+            {
+              "id": "12f39fee-600d-5b0a-b19a-3bfd1dcb905c",
+              "name": "Цена продавца",
+              "value": "={{ $('Подготовка заявки').item.json.asking_price }}",
+              "type": "string"
+            },
+            {
+              "id": "ae7c0c4f-b156-5105-8887-f17dc727defe",
+              "name": "Справедливая цена",
+              "value": "={{ $('Подготовка заявки').item.json.fair_price }}",
+              "type": "string"
+            },
+            {
+              "id": "1eaffbc3-6207-5b6d-8878-4c0e28cbffb1",
+              "name": "Целевая цена",
+              "value": "={{ $('Подготовка заявки').item.json.target_price }}",
+              "type": "string"
+            },
+            {
+              "id": "51cccb75-db8b-5231-be20-40966322e007",
+              "name": "Клиент",
+              "value": "={{ $('Подготовка заявки').item.json.client_email }}",
+              "type": "string"
+            },
+            {
+              "id": "d3728d38-5aa4-5664-8768-3db78187c21a",
+              "name": "Отчёт",
+              "value": "={{ $('Подготовка заявки').item.json.report_url }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "41fc73d5-a177-503c-8d61-5f546738256a",
+      "name": "Строка для Google Sheets",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1340,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": "https://docs.google.com/spreadsheets/d/ВАШ_ID_ТАБЛИЦЫ/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Сделки"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "d13289b3-8073-5dca-8ecd-29211f2198f1",
+      "name": "Google Sheets: журнал сделок",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1560,
+        -120
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "fromEmail": "car-advisor@example.com",
+        "toEmail": "={{ $('Подготовка заявки').item.json.client_email }}",
+        "subject": "=Car Advisor MD: рекомендация одобрена — {{ $('Подготовка заявки').item.json.car }}",
+        "emailFormat": "html",
+        "html": "=<p>Здравствуйте!</p>\n<p>По вашему запросу менеджер одобрил рекомендацию: <b>{{ $('Подготовка заявки').item.json.action_label }}</b>.</p>\n<p>{{ $('Подготовка заявки').item.json.car }}<br>{{ $('Подготовка заявки').item.json.summary }}</p>\n<p>Целевая цена сделки: {{ $('Подготовка заявки').item.json.target_price }}</p>\n<p>Car Advisor MD</p>",
+        "options": {}
+      },
+      "id": "b8e255c0-995b-5dda-b648-98ebb5156770",
+      "name": "Письмо клиенту",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1780,
+        -120
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Подготовка заявки').item.json.callback_url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ decision: 'approved', decided_by: ($('Ожидание решения менеджера').item.json.query || {}).decided_by || 'менеджер (n8n)', comment: ($('Ожидание решения менеджера').item.json.query || {}).comment || '' }) }}",
+        "options": {}
+      },
+      "id": "2da56c9a-83c7-57b4-b460-055fcd389ba1",
+      "name": "Callback: одобрено",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2000,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Подготовка заявки').item.json.callback_url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ decision: 'rejected', decided_by: ($('Ожидание решения менеджера').item.json.query || {}).decided_by || 'менеджер (n8n)', comment: ($('Ожидание решения менеджера').item.json.query || {}).comment || (($('Ожидание решения менеджера').item.json.query || {}).decision ? '' : 'истёк срок согласования') }) }}",
+        "options": {}
+      },
+      "id": "f591b0a5-42de-507a-9dc6-b3e67fd412de",
+      "name": "Callback: отклонено",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1340,
+        120
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook: заявка от агента": {
+      "main": [
+        [
+          {
+            "node": "Подготовка заявки",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Подготовка заявки": {
+      "main": [
+        [
+          {
+            "node": "Регистрация ожидания в API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Регистрация ожидания в API": {
+      "main": [
+        [
+          {
+            "node": "Письмо менеджеру",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Письмо менеджеру": {
+      "main": [
+        [
+          {
+            "node": "Ожидание решения менеджера",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ожидание решения менеджера": {
+      "main": [
+        [
+          {
+            "node": "Одобрено?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Одобрено?": {
+      "main": [
+        [
+          {
+            "node": "Строка для Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Callback: отклонено",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Строка для Google Sheets": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets: журнал сделок",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets: журнал сделок": {
+      "main": [
+        [
+          {
+            "node": "Письмо клиенту",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Письмо клиенту": {
+      "main": [
+        [
+          {
+            "node": "Callback: одобрено",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "id": "CarAdvisorHITL01",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

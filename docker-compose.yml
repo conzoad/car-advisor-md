@@ -1,0 +1,73 @@
+# Полный стенд: подготовка данных и модели → API, веб-приложение, n8n, MLflow UI.
+# Запуск: docker compose up --build
+#   веб-приложение  http://localhost:8501      API (Swagger)  http://localhost:8000/docs
+#   n8n             http://localhost:5678      MLflow         http://localhost:5000
+
+x-app: &app
+  build: .
+  env_file:
+    - path: .env
+      required: false
+  environment: &app-env
+    DATABASE_URL: sqlite:////app/data/cars.db
+    MLFLOW_TRACKING_URI: sqlite:////app/mlflow/mlflow.db
+    API_BASE_URL: http://api:8000                                   # адрес API для n8n (внутри сети)
+    PUBLIC_API_URL: http://localhost:8000                           # ссылки на отчёты для человека
+    N8N_WEBHOOK_URL: http://n8n:5678/webhook/car-deal-approval
+    N8N_INTERNAL_BASE_URL: http://n8n:5678                          # кнопки «Одобрить/Отклонить» в приложении
+  volumes:
+    - data:/app/data
+    - models:/app/models
+    - reports:/app/reports
+    - mlflow:/app/mlflow
+
+services:
+  init:  # один раз (~10 мин): загрузка датасета, БД, очистка, обучение с тюнингом — метрики как в README
+    <<: *app
+    command: >  # флаг ставится только после успешного пайплайна: прерванный первый запуск повторится
+      sh -c "test -f /app/data/.pipeline_done ||
+             (python -m car_advisor.pipeline && touch /app/data/.pipeline_done)"
+
+  api:
+    <<: *app
+    command: uvicorn car_advisor.api.main:app --host 0.0.0.0 --port 8000
+    ports: ["8000:8000"]
+    depends_on:
+      init: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8000/health"]
+      interval: 10s
+      retries: 10
+
+  app:
+    <<: *app
+    command: streamlit run app/streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+    ports: ["8501:8501"]
+    depends_on:
+      init: {condition: service_completed_successfully}
+
+  mlflow:
+    <<: *app
+    command: mlflow ui --backend-store-uri sqlite:////app/mlflow/mlflow.db --host 0.0.0.0 --port 5000
+    ports: ["5000:5000"]
+    depends_on:
+      init: {condition: service_completed_successfully}
+
+  n8n:
+    image: n8nio/n8n:2.40.6
+    ports: ["5678:5678"]
+    environment:
+      N8N_SECURE_COOKIE: "false"
+      N8N_WEBHOOK_URL: http://localhost:5678/      # ссылки «Одобрить/Отклонить» в письмах менеджеру (n8n 2.x)
+      GENERIC_TIMEZONE: Europe/Chisinau
+      TZ: Europe/Chisinau
+    volumes:
+      - n8n:/home/node/.n8n
+      - ./n8n:/workflows:ro                        # импорт: n8n import:workflow --input=/workflows/...
+
+volumes:
+  data:
+  models:
+  reports:
+  mlflow:
+  n8n:
