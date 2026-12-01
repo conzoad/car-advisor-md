@@ -59,6 +59,8 @@ services:
     environment:
       N8N_SECURE_COOKIE: "false"
       N8N_WEBHOOK_URL: http://localhost:5678/      # ссылки «Одобрить/Отклонить» в письмах менеджеру (n8n 2.x)
+      API_BASE_URL: http://api:8000                # адрес API для ежедневного дайджеста и мониторинга
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: "false"        # разрешить $env.API_BASE_URL в узлах HTTP Request
       GENERIC_TIMEZONE: Europe/Chisinau
       TZ: Europe/Chisinau
     volumes:

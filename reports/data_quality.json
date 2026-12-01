@@ -1,8 +1,8 @@
 {
   "source": "https://www.kaggle.com/datasets/alexandrududa/cars-moldova",
   "rows_raw": 41007,
-  "rows_clean": 32945,
-  "rows_dropped": 8062,
+  "rows_clean": 32939,
+  "rows_dropped": 8068,
   "rows_repaired": 1035,
   "rules": [
     {
@@ -21,7 +21,7 @@
       "code": "duplicate",
       "title": "Точный дубликат объявления",
       "action": "drop",
-      "count": 3743
+      "count": 3750
     },
     {
       "code": "engine_unit_error",
@@ -57,7 +57,7 @@
       "code": "placeholder_mileage",
       "title": "Пробег < 1000 км у авто старше 3 лет (заглушка)",
       "action": "drop",
-      "count": 3230
+      "count": 3229
     },
     {
       "code": "engine_invalid",
@@ -137,7 +137,7 @@
     }
   },
   "after": {
-    "rows": 32945,
+    "rows": 32939,
     "missing": {
       "make": 0,
       "model": 0,
@@ -149,10 +149,10 @@
       "transmission": 0,
       "price_eur": 0
     },
-    "duplicates": 6,
+    "duplicates": 0,
     "numeric": {
       "year": {
-        "count": 32945.0,
+        "count": 32939.0,
         "mean": 2008.4,
         "std": 7.2,
         "min": 1980.0,
@@ -162,33 +162,33 @@
         "max": 2021.0
       },
       "distance_km": {
-        "count": 32945.0,
-        "mean": 179366.7,
-        "std": 99742.2,
+        "count": 32939.0,
+        "mean": 179367.9,
+        "std": 99741.8,
         "min": 0.0,
         "1%": 1111.0,
-        "50%": 178821.0,
+        "50%": 178800.0,
         "99%": 450000.0,
         "max": 1000000.0
       },
       "engine_cc": {
-        "count": 32945.0,
+        "count": 32939.0,
         "mean": 1894.0,
-        "std": 641.1,
+        "std": 641.0,
         "min": 0.0,
-        "1%": 888.3,
+        "1%": 893.0,
         "50%": 1800.0,
         "99%": 4400.0,
         "max": 6800.0
       },
       "price_eur": {
-        "count": 32945.0,
+        "count": 32939.0,
         "mean": 9701.3,
-        "std": 10342.2,
+        "std": 10342.8,
         "min": 300.0,
         "1%": 700.0,
         "50%": 6800.0,
-        "99%": 50695.2,
+        "99%": 50705.4,
         "max": 215000.0
       }
     },
@@ -200,6 +200,6 @@
       "transmission": 2
     }
   },
-  "rows_market": 31298,
-  "rows_holdout": 1647
+  "rows_market": 31295,
+  "rows_holdout": 1644
 }

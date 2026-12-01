@@ -20,9 +20,28 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
+from sklearn.model_selection import GroupShuffleSplit
 
 from car_advisor import config
 from car_advisor.data import database as db
+
+VEHICLE_GROUP_COLUMNS = [
+    "make", "model", "year", "style", "distance_km", "engine_cc", "fuel_type", "transmission",
+]
+
+
+def vehicle_group_key(df: pd.DataFrame) -> pd.Series:
+    """Ключ автомобиля по 8 характеристикам (без цены) для группового разбиения без утечки."""
+    return (
+        df[VEHICLE_GROUP_COLUMNS]
+        .assign(
+            year=lambda d: pd.to_numeric(d["year"], errors="coerce").round(0),
+            distance_km=lambda d: pd.to_numeric(d["distance_km"], errors="coerce").round(0),
+            engine_cc=lambda d: pd.to_numeric(d["engine_cc"], errors="coerce").round(0),
+        )
+        .astype(str)
+        .agg("|".join, axis=1)
+    )
 
 ALLOWED_FUEL = ["Diesel", "Petrol", "Metan/Propan", "Hybrid", "Plug-in Hybrid", "Electric"]
 ALLOWED_TRANSMISSION = ["Manual", "Automatic"]
@@ -130,6 +149,12 @@ def run_quality_checks(raw: pd.DataFrame) -> QualityResult:
     flag(electric, "electric_engine", df["engine_cc"].map(lambda v: f"{v:g} → 0"))
     df.loc[electric, "engine_cc"] = 0.0
 
+    # Повторная дедупликация после исправлений (например, 200 → 2000 см³ может совпасть с уже валидной строкой)
+    dup_after_repair = pd.Series(False, index=df.index)
+    kept_idx = df.index[~drop]
+    dup_after_repair.loc[kept_idx] = df.loc[kept_idx].duplicated(subset=db.LISTING_COLUMNS, keep="first")
+    drop_rows(dup_after_repair, "duplicate", "повтор после исправления объёма двигателя")
+
     # 5. Доменные правила
     age = config.SNAPSHOT_YEAR - df["year"]
     drop_rows(~df["year"].between(config.MIN_YEAR, config.SNAPSHOT_YEAR), "year_out_of_range",
@@ -181,10 +206,12 @@ def run_quality_checks(raw: pd.DataFrame) -> QualityResult:
 
 
 def split_holdout(clean: pd.DataFrame, share: float = HOLDOUT_SHARE) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Откладывает часть объявлений как «новые» (не участвуют в обучении) — для демонстрации
-    предсказаний на новых данных и мониторинга."""
-    holdout = clean.sample(frac=share, random_state=config.RANDOM_STATE)
-    return clean.drop(holdout.index), holdout
+    """Откладывает часть объявлений как «новые» (не участвуют в обучении) — групповым разбиением
+    по 8 характеристикам авто, чтобы повторные публикации одной машины не попадали по обе стороны."""
+    groups = vehicle_group_key(clean)
+    splitter = GroupShuffleSplit(n_splits=1, test_size=share, random_state=config.RANDOM_STATE)
+    market_pos, holdout_pos = next(splitter.split(clean, groups=groups))
+    return clean.iloc[market_pos].copy(), clean.iloc[holdout_pos].copy()
 
 
 def make_drift_scenario(holdout: pd.DataFrame) -> pd.DataFrame:
