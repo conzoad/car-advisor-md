@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Ежедневная автоматизация\n\n* **Дайджест**: API `/deals/top` → HTML-таблица лучших предложений → письмо и Google Sheets.\n* **MLOps**: API `/monitoring/drift` → если статус `retrain`, письмо-алерт о переобучении модели.\n\nАдрес API: `http://127.0.0.1:8000` (в Docker: `http://api:8000`). Узлы отправки выключены до настройки учётных данных.",
+        "content": "## Ежедневная автоматизация\n\n* **Дайджест**: API `/deals/top` → HTML-таблица лучших предложений → письмо и Google Sheets.\n* **MLOps**: API `/monitoring/drift?dataset=log` → если статус `retrain`, письмо-алерт о переобучении модели.\n\nАдрес API берётся из `$env.API_BASE_URL` (в Docker: `http://api:8000`, локально по умолчанию: `http://127.0.0.1:8000`). Узлы отправки выключены до настройки учётных данных.",
         "height": 240,
         "width": 560
       },
@@ -48,7 +48,7 @@
     },
     {
       "parameters": {
-        "url": "http://127.0.0.1:8000/deals/top",
+        "url": "={{ $env.API_BASE_URL || 'http://127.0.0.1:8000' }}/deals/top",
         "sendQuery": true,
         "queryParameters": {
           "parameters": [
@@ -185,7 +185,7 @@
     },
     {
       "parameters": {
-        "url": "http://127.0.0.1:8000/monitoring/drift",
+        "url": "={{ $env.API_BASE_URL || 'http://127.0.0.1:8000' }}/monitoring/drift",
         "sendQuery": true,
         "queryParameters": {
           "parameters": [

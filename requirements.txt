@@ -22,7 +22,7 @@ requests>=2.32
 python-dotenv>=1.0
 
 # AI-агент (Claude API)
-anthropic>=1.8
+anthropic>=1.8,<2  # 2.x: tool runner шлёт message threads, llama-server их не понимает и теряет промпт
 
 # MLOps (бонус)
 mlflow>=3.0

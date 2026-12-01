@@ -13,6 +13,7 @@ URL=http://127.0.0.1:5678
 if ! docker ps -a --format '{{.Names}}' | grep -qx "$NAME"; then
   docker run -d --name "$NAME" --restart unless-stopped --network host \
     -e N8N_SECURE_COOKIE=false -e N8N_WEBHOOK_URL="$URL/" \
+    -e API_BASE_URL=http://127.0.0.1:8000 -e N8N_BLOCK_ENV_ACCESS_IN_NODE=false \
     -e GENERIC_TIMEZONE=Europe/Chisinau -e TZ=Europe/Chisinau -e N8N_DIAGNOSTICS_ENABLED=false \
     -v car-advisor-n8n:/home/node/.n8n -v "$PWD/n8n:/workflows:ro" "$IMAGE" >/dev/null
 else

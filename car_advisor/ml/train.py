@@ -1,11 +1,11 @@
 """Обучение и сравнение моделей оценки рыночной цены.
 
 Шаги:
-  1. train/test = 80/20 (стратификация по децилям цены);
-  2. 5-fold кросс-валидация четырёх моделей на train → выбор лучшей по CV MAE;
-  3. подбор гиперпараметров победителя (RandomizedSearchCV, те же фолды);
-  4. финальная проверка на test + анализ ошибок по сегментам + permutation importance;
-  5. out-of-fold оценки для всех объявлений в БД → интервалы цены (квантили остатков) и вердикты;
+  1. групповое разбиение train/test = 80/20 (GroupShuffleSplit по 8 характеристикам авто — без утечки почти-дубликатов);
+  2. 5-fold групповая кросс-валидация (GroupKFold) четырёх моделей на train → выбор лучшей по CV MAE;
+  3. подбор гиперпараметров победителя (RandomizedSearchCV, те же групповые фолды);
+  4. финальная проверка на test (интервалы откалиброваны на OOF train) + анализ ошибок по сегментам + permutation importance;
+  5. out-of-fold оценки (GroupKFold) для всех объявлений в БД → интервалы цены (квантили остатков) и вердикты;
   6. финальная модель на всех данных, SHAP-важность, проверка на отложенных «новых» объявлениях;
   7. всё логируется в MLflow, модель и паспорт модели сохраняются в models/.
 
@@ -36,11 +36,11 @@ from scipy.stats import loguniform, randint, uniform
 from sklearn.base import clone
 from sklearn.inspection import permutation_importance
 from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_error
-from sklearn.model_selection import KFold, RandomizedSearchCV, cross_val_predict, cross_validate, train_test_split
+from sklearn.model_selection import GroupKFold, GroupShuffleSplit, RandomizedSearchCV, cross_val_predict, cross_validate
 
 from car_advisor import config, viz
 from car_advisor.data import database as db
-from car_advisor.data.quality import ALLOWED_FUEL, ALLOWED_STYLE, ALLOWED_TRANSMISSION
+from car_advisor.data.quality import ALLOWED_FUEL, ALLOWED_STYLE, ALLOWED_TRANSMISSION, vehicle_group_key
 from car_advisor.ml.explain import PriceExplainer, global_importance
 from car_advisor.ml.features import FEATURE_LABELS, INPUT_COLUMNS, MODEL_FEATURES
 from car_advisor.ml.models import MODEL_TITLES, make_candidates
@@ -228,17 +228,24 @@ def main(tune: bool = True, quick: bool = False) -> dict[str, Any]:
         raise SystemExit("Таблица listings пуста — сначала выполните: python -m car_advisor.data.quality")
     X = market[INPUT_COLUMNS + ["listing_year"]]
     y = market["price_eur"].astype(float)
-    X_train, X_test, y_train, y_test = train_test_split(
-        X, y, test_size=0.2, random_state=config.RANDOM_STATE, stratify=pd.qcut(y, 10, labels=False))
-    folds = KFold(3 if quick else 5, shuffle=True, random_state=config.RANDOM_STATE)
-    print(f"Данные: {len(market):,} объявлений → train {len(X_train):,} / test {len(X_test):,}")
+    groups = vehicle_group_key(market)
+    splitter = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=config.RANDOM_STATE)
+    train_pos, test_pos = next(splitter.split(X, y, groups=groups))
+    X_train, X_test = X.iloc[train_pos], X.iloc[test_pos]
+    y_train, y_test = y.iloc[train_pos], y.iloc[test_pos]
+    groups_train, groups_test = groups.iloc[train_pos], groups.iloc[test_pos]
+    train_test_overlap = int(len(set(groups_train) & set(groups_test)))
+    assert train_test_overlap == 0, f"Утечка групп между train и test: {train_test_overlap}"
+    folds = GroupKFold(n_splits=3 if quick else 5, shuffle=True, random_state=config.RANDOM_STATE)
+    print(f"Данные: {len(market):,} объявлений ({groups.nunique():,} уник. авто) → "
+          f"train {len(X_train):,} / test {len(X_test):,} (GroupShuffleSplit + GroupKFold, пересечение групп = 0)")
 
     # 1-2. Сравнение моделей
     candidates = make_candidates()
     rows, fitted = [], {}
     for name, estimator in candidates.items():
         t0 = time.time()
-        cv = cross_validate(clone(estimator), X_train, y_train, cv=folds, scoring=SCORING, n_jobs=1)
+        cv = cross_validate(clone(estimator), X_train, y_train, groups=groups_train, cv=folds, scoring=SCORING, n_jobs=1)
         model = clone(estimator).fit(X_train, y_train)
         test = regression_metrics(y_test, model.predict(X_test))
         row = {
@@ -251,7 +258,7 @@ def main(tune: bool = True, quick: bool = False) -> dict[str, Any]:
         rows.append(row)
         fitted[name] = model
         with mlflow.start_run(run_name=f"cv_{name}"):
-            mlflow.set_tags({"stage": "comparison", "model": name})
+            mlflow.set_tags({"stage": "comparison", "model": name, "split": "group"})
             mlflow.log_params(model_params(estimator))
             mlflow.log_metrics({k: float(v) for k, v in row.items() if isinstance(v, (int, float, np.floating))})
         print(f"  {MODEL_TITLES[name]:38s} CV MAE {row['cv_mae']:7,.0f} € ± {row['cv_mae_std']:4,.0f}  "
@@ -267,7 +274,7 @@ def main(tune: bool = True, quick: bool = False) -> dict[str, Any]:
         search = RandomizedSearchCV(clone(candidates[best_name]), PARAM_SPACES[best_name], n_iter=N_ITER[best_name],
                                     scoring="neg_mean_absolute_error", cv=folds, random_state=config.RANDOM_STATE,
                                     n_jobs=1, refit=False)
-        search.fit(X_train, y_train)
+        search.fit(X_train, y_train, groups=groups_train)
         default_mae = float(comparison.loc[comparison["name"] == best_name, "cv_mae"].iloc[0])
         tuned_mae = float(-search.best_score_)
         tuning = {"performed": True, "n_iter": N_ITER[best_name], "default_cv_mae": default_mae,
@@ -278,16 +285,19 @@ def main(tune: bool = True, quick: bool = False) -> dict[str, Any]:
         if tuning["accepted"]:
             best_estimator.set_params(**search.best_params_)
         with mlflow.start_run(run_name=f"tuning_{best_name}"):
-            mlflow.set_tags({"stage": "tuning", "model": best_name})
+            mlflow.set_tags({"stage": "tuning", "model": best_name, "split": "group"})
             mlflow.log_params(tuning["best_params"])
             mlflow.log_metrics({"default_cv_mae": default_mae, "tuned_cv_mae": tuned_mae})
         print(f"Тюнинг ({N_ITER[best_name]} конфигураций): CV MAE {default_mae:,.0f} → {tuned_mae:,.0f} € "
               f"({'принят' if tuning['accepted'] else 'отклонён'})")
 
-    # 4. Финальная проверка на test
+    # 4. Финальная проверка на test (калибровка интервалов строго на OOF train — без утечки test)
     model_train = clone(best_estimator).fit(X_train, y_train)
     pred_test = model_train.predict(X_test)
     test_metrics = regression_metrics(y_test, pred_test)
+    train_oof = cross_val_predict(clone(best_estimator), X_train, y_train, groups=groups_train, cv=folds, n_jobs=1)
+    train_intervals = fit_intervals(y_train.to_numpy(), train_oof)
+    test_cov = interval_coverage(y_test, pred_test, train_intervals)
     err = pd.DataFrame({"y": y_test.to_numpy(), "pred": pred_test,
                         "age": (X_test["listing_year"] - X_test["year"]).to_numpy(),
                         "fuel": X_test["fuel_type"].to_numpy()})
@@ -304,8 +314,8 @@ def main(tune: bool = True, quick: bool = False) -> dict[str, Any]:
     perm_df = perm_df[perm_df["feature"].isin(raw_labels)].assign(label=lambda d: d["feature"].map(raw_labels))
     perm_df = perm_df.sort_values("mean", ascending=False)
 
-    # 5. Out-of-fold оценки → интервалы и вердикты для объявлений в БД
-    oof = cross_val_predict(clone(best_estimator), X, y, cv=folds, n_jobs=1)
+    # 5. Out-of-fold оценки (GroupKFold) → интервалы и вердикты для объявлений в БД
+    oof = cross_val_predict(clone(best_estimator), X, y, groups=groups, cv=folds, n_jobs=1)
     intervals = fit_intervals(y.to_numpy(), oof)
     bounds = price_intervals(oof, intervals)
     valuations = pd.DataFrame({
@@ -332,8 +342,10 @@ def main(tune: bool = True, quick: bool = False) -> dict[str, Any]:
     shap_frame.to_parquet(config.SHAP_SAMPLE_PATH, index=False)
 
     holdout_metrics: dict[str, Any] = {}
+    holdout_overlap = 0
     if config.NEW_LISTINGS_CSV.exists():
         holdout = pd.read_csv(config.NEW_LISTINGS_CSV)
+        holdout_overlap = int(len(set(groups) & set(vehicle_group_key(holdout))))
         pred_holdout = final_model.predict(holdout[INPUT_COLUMNS + ["listing_year"]])
         holdout_metrics = {**regression_metrics(holdout["price_eur"], pred_holdout),
                            **interval_coverage(holdout["price_eur"], pred_holdout, intervals), "n": int(len(holdout))}
@@ -368,13 +380,17 @@ def main(tune: bool = True, quick: bool = False) -> dict[str, Any]:
         "features": MODEL_FEATURES,
         "data": {"source": config.KAGGLE_DATASET_URL, "snapshot_year": config.SNAPSHOT_YEAR,
                  "rows_market": int(len(market)), "rows_train": int(len(X_train)), "rows_test": int(len(X_test)),
-                 "cv_folds": folds.get_n_splits()},
+                 "cv_folds": folds.get_n_splits(),
+                 "split_method": "GroupShuffleSplit + GroupKFold (8 признаков авто)",
+                 "unique_groups_market": int(groups.nunique()),
+                 "train_test_group_overlap": train_test_overlap,
+                 "market_holdout_group_overlap": holdout_overlap},
         "selection_metric": "cv_mae",
         "params": model_params(best_estimator),
         "comparison": json.loads(comparison.to_json(orient="records")),
         "tuning": tuning,
         "test_metrics": test_metrics,
-        "test_interval_coverage": interval_coverage(y_test, pred_test, intervals),
+        "test_interval_coverage": test_cov,
         "oof_metrics": oof_metrics,
         "holdout_metrics": holdout_metrics,
         "segments": segments,

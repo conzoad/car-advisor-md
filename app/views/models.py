@@ -17,8 +17,9 @@ comparison = pd.DataFrame(card["comparison"])
 best = card["model_name"]
 
 st.subheader("Сравнение моделей")
-st.caption(f"{card['data']['cv_folds']}-fold кросс-валидация на обучающей выборке ({fmt.num(card['data']['rows_train'])} объявлений) и проверка "
-           f"на отложенном тесте ({fmt.num(card['data']['rows_test'])}). Критерий выбора — MAE на кросс-валидации.")
+st.caption(f"{card['data']['cv_folds']}-fold групповая кросс-валидация (GroupKFold по 8 характеристикам авто) на обучающей выборке "
+           f"({fmt.num(card['data']['rows_train'])} объявлений) и проверка на отложенном тесте ({fmt.num(card['data']['rows_test'])}, "
+           f"пересечение групп = {card['data'].get('train_test_group_overlap', 0)}). Критерий выбора — MAE на кросс-валидации.")
 view = comparison.assign(
     best=lambda d: np.where(d["name"] == best, "★", ""),
     cv_mape=lambda d: d["cv_mape"] * 100, test_mape=lambda d: d["test_mape"] * 100,
